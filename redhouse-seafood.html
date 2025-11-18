@@ -1,0 +1,300 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">	
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/login.css" rel="stylesheet" type="text/css">
+<link href="css/static.css" rel="stylesheet" type="text/css">	
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	
+<script src="js/jquery-latest.min.js" type="text/javascript"></script>	
+	
+<!--Right Menu CSS and JS start here-->
+<link rel="stylesheet" href="menu/rightmenu.css">
+<!--Right Menu CSS and JS end here-->
+	
+<!-- Animated Css and script start-->
+<link rel="stylesheet" href="animate/animate.css">
+<script src="animate/wow.min.js"></script>
+<script>
+new WOW().init();
+</script>
+<!-- Animated Css and script end-->
+	
+<!-- Fixed Header script start--> 
+<script>
+$(window).on("scroll", function() {
+    if($(window).scrollTop() > 50) {
+        $(".topband").addClass("active");
+    } else {
+        //remove the background property so it comes transparent again (defined in your css)
+        $(".topband").removeClass("active");
+    }
+});
+</script> 
+	<script type="text/javascript">
+	function sticky_relocate() {
+  var window_top = $(window).scrollTop();
+  var div_top = $('#sticky-anchor').offset().top;
+  if (window_top > div_top) {
+    $('#sticky').addClass('stick');
+  } else {
+    $('#sticky').removeClass('stick');
+  }
+}
+
+$(function() {
+  $(window).scroll(sticky_relocate);
+  sticky_relocate();
+});
+	</script>	
+<!-- Fixed Header script end-->
+	
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="favicon.ico" type="image/x-icon">	
+	
+</head>	
+
+<body>
+	
+<main class="mainwrapper">
+<!--Topband start here-->
+<header class="topband">
+<div class="container">
+<div class="row">
+<div class="col-lg-6 col-md-5 col-sm-4">
+<div class="loginlogo"><a href="login.html"><img src="img/logo.jpg"></a></div>	
+</div>
+<div class="col-lg-6 col-md-7 col-sm-8">
+<div class="logintoprightarea">
+<div class="rightmenuarea">	
+<!--Right Menu start here-->
+<div class="rightmenunav">
+<ul class="list-unstyled main-menu">
+<!--Include your navigation here-->
+<li style="text-align: right;"><a href="#" id="nav-close"><img src="img/close.png"></a></li>
+<li><a href="aboutus.html">About us</a></li>
+<li><a href="#">Our Services</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="leisure.html">Leisure</a></li>
+<li class="sub-nav"><a href="meetings_incentives.html">Meetings & Incentives</a></li>
+<!--<li class="sub-nav"><a href="pco.html">PCO(?)</a></li>-->
+</ul>	
+</li>
+<!--<li><a href="#">Destinations</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="#">Singapore</a></li>
+<li class="sub-nav"><a href="#">Malaysia</a></li>
+<li class="sub-nav"><a href="#">Indonesia</a></li>	
+</ul>	
+</li>	
+<li><a href="journal.html">Journal</a></li>	
+<li><a href="news.html">News</a></li>
+<li><a href="career.html">Career</a></li>-->	
+<li><a href="contactus.html">Contact us</a></li>
+<li><a href="traveller_hub.html">Traveller Hub</a></li>
+<li><a href="latest_news.html">Latest News</a></li>
+<li><a href="journal.html">Journal</a></li>	
+</ul>
+</div>
+<div class="navbar-fixed-top"> 
+<!--Include your brand here-->
+<div class="pull-right"><a id="nav-expander" class="nav-expander fixed"></a></div>
+</div>
+<!--Right Menu end here-->
+</div>	
+<div class="logintoparea">	
+<div class="row padding5pxarea">
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-user"></i></div>
+<div class="loginformfieldbg">
+<input type="email" placeholder="Username" class="logintextfield">
+</div>
+</div>	
+</div>
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-lock"></i></div>
+<div class="loginformfieldbg">
+<input type="password" placeholder="Password" class="logintextfield">
+</div>
+</div>	
+</div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10">
+<a href="search_form.html"><button type="button" class="loginbtnnew">Login</button></a>	
+</div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10 text-right">
+<a href="traveller_hub.html"><button type="button" class="signupbtnnew">Signup</button></a>	
+</div>	
+</div>	
+</div>
+</div>		
+</div>	
+</div>
+</div>
+</header>
+<!--Topband end here-->	
+
+<div class="loginmaincontarea">	
+<!--Collage start here-->
+<section class="fnbcollage static-col">
+<div class="container">
+<div class="text-left hidden-xs"><a href="leisure.html"><i class="fa fa-arrow-left"></i> Back to Leisure</a>	</div>
+<h2>Dining</h2>
+<span>+Culinary</span>	
+<div class="topmargin10"><strong>Made in Singapore, explore the vibrant
+multicultural culinary landscape!</strong><br>
+Embark on a gastronomic journey. Celebrate
+homegrown highlights and hidden hawker
+treasures, all dedicated to local, seasonal
+ingredients; catering to every craving, from fresh
+local flavours to global culinary adventures.
+Guided food tours and cooking classes showcase
+sustainable practices, unveiling the essence of
+our cuisine. Rooftop and waterfront bistros with
+eco-conscious touches provide stunning settings
+for memorable meals. Prepare yourself to enjoy
+the diverse tastes of Singapore!</div>		
+</div>
+</section>
+<!--Collage end here-->	
+	
+<!--Middle section start here-->
+<div id="sticky-anchor"></div>
+<div class="static-tabs" id="sticky">
+<div class="container">	
+  <ul>
+    <li><a href="fnb.html">Baia</a></li>
+    <li><a href="altro-zafferano.html">Altro Zafferano</a></li>
+    <li><a href="candlenut.html">Candlenut</a></li>
+    <li><a href="torno-subito.html">Torno Subito</a></li>
+    <li><a href="flowerhill.html">1-Flowerhill</a></li>
+	<li><a href="riviera.html">Riviera</a></li>  
+	<li><a href="awadh.html">Awadh</a></li>   
+	<li><a href="redhouse-seafood.html" class="activetabs">Red House Seafood</a></li>  
+  </ul>
+</div>
+</div>	
+<section class="innercontareawhite static-cont">
+<div class="container">
+<div class="row">	
+<div class="col-sm-4">
+<img src="img/leisure/redhouse.jpg" alt=""/>
+<h2 class="">Red House Seafood</h2>
+<h5>Established in 1976, Red House
+Seafood is one of Singapore’s oldest
+seafood restaurants</h5>	
+<div><strong>The homegrown brand has achieved an unrivalled reputation for its
+Singapore Nanyang-style Seafood cuisine, an intoxicating blend of
+ingredients and flavours indigenous to the region of Southern China and
+Southeast Asia, and representative of Singapore’s multi-cultural heritage.</strong><br>
+<br>
+Fresh, high-quality seafood direct from global sources, and ‘honest’ cooking
+without compromise or shortcuts remain core philosophies. Over the
+years the brand has also practised responsible sourcing and maintenance
+of seafood resources, becoming the `custodians of seafood’. Red House
+Seafood currently operates three restaurants in Grand Copthorne,
+The Esplanade and Clarke Quay.</div>	
+</div>	
+<div class="col-sm-8 rowmargin30">
+<div class="prodimgbig"><img src="img/leisure/redhouse1.jpg" alt=""/></div>
+<div class="row">
+<div class="col-sm-6">
+<div class="prodimgsm"><img src="img/leisure/redhouse2.jpg" alt=""/></div>	
+</div>
+<div class="col-sm-6">
+<div class="prodimgsm"><img src="img/leisure/redhouse3.jpg" alt=""/></div>		
+</div>	
+</div>
+</div>
+</div>
+
+	
+</div>	
+</section>	
+<!--Middle section end here-->	
+</div>
+	
+<!--Footer section start here-->
+<footer class="loginfooter">
+<div class="container">
+<div class="row">
+<div class="col-md-4 col-sm-5">
+<h5>The Traveller DMC Pte. Ltd.</h5>
+<div class="textwhite13px">140 Paya Lebar Road, #07-11 AZ Building <br class="hidden-xs hidden-sm">
+Singapore 409015.</div>	
+</div>
+<div class="col-md-3 col-sm-4 rowmargin20">
+<h6>Contact Information</h6>
+<div class="textwhite13px">P: +65 6225 2777<br>
+P: +65 6225 0700<br>
+E: <a href="mailto:mkt@thetraveller.sg">mkt@thetraveller.sg</a></div>	
+</div>
+<div class="col-md-2 col-sm-3 rowmargin20">
+<h6>Follow us</h6>
+<div><a href="https://www.facebook.com/profile.php?id=100090789803429" target="_blank"><img src="img/facebook.webp"></a> <a href="https://www.linkedin.com/posts/the-traveller-dmc_singapore-early-migrants-stories-and-snacks-activity-7041063159910076416-qpyF?utm_source=share&utm_medium=member_ios" target="_blank"><img src="img/linkedin.webp"></a></div>	
+</div>
+<div class="col-md-3 col-sm-12">
+<div class="textwhite13 topmargin30">© <script>document.write(new Date().getFullYear())</script>. All rights reserved. <br class="hidden-sm hidden-xs">
+The Traveller DMC.</div>	
+</div>	
+</div>
+</div>	
+</footer>	
+<!--Footer section start here-->	
+	
+</main>	
+	
+<!--Right Menu css script start here--> 
+<script src="menu/jquery.navgoco.js"></script> 
+<script>
+$(document).ready(function(){												
+   setTimeout(function(){
+	   $("#divReview").children("div:first-child").css("max-width","100%");
+   },1000);
+	
+   //Navigation Menu Slider
+	$('#nav-expander').on('click',function(e){
+		e.preventDefault();
+		$('body').toggleClass('nav-expanded');
+	});
+	$('#nav-close').on('click',function(e){
+		e.preventDefault();
+		$('body').removeClass('nav-expanded');
+	});
+	
+	
+	// Initialize navgoco with default options
+	$(".main-menu").navgoco({
+		caret: '<span class="caret"></span>',
+		accordion: false,
+		openClass: 'open',
+		save: true,
+		cookie: {
+			name: 'navgoco',
+			expires: false,
+			path: '/'
+		},
+		slide: {
+			duration: 300,
+			easing: 'swing'
+		}
+	});
+
+		
+  });
+</script> 
+	
+<!--Right Menu css script end here-->	
+	
+</body>
+</html>

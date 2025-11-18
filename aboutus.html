@@ -1,0 +1,594 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/login.css" rel="stylesheet" type="text/css">
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="js/jquery-latest.min.js" type="text/javascript"></script> 
+
+<!--Right Menu CSS and JS start here-->
+<link rel="stylesheet" href="menu/rightmenu.css">
+<!--Right Menu CSS and JS end here--> 
+
+<!-- Animated Css and script start-->
+<link rel="stylesheet" href="animate/animate.css">
+<script src="animate/wow.min.js"></script> 
+<script>
+new WOW().init();
+</script> 
+<!-- Animated Css and script end--> 
+
+<!-- Fixed Header script start--> 
+<script>
+$(window).on("scroll", function() {
+    if($(window).scrollTop() > 50) {
+        $(".topband").addClass("active");
+    } else {
+        //remove the background property so it comes transparent again (defined in your css)
+        $(".topband").removeClass("active");
+    }
+});
+</script> 
+<!-- Fixed Header script end-->
+	
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="favicon.ico" type="image/x-icon">	
+
+</head>
+
+<body>
+<main class="mainwrapper"> 
+  <!--Topband start here-->
+<header class="topband">
+<div class="container">
+<div class="row">
+<div class="col-lg-6 col-md-5 col-sm-4">
+<div class="loginlogo"><a href="login.html"><img src="img/logo.jpg"></a></div>
+</div>
+<div class="col-lg-6 col-md-7 col-sm-8">
+<div class="logintoprightarea">
+<div class="rightmenuarea"> 
+<!--Right Menu start here-->
+<div class="rightmenunav">
+<ul class="list-unstyled main-menu">
+<!--Include your navigation here-->
+<li style="text-align: right;"><a href="#" id="nav-close"><img src="img/close.png"></a></li>
+<li><a href="aboutus.html">About us</a></li>
+<li><a href="#">Our Services</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="leisure.html">Leisure</a></li>
+<li class="sub-nav"><a href="meetings_incentives.html">Meetings & Incentives</a></li>
+<!--<li class="sub-nav"><a href="pco.html">PCO(?)</a></li>-->
+</ul>	
+</li>
+<!--<li><a href="#">Destinations</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="#">Singapore</a></li>
+<li class="sub-nav"><a href="#">Malaysia</a></li>
+<li class="sub-nav"><a href="#">Indonesia</a></li>	
+</ul>	
+</li>	
+<li><a href="journal.html">Journal</a></li>	
+<li><a href="news.html">News</a></li>
+<li><a href="career.html">Career</a></li>-->	
+<li><a href="contactus.html">Contact us</a></li>
+<li><a href="traveller_hub.html">Traveller Hub</a></li>
+<li><a href="latest_news.html">Latest News</a></li>
+<li><a href="journal.html">Journal</a></li>	
+</ul>
+</div>
+<div class="navbar-fixed-top"> 
+<!--Include your brand here-->
+<div class="pull-right"><a id="nav-expander" class="nav-expander fixed"></a></div>
+</div>
+<!--Right Menu end here--> 
+</div>
+<div class="logintoparea">
+<div class="row padding5pxarea">
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-user"></i></div>
+<div class="loginformfieldbg">
+<input type="email" placeholder="Username" class="logintextfield">
+</div>
+</div>
+</div>
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-lock"></i></div>
+<div class="loginformfieldbg">
+<input type="password" placeholder="Password" class="logintextfield">
+</div>
+</div>
+</div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10"> <a href="search_form.html">
+<button type="button" class="loginbtnnew">Login</button>
+</a> </div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10 text-right"> <a href="traveller_hub.html">
+<button type="button" class="signupbtnnew">Signup</button>
+</a> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+  <!--Topband end here-->
+  
+<div class="loginmaincontarea"> 
+<!--login Collage start here-->
+<section class="aboutuscollage">
+<div class="innercollagehead">
+</div>
+<img src="img/aboutus.jpg"> </section>
+<!--login Collage end here--> 
+
+<!--Our Story section start here-->
+<section class="innercontareawhite">
+<div class="container">
+<div class="innerpageheading">
+<h2>About us</h2>
+</div>
+<div class="loginmidboxconttext"><span class="loginmidboxconttextsemi">The Traveller</span> Group commenced operations in 2005 with <span class="loginmidboxconttextsemi">The Traveller DMC</span>, a Destination Management Company providing a full suite of ground operations with a focus on Leisure and MICE inbound travel into Singapore. With the strong background of its founders, The Traveller DMC quickly grew and saw it open its Malaysia office shortly thereafter.<br>
+<br>
+Through the 2020-2021 season, The Traveller Group saw itself reimagining tourism and launched a B2C platform – <span class="loginmidboxconttextsemi">Origin Journeys</span>. Origin Journeys was envisioned as a complementary vertical to its traditional B2B model. The Traveller Group could now develop and control the quality of its own private tours and create highly tailor-made solutions for its demanding clientele.<br>
+<br>
+2022 saw The Traveller partner with <span class="loginmidboxconttextsemi">AnderesFourdy</span>, a market-leading Professional Congress Organiser in the region to bring its services to Singapore.<br>
+<br>
+Today the company employs a sizable number of staff across Singapore, Malaysia, Philippines and India and has a fleet of mini-buses, coaches, a team of tour guides and an exceptionally strong supplier network which gives them strong bargaining power.<br>
+<br>
+The strong, ongoing support of clients continues to be testament of The Traveller’s ability to deliver and to stay relevant in creating tailor-made travel experiences for customers worldwide. The Company’s philosophy of <span class="loginmidboxconttextsemi">“one size does not fit all”</span> is something that its founders stand by firmly; it believes in revealing each destination with an authenticity beyond the reach of any other travel company. They have provided FIT and tailormade GIT and MICE travel services for thousands of passengers. Some of their clients include global banks, pharmaceutical companies and leading multi-national companies from the USA, UK, Africa, South America, Europe, Middle East, India, Australia, Philippines and other ASEAN countries.<br>
+<br>
+The Traveller works closely in collaboration with the <span class="loginmidboxconttextsemi">Singapore Tourism Board</span> to maintain momentum through their ongoing campaigns and its contribution to the travel industry has been recognised through the attainment of numerous Awards, including the prestigious Best Inbound Travel Award by <span class="loginmidboxconttextsemi">Singapore Tatler</span> for over a decade. They have also attained their Masters in MICE Accreditation from the travel intermediaries and are a member of the Singapore Association of Convention Exhibition (SACEO). </div>
+</div>
+</section>
+<!--Our Story section end here--> 
+
+<!--Our Values section start here-->
+<section class="innercontareagray">
+<div class="container">
+<div class="row">
+<div class="col-md-9">
+<div class="innerpageheading">
+<h2>Our Values</h2>
+</div>
+<div class="ourvaluesboxarea">
+<div class="row">
+<div class="col-sm-2 col-xs-3">
+<div class="ourvaluesbox">
+<div class="ourvaluesboxtext">E</div>
+</div>
+</div>
+<div class="col-sm-10 col-xs-9">
+<div class="loginmidboxconttext"><span class="loginmidboxconttextsemi">Excellence - We strive for excellence in whatever we do</span><br>
+We are quality conscious and service orientated and ensure that expectations are exceeded. We deliver with passion, pride and professionalism.</div>
+</div>
+</div>
+</div>
+<div class="ourvaluesboxarea">
+<div class="row">
+<div class="col-sm-2 col-xs-3">
+<div class="ourvaluesbox">
+<div class="ourvaluesboxtext">P</div>
+</div>
+</div>
+<div class="col-sm-10 col-xs-9">
+<div class="loginmidboxconttext"><span class="loginmidboxconttextsemi">Professionalism - Our people make our company</span><br>
+We care about our employees’ wellbeing and provide opportunities for learning and development. We want everyone to be happy, excited and have fun at work; to persevere and to be challenged to bring the best out in each other.</div>
+</div>
+</div>
+</div>
+<div class="ourvaluesboxarea">
+<div class="row">
+<div class="col-sm-2 col-xs-3">
+<div class="ourvaluesbox">
+<div class="ourvaluesboxtext">I</div>
+</div>
+</div>
+<div class="col-sm-10 col-xs-9">
+<div class="loginmidboxconttext"><span class="loginmidboxconttextsemi">Innovative - We are proactive</span><br>
+We think of fresh ideas all the time. We stay relevant and plan ahead. We approach everyone’s needs in new and innovative ways. We always aim to offer exciting experiences, new solutions and more value.</div>
+</div>
+</div>
+</div>
+<div class="ourvaluesboxarea">
+<div class="row">
+<div class="col-sm-2 col-xs-3">
+<div class="ourvaluesbox">
+<div class="ourvaluesboxtext">C</div>
+</div>
+</div>
+<div class="col-sm-10 col-xs-9">
+<div class="loginmidboxconttext"><span class="loginmidboxconttextsemi">Customers - Our customers are our priority</span><br>
+We personalise customised travel products and services to suit their needs. We communicate clearly and listen carefully. We provide consistent service with honesty, integrity and a great attitude.</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-3 rowmargintabmob50">
+<div class="row">
+<div class="col-md-12 col-sm-6">
+<div class="innerpageheading">
+<h2>Our Vision</h2>
+</div>
+<div class="loginmidboxconttext">To be the leading DMC in Singapore, Malaysia, Indonesia and to progressively expand into other South East Asia countries.</div>
+</div>
+<div class="col-md-12 col-sm-6">
+<div class="ourpurposearea">
+<div class="innerpageheading">
+<h2>Our Purpose</h2>
+</div>
+<div class="loginmidboxconttext">To use our local expertise to consistently deliver unique and memorable
+travel experiences.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--Our Values section end here--> 
+
+<!--Company Directors section start here-->
+<section class="innercontareawhite">
+<div class="container">
+<div class="innerpageheading">
+<h2>Company Directors</h2>
+</div>
+<div class="row topmargin40">
+<div class="col-md-6 col-sm-6">
+    
+<div class="managementteambox">
+<div class="row">
+<div class="col-sm-4"><div class="managementteamboximg"> <img src="img/Mr_Low.jpg" alt=""/> </div></div>    
+<div class="col-sm-8">
+<div class="managementteamboxcontarea">
+<h3>Low Eng Loo</h3>
+<h6>Managing Director</h6>
+<div class="managementteamboxtext">Eng Loo is a seasoned veteran in <strong>finance and corporate development with over 20+ years of financial expertise</strong> under his belt. He's been the head of the loan, credit control, investment, and treasury departments at a large publicly listed financial institution. Since making his foray into the Travel industry almost two decades ago, Eng Loo has steered The Traveller and its subsidiaries through high seas onto greener lands and continues to strategize the group’s next moves. Eng Loo graduated with a Master of Science in System Analysis and Design and an MBA from a prestigious institution in England.</div>
+</div>    
+</div>    
+</div>
+</div>    
+    
+    
+</div>
+<div class="col-md-6 col-sm-6">
+
+    
+<div class="managementteambox">
+<div class="row">
+<div class="col-sm-4"><div class="managementteamboximg"> <img src="img/Yvonne_Low.jpg" alt=""/> </div></div>    
+<div class="col-sm-8">
+<div class="managementteamboxcontarea">
+<h3>Yvonne Low</h3>
+<h6>Executive Director</h6>
+<div class="managementteamboxtext">Yvonne is a visionary leader with a heart for excellence. <strong>She leads the charge in Strategic Planning, Sales & Marketing, Customer Relationship Management, and Organization Learning & Development</strong>. With <strong>40 years of experience in the travel industry</strong>, she's a seasoned pro who's held top-level management positions in multiple countries. Her expertise in <strong>outbound travel, corporate ticketing, inbound travel, and BTMICE</strong> make her a valuable asset to any team. Yvonne's Master of Management degree is just the cherry on top of a remarkable career built on hard work and dedication. She's a true inspiration to those around her, always pushing the boundaries of what's possible and setting a standard for excellence.</div>
+</div>    
+</div>    
+</div>
+</div>    
+    
+    
+</div>
+<div class="col-md-6 col-sm-6">
+<div class="managementteambox">
+<div class="row">
+<div class="col-sm-4"><div class="managementteamboximg"> <img src="img/Grace_Chong.jpg" alt=""/> </div></div>    
+<div class="col-sm-8">
+<div class="managementteamboxcontarea">
+<h3>Grace Chong</h3>
+<h6>Director / General Manager</h6>
+<div class="managementteamboxtext">As Director and General Manager of The Traveller DMC, Grace expertly handles <strong>Market and Business Development, Services Marketing Management, Procurement, and Operations</strong> with ease. With a diverse career that spans teaching, <strong>retail operations management, and inbound travel management</strong>, Grace brings a wealth of knowledge and experience to the table. She's spent over 30 years in a senior management role, overseeing all aspects of Inbound Travel services, making her a trusted and respected leader in the industry. Grace's combination of experience and leadership makes her a true inspiration to those around her, and her unwavering commitment to excellence ensures that her team is always pushing forward towards success.</div>
+</div>    
+</div>    
+</div>
+</div>    
+    
+</div>
+<div class="col-md-6 col-sm-6">
+<div class="managementteambox">
+<div class="row">
+<div class="col-sm-4"><div class="managementteamboximg"> <img src="img/Jessica_Koh.jpg" alt=""/> </div></div>    
+<div class="col-sm-8">
+<div class="managementteamboxcontarea">
+<h3>Jessica Koh</h3>
+<h6>Director / Marketing</h6>
+<div class="managementteamboxtext">From brand consultancy in an international advertising agency, into the travel industry. Spurred by <strong>a deep passion for curating unique and memorable travel experiences for travellers</strong> in her beloved country Malaysia. Jessica Koh dabbled into her first business partnership by starting the 2nd office of The Traveller DMC in Malaysia. As a destination management company ( DMC ) in Kuala Lumpur, The Traveller Malaysia aspires to be a built-to-bless company to the nation, to the team and to our business partners and to our clients.</div>
+</div>    
+</div>    
+</div>
+</div>
+</div>
+<div class="col-md-6 col-sm-6">
+<div class="managementteambox">
+<div class="row">
+<div class="col-sm-4"><div class="managementteamboximg"> <img src="img/ryan_low.jpg" alt=""/> </div>
+<a href="https://www.linkedin.com/posts/the-traveller-dmc_bring-your-passion-to-life-ryan-zooms-into-activity-7166458686754803713-kGda?utm_source=share&utm_medium=member_ios" target="_blank" style="font-size: 28px;"><i class="fa fa-linkedin-square"></i></a>    
+</div>    
+<div class="col-sm-8">
+<div class="managementteamboxcontarea">
+<h3>Ryan Low</h3>
+<h6>Director</h6>
+<div class="managementteamboxtext">Ryan’s journey <strong>from lawyer to the heart of travel storytelling</strong> marks a new chapter in The Traveller’s narrative. As our newest Director, Ryan's expertise, honed through senior roles at notable hospitality behemoths, underpins his meticulous approach to crafting experiences. <strong>Ryan's ambition is to transcend norms, infusing each journey with a story worth telling</strong>. At The Traveller, he leverages his unique blend of skills to curate experiences that not only showcase destinations but amplify their essence, inviting travellers into a world where every trip is an unforgettable memory.
+    </div>
+</div>    
+</div>    
+</div>
+</div>
+</div>
+<div class="col-md-6 col-sm-6">
+<iframe width="100%" height="450" src="https://www.youtube.com/embed/V9gs9LAnkH8" title="Bring Your Passion To Life – Ryan Zooms Into Local Stories" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>	
+</div>
+</div>
+</section>
+<!--Company Directors section end here--> 
+
+<!--Our Team section start here-->
+<section class="innercontareagray">
+<div class="container">
+<div class="innerpageheading">
+<h2>Our Team</h2>
+</div>
+<div class="textblack20">With diverse backgrounds, wide ranging experiences.</div>
+<div class="row nopaddingarea topmargin30">
+<div class="col-sm-5 nopadding1">
+<div class="ourteamimg">
+<div class="directorlabel">Directors</div>		
+<img src="img/directors.jpg"></div>	
+</div>
+<div class="col-sm-7 nopadding1">
+<div class="row nopaddingarea">
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><div class="directorlabel">Team Leaders</div><img src="img/Quennie.jpg"></div></div>
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Helen.jpg"></div></div>
+<div class="col-sm-2 col-xs-6 nopadding hidden-xs"><div class="ourteamimg2"><img src="img/empty.jpg"></div></div>	
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Dominic.jpg"></div></div>
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Jennifer​.jpg"></div></div>	
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Michelle.jpg"></div></div>
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Tharani.jpg"></div></div>
+<div class="col-sm-2 col-xs-6 nopadding hidden-xs"><div class="ourteamimg2"><img src="img/empty.jpg"></div></div>	
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Edwin.jpg"></div></div>
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/JM.jpg"></div></div>	
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/audrey.jpg"></div></div>
+<div class="col-sm-2 col-xs-6 nopadding hidden-xs"><div class="ourteamimg2"><img src="img/empty.jpg"></div></div>	
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Tony.jpg"></div></div>
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Caroline.jpg"></div></div>
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/amit.jpg"></div></div>	
+<div class="col-sm-2 col-xs-6 nopadding hidden-xs"><div class="ourteamimg2"><img src="img/empty.jpg"></div></div>	
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Christy.jpg"></div></div>	
+<div class="col-sm-2 col-xs-6 nopadding"><div class="ourteamimg2"><img src="img/Swati.jpg"></div></div>	
+</div>		
+</div>	
+</div>	
+<div class="row nopaddingarea">
+<div class="col-sm-12 nopadding1">
+<div class="ourteamimgnew"><div class="directorlabel">Business Development</div><img src="img/travellerteam.jpg"></div>		
+</div>	
+</div>
+<div class="row nopaddingarea">
+<div class="col-sm-5 nopadding1">
+<div class="ourteamimg"><img src="img/team_img01.jpg"></div>	
+</div>
+<div class="col-sm-3 nopadding1">
+<div class="ourteamimg1"><img src="img/team_img04.jpg"></div>
+<div class="ourteamimg1"><img src="img/malaysianteam.jpg"></div>	
+</div>
+<div class="col-sm-4 nopadding1">
+
+<div class="row nopaddingarea">
+<div class="col-xs-12 nopadding1"><div class="ourteamimg"><img src="img/teamimgnew.jpg"></div></div>	
+</div>	
+</div>	
+</div>	
+<div class="row">
+	<div class="col-sm-12">
+<video width="100%" height="auto" autoplay muted controls>
+  <source src="team.mp4" type="video/mp4">
+  <source src="team.ogg" type="video/ogg">
+Your browser does not support the video tag.
+</video>
+	</div>
+</div>
+</div>
+</section>
+<!--Our Team section end here--> 
+
+<!--Why Choose Us section start here-->
+<section class="innercontareawhite">
+<div class="container">
+<div class="innerpageheading">
+<h2>Why Choose Us</h2>
+</div>
+<div class="row">
+<div class="col-sm-3">
+<div class="ourteambox">
+<div class="ourteamboximg">
+<div class="ourteamboxshade">
+<h4>Leading Service Providers</h4>
+<div class="loginaboutustext topmargin10">Leading Hotels, Attractions and Ground Suppliers</div>
+</div>
+<img src="img/leading_service_providers.webp" alt=""/> </div>
+</div>
+</div>
+<div class="col-sm-3">
+<div class="ourteambox">
+<div class="ourteamboximg">
+<div class="ourteamboxshade">
+<h4>Great Contract Rates</h4>
+<div class="loginaboutustext topmargin10">Market leading contract rates</div>
+</div>
+<img src="img/great_contract_rates.webp" alt=""/> </div>
+</div>
+</div>
+<div class="col-sm-3">
+<div class="ourteambox">
+<div class="ourteamboximg">
+<div class="ourteamboxshade">
+<h4>Seamless Planning and Booking</h4>
+<div class="loginaboutustext topmargin10">Our B2B booking system with direct connectivity</div>
+</div>
+<img src="img/seamless_planning_booking.webp" alt=""/> </div>
+</div>
+</div>
+<div class="col-sm-3">
+<div class="ourteambox">
+<div class="ourteamboximg">
+<div class="ourteamboxshade">
+<h4>Exclusive Experience Tours</h4>
+<div class="loginaboutustext topmargin10">The Traveller's self-operated experience tours</div>
+</div>
+<img src="img/exclusive_experience_tours.webp" alt=""/> </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--Why Choose Us section end here--> 
+
+<!--Awards & Affiliations section start here-->
+<section class="innercontareagray">
+<div class="container">
+<div class="innerpageheading">
+<h2>Awards & Affiliations</h2>
+</div>
+<div class="awardlogosbox"><img src="img/awards_affiliations.jpg" class="img-responsive center-block"></div>
+</div>
+</section>
+<!--Awards & Affiliations section end here--> 
+
+<!--Clients section start here-->
+<section class="innercontareawhite">
+<div class="container">
+<div class="innerpageheading">
+<h2>Clients</h2>
+</div>
+<div class="loginmidboxconttext">
+<ul>
+<li>We collaborate with more than 500 tour operators worldwide, including niche specialists, Virtuoso members, and leading MICE partners across global markets.</li>
+<li>Some successful MICE events we handle from 200 to 3000 passengers.</li>
+</ul>
+</div>
+
+<div class="row topmargin30">
+<div class="col-md-2"></div>
+<div class="col-md-8">
+<div class="row">
+<div class="col-sm-1"></div>
+<div class="col-sm-10">
+<div class="clientlogosbox"><img src="img/client_logo_img01.jpg" class="img-responsive center-block"></div>
+</div>	
+</div>	
+<div class="row">
+<div class="col-sm-12">
+<div class="clientlogosbox"><img src="img/client_logo_img02.jpg" class="img-responsive center-block"></div>
+</div>	
+</div>	
+<div class="row">
+<div class="col-sm-12">
+<div class="clientlogosbox"><img src="img/client_logo_img03.jpg" class="img-responsive center-block"></div>
+</div>	
+</div>
+<div class="row">
+<div class="col-sm-12">
+<div class="clientlogosbox"><img src="img/client_logo_img04.jpg" class="img-responsive center-block"></div>
+</div>	
+</div>	
+<div class="row">
+<div class="col-sm-2"></div>
+<div class="col-sm-8">
+<div class="clientlogosbox"><img src="img/client_logo_img05.jpg" class="img-responsive center-block"></div>
+</div>	
+</div> 
+</div> 
+</div> 
+
+
+</div>
+</section>
+<!--Clients section end here--> 
+</div>
+  
+<!--Footer section start here-->
+<footer class="loginfooter">
+<div class="container">
+<div class="row">
+<div class="col-md-4 col-sm-5">
+<h5>The Traveller DMC Pte. Ltd.</h5>
+<div class="textwhite13px">140 Paya Lebar Road, #07-11 AZ Building <br class="hidden-xs hidden-sm">
+Singapore 409015.</div>	
+</div>
+<div class="col-md-3 col-sm-4 rowmargin20">
+<h6>Contact Information</h6>
+<div class="textwhite13px">P: +65 6225 2777<br>
+P: +65 6225 0700<br>
+E: <a href="mailto:mkt@thetraveller.sg">mkt@thetraveller.sg</a></div>	
+</div>
+<div class="col-md-2 col-sm-3 rowmargin20">
+<h6>Follow us</h6>
+<div><a href="https://www.facebook.com/profile.php?id=100090789803429" target="_blank"><img src="img/facebook.webp"></a> <a href="https://www.linkedin.com/posts/the-traveller-dmc_singapore-early-migrants-stories-and-snacks-activity-7041063159910076416-qpyF?utm_source=share&utm_medium=member_ios" target="_blank"><img src="img/linkedin.webp"></a></div>	
+</div>
+<div class="col-md-3 col-sm-12">
+<div class="textwhite13 topmargin30">© <script>document.write(new Date().getFullYear())</script>. All rights reserved. <br class="hidden-sm hidden-xs">
+The Traveller DMC.</div>	
+</div>	
+</div>
+</div>	
+</footer>
+<!--Footer section start here--> 
+  
+</main>
+
+<!--Right Menu css script start here--> 
+<script src="menu/jquery.navgoco.js"></script> 
+<script>
+$(document).ready(function(){												
+   setTimeout(function(){
+	   $("#divReview").children("div:first-child").css("max-width","100%");
+   },1000);
+	
+   //Navigation Menu Slider
+	$('#nav-expander').on('click',function(e){
+		e.preventDefault();
+		$('body').toggleClass('nav-expanded');
+	});
+	$('#nav-close').on('click',function(e){
+		e.preventDefault();
+		$('body').removeClass('nav-expanded');
+	});
+	
+	
+	// Initialize navgoco with default options
+	$(".main-menu").navgoco({
+		caret: '<span class="caret"></span>',
+		accordion: false,
+		openClass: 'open',
+		save: true,
+		cookie: {
+			name: 'navgoco',
+			expires: false,
+			path: '/'
+		},
+		slide: {
+			duration: 300,
+			easing: 'swing'
+		}
+	});
+
+		
+  });
+</script> 
+<!--Right Menu css script end here-->
+
+</body>
+</html>

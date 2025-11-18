@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />	
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/skin-blue.min.css">
+
+<!-- jQuery 3 -->
+<script src="js/jquery.min.js"></script>
+	
+<!-- Bootstrap 3.3.7 -->
+<script src="js/bootstrap.min.js"></script>
+
+</head>
+
+<body class="hold-transition skin-blue sidebar-mini">
+
+<div class="wrapper"> 
+
+<!-- Main Header -->
+<header class="main-header"> 
+<!-- Logo --> 
+<div class="logo"><a href="index.html">Company Name Here</a></div>	 
+<!-- Header Navbar -->
+<nav class="navbar navbar-static-top" role="navigation"> 
+<!-- Sidebar toggle button--> 
+<a href="#" class="sidebar-toggle" data-toggle="push-menu" role="button"> <span class="sr-only">Toggle navigation</span> </a> 
+<!-- Navbar Right Menu -->
+<div class="navbar-custom-menu">
+<ul class="nav navbar-nav">
+<!-- Shopping Cart Menu -->
+<li class="dropdown notifications-menu"> 
+<!-- Menu toggle button --> 
+<a href="#" class="dropdown-toggle"> <i class="fa fa-shopping-cart"></i></a>
+<ul class="dropdown-menu">
+<li class="header">You have 10 notifications</li>
+<li> 
+<!-- Inner Menu: contains the notifications -->
+<ul class="menu">
+<li><!-- start notification --> 
+<a href="#"> <i class="fa fa-users text-aqua"></i> 5 new members joined today </a> </li>
+<!-- end notification -->
+</ul>
+</li>
+<li class="footer"><a href="#">View all</a></li>
+</ul>
+</li>
+	
+<!-- Messages: style can be found in dropdown.less-->
+<li class="dropdown messages-menu"> 
+<!-- Menu toggle button --> 
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><div class="mailnotification"></div>
+<i class="fa fa-envelope"></i></a>
+<ul class="dropdown-menu">
+<li class="header">You have 4 messages</li>
+<li> 
+<!-- inner menu: contains the messages -->
+<ul class="menu">
+<li><!-- start message --> 
+<a href="#">
+<div class="pull-left"> 
+<!-- User Image --> 
+<img src="img/user2-160x160.jpg" class="img-circle" alt="User Image"> </div>
+<!-- Message title and timestamp -->
+<h4> Support Team <small><i class="fa fa-clock-o"></i> 5 mins</small> </h4>
+<!-- The message -->
+<p>Lorem dolor ipsum sit amet</p>
+</a> </li>
+<!-- end message -->
+</ul>
+<!-- /.menu --> 
+</li>
+<li class="footer"><a href="#">See All Messages</a></li>
+</ul>
+</li>
+<!-- /.messages-menu --> 	
+	
+<!-- User Account Menu -->
+<li class="dropdown user user-menu"> 
+<!-- Menu Toggle Button --> 
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"> 
+<i class="fa fa-user"></i>
+</a>
+<ul class="dropdown-menu">
+<!-- The user image in the menu -->
+<li class="user-header"> <img src="img/user2-160x160.jpg" class="img-circle" alt="User Image">
+<p> Ayaz Ahmed - Web Developer <small>Member since Nov. 2012</small> </p>
+</li>
+<!-- Menu Body -->
+<li class="user-body">
+<div class="row">
+<div class="col-xs-4 text-center"> <a href="#">Followers</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Sales</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Friends</a> </div>
+</div>
+<!-- /.row --> 
+</li>
+<!-- Menu Footer-->
+<li class="user-footer">
+<div class="pull-left"> <a href="#" class="btn btn-default btn-flat">Profile</a> </div>
+<div class="pull-right"> <a href="#" class="btn btn-default btn-flat">Sign out</a> </div>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</nav>
+</header>
+	
+<!-- Left side column. contains the logo and sidebar -->
+<aside class="main-sidebar"> 
+
+<!-- sidebar: style can be found in sidebar.less -->
+<section class="sidebar"> 
+<!-- Sidebar Menu -->
+<ul class="sidebar-menu" data-widget="tree">
+<!--<li class="header">HEADER</li>--> 
+<!-- Optionally, you can add icons to the links -->
+<li><a href="dashboard.html"><svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30"><title>Dashboard</title><path id="view-dashboard" d="M16.67,0V10H30V0M16.67,30H30V13.33H16.67M0,30H13.33V20H0m0-3.33H13.33V0H0Z" transform="translate(0)"/></svg> Dashboard</a></li>
+<li><a href="trip.html"><svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 22.01"><title>Trips</title><g id="Group_1057" data-name="Group 1057"><path id="clipboard-alert" d="M50,43.4a1.12,1.12,0,1,1,1.33-1.1A1.23,1.23,0,0,1,50,43.4m1.33,9.9H48.67V46.7h2.66m0,11H48.67V55.5h2.66m8-14.3H53.76a4.31,4.31,0,0,0-7.52,0H40.67A2.47,2.47,0,0,0,38,43.4V58.8A2.47,2.47,0,0,0,40.67,61H59.33A2.47,2.47,0,0,0,62,58.8V43.4a2.47,2.47,0,0,0-2.67-2.2Z" transform="translate(-38 -39)"/></g></svg> Trips</a></li>
+<li><a href="users.html"><svg id="Layer_3" data-name="Layer 3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.07 16.42"><title>Users</title><g id="Group_1058" data-name="Group 1058"><g id="noun_people_3457284" data-name="noun people 3457284"><g id="Group_5" data-name="Group 5"><path id="Path_7" data-name="Path 7" d="M50,41.25a3.86,3.86,0,1,1-3.86,3.86h0A3.85,3.85,0,0,1,50,41.25Z" transform="translate(-36 -41)"/><path id="Path_8" data-name="Path 8" d="M50,49.65a7.18,7.18,0,0,1,6.55,5.12,9.43,9.43,0,0,1-13.1,0A7.17,7.17,0,0,1,50,49.65Z" transform="translate(-36 -41)"/><path id="Path_9" data-name="Path 9" d="M58.7,41a3.17,3.17,0,1,1-3.16,3.17h0A3.16,3.16,0,0,1,58.7,41Z" transform="translate(-36 -41)"/><path id="Path_10" data-name="Path 10" d="M58.7,47.89a5.88,5.88,0,0,1,5.37,4.2,7.74,7.74,0,0,1-6.44,2.1A9.34,9.34,0,0,0,54.51,50,5.42,5.42,0,0,1,58.7,47.89Z" transform="translate(-36 -41)"/><path id="Path_11" data-name="Path 11" d="M41.37,41a3.17,3.17,0,1,1-3.16,3.17A3.17,3.17,0,0,1,41.37,41Z" transform="translate(-36 -41)"/><path id="Path_12" data-name="Path 12" d="M41.37,47.89A5.44,5.44,0,0,1,45.56,50a9.28,9.28,0,0,0-3.11,4.22A7.75,7.75,0,0,1,36,52.09a5.88,5.88,0,0,1,5.37-4.2Z" transform="translate(-36 -41)"/></g></g></g></svg> Users</a></li>	
+<li><a href="travellers.html"><svg id="Layer_4" data-name="Layer 4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.59 24.93"><title>Travellers</title><g id="Group_1059" data-name="Group 1059"><g id="noun_client_2334493" data-name="noun client 2334493"><g id="Group_27" data-name="Group 27"><circle id="Ellipse_17" data-name="Ellipse 17" cx="6.98" cy="4.56" r="4.56"/><path id="Path_203" data-name="Path 203" d="M51.36,51.08,52,51l.5-.42a2.38,2.38,0,0,1,.6-.39,4.82,4.82,0,0,0-4.4-2.86H45.28a4.83,4.83,0,0,0-4.8,4.27L40,55.56a1,1,0,0,0,.76,1.1,29.6,29.6,0,0,0,6.22.66h.71a2.78,2.78,0,0,1,.6-2.49l.42-.47,0-.66A2.84,2.84,0,0,1,51.36,51.08Z" transform="translate(-40 -37)"/><path id="Path_204" data-name="Path 204" d="M59.25,55.75l-.42-.5a1.61,1.61,0,0,1-.34-.79l-.05-.65a1.4,1.4,0,0,0-1.28-1.29l-.66-.05a1.29,1.29,0,0,1-.79-.34l-.5-.42a1.38,1.38,0,0,0-1.81,0l-.5.42a1.49,1.49,0,0,1-.78.34l-.66.05a1.39,1.39,0,0,0-1.28,1.29l-.06.65a1.26,1.26,0,0,1-.34.79l-.39.5a1.38,1.38,0,0,0,0,1.81l.42.5a1.52,1.52,0,0,1,.34.79l.05.65a1.41,1.41,0,0,0,1.29,1.29l.65.05a1.26,1.26,0,0,1,.79.34l.5.42a1.38,1.38,0,0,0,1.81,0l.5-.42a1.44,1.44,0,0,1,.79-.34l.65-.05a1.41,1.41,0,0,0,1.29-1.29l.05-.65a1.21,1.21,0,0,1,.34-.8l.42-.5A1.42,1.42,0,0,0,59.25,55.75Zm-4.56,3v.55a.11.11,0,0,1-.1.1h-.52a.09.09,0,0,1-.1-.1v-.52a1.09,1.09,0,0,1-1-1,.12.12,0,0,1,.1-.1h.53a.11.11,0,0,1,.1.08.36.36,0,0,0,.36.29h.48a.59.59,0,0,0,.55-.48.52.52,0,0,0-.47-.57h-.4a1.29,1.29,0,0,1-1.31-1.13A1.23,1.23,0,0,1,54,54.55V54a.11.11,0,0,1,.1-.1h.52a.13.13,0,0,1,.1.1v.53a1.07,1.07,0,0,1,1,1,.12.12,0,0,1-.1.1h-.52a.11.11,0,0,1-.1-.08.38.38,0,0,0-.37-.29h-.47a.54.54,0,0,0-.55.47.53.53,0,0,0,.47.58h.45a1.26,1.26,0,0,1,1.26,1.26.57.57,0,0,1,0,.13,1.3,1.3,0,0,1-1.07,1.07Z" transform="translate(-40 -37)"/></g></g></g></svg> Travellers</a></li>	
+<li><a href="things_todo.html"><svg id="Layer_5" data-name="Layer 5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29.07 25.44"><title>Things to do</title><g id="Group_1060" data-name="Group 1060"><path id="Icon_awesome-binoculars" data-name="Icon awesome-binoculars" d="M58.62,37.91a.91.91,0,0,0-.91-.91H54.08a.91.91,0,0,0-.91.91h0v2.72h5.45Zm-20,6.36C38.49,49.6,35.2,50.75,35,58.12v2.5a1.81,1.81,0,0,0,1.82,1.82h5.45a1.82,1.82,0,0,0,1.82-1.82V51.54H45.9V42.45H40.44A1.83,1.83,0,0,0,38.63,44.27Zm21.81,0a1.83,1.83,0,0,0-1.81-1.82H53.17v9.08H55v9.09a1.82,1.82,0,0,0,1.81,1.82h5.45a1.83,1.83,0,0,0,1.82-1.82v-2.5C63.88,50.75,60.59,49.6,60.44,44.27ZM45,37H41.36a.91.91,0,0,0-.91.91h0v2.72H45.9V37.91A.91.91,0,0,0,45,37Zm2.73,14.54h3.63V42.45H47.72Z" transform="translate(-35 -37)"/></g></svg> Things to do</a></li>	
+<li><a href="reviews.html"><svg id="Layer_6" data-name="Layer 6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 27"><title>Reviews</title><g id="Group_1062" data-name="Group 1062"><path id="Icon_ionic-md-list-box" data-name="Icon ionic-md-list-box" d="M60.19,36H38.81A2.81,2.81,0,0,0,36,38.81h0V60.19A2.81,2.81,0,0,0,38.81,63H60.19A2.81,2.81,0,0,0,63,60.19h0V38.81A2.81,2.81,0,0,0,60.19,36ZM52.88,57.38H41.63V54H52.88Zm4.5-6.19H41.63V47.81H57.38Zm0-6.19H41.63V41.63H57.38Z" transform="translate(-36 -36)"/></g></svg> Reviews</a></li>	
+<li><a href="accounts.html"><svg id="Layer_7" data-name="Layer 7" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.5 27"><title>Accounts</title><g id="Group_1063" data-name="Group 1063"><path id="Icon_material-account-balance-wallet" data-name="Icon material-account-balance-wallet" d="M62.55,58.5V60a3,3,0,0,1-3,3h-21a3,3,0,0,1-3-3V39a3,3,0,0,1,3-3h21a3,3,0,0,1,3,3v1.5H49.05a3,3,0,0,0-3,3v12a3,3,0,0,0,3,3Zm-13.5-3h15v-12h-15Zm6-3.75A2.25,2.25,0,1,1,57.3,49.5a2.25,2.25,0,0,1-2.25,2.25Z" transform="translate(-35.55 -36)"/></g></svg> Accounts</a></li>	
+<li><a href="support.html"><svg id="Layer_8" data-name="Layer 8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30.85 30.85"><title>Support</title><g id="Group_1084" data-name="Group 1084"><path id="Icon_metro-help" data-name="Icon metro-help" d="M49.21,34.08A15.42,15.42,0,1,0,64.63,49.5h0A15.42,15.42,0,0,0,49.21,34.08ZM43.43,49.5a5.78,5.78,0,1,1,5.78,5.78,5.78,5.78,0,0,1-5.78-5.78Zm18.25,5.17-5.34-2.22a7.82,7.82,0,0,0,0-5.9l5.34-2.22A13.52,13.52,0,0,1,61.68,54.67ZM54.38,37l-2.22,5.34a7.73,7.73,0,0,0-5.9,0L44,37A13.52,13.52,0,0,1,54.38,37Zm-17.64,7.3,5.34,2.22a7.73,7.73,0,0,0,0,5.9l-5.34,2.22A13.52,13.52,0,0,1,36.74,44.33ZM44,62l2.22-5.34a7.73,7.73,0,0,0,5.9,0L54.37,62A13.5,13.5,0,0,1,44,62Z" transform="translate(-33.79 -34.08)"/></g></svg> Support</a></li>
+	
+	
+</ul>
+<!-- /.sidebar-menu --> 
+	
+</section>
+<!-- /.sidebar --> 
+</aside>
+
+<!-- Content Wrapper. Contains page content -->
+<div class="content-wrapper">
+<div class="subheadergray1">
+<h2>Quotation</h2>	
+<h3>Trip No. 1024 - Stell / nairobi to new York / The Marriott / <span>Reserved</span></h3>
+<div class="row">
+<div class="col-sm-2 col-xs-6">
+<div class="textgray13">
+From<br>
+<span class="textgray14">Nairobi, Kenya</span>	
+</div>		
+</div>
+<div class="col-sm-2 col-xs-6">
+<div class="textgray13">
+To<br>
+<span class="textgray14">Mumbai, India</span>	
+</div>		
+</div>	
+<div class="col-sm-2 col-xs-6 rowmargin10">
+<div class="textgray13">
+Departure:<br>
+<span class="textgray14">12/12/2020</span>	
+</div>		
+</div>	
+<div class="col-sm-2 col-xs-6 rowmargin10">
+<div class="textgray13">
+Return:<br>
+<span class="textgray14">12/12/2020</span>	
+</div>		
+</div>
+<div class="col-sm-2 col-xs-6 rowmargin10">
+<div class="textgray13">
+PAX<br>
+<span class="textgray14">24</span>	
+</div>		
+</div>
+<div class="col-sm-2 col-xs-6 rowmargin10">
+<div class="committed_big">COMMITTED</div>	
+</div>	
+</div>
+</div>	
+<section class="content1 container-fluid"> 
+<div class="side-heading">Flight Options</div>
+<div class="flightlistboxarea">
+<div class="row nopaddingarea">
+<div class="col-sm-10 nopadding">
+<div class="flightlistbox">
+<div class="row">
+<div class="col-sm-3">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="50" valign="top"><div class="flightlogo"><img src="img/flightlogo.jpg" alt=""></div>	</td>
+<td><div class="flightname">Kenya Airways<br>
+<span>Operated by KLM</span></div></td>
+</tr>
+</tbody>
+</table>	
+</div>
+<div class="col-sm-6 rowmargin10">
+<div class="row padding5pxarea">
+<div class="col-sm-3 col-xs-3 padding5px">
+<div class="flightdeparturearea">
+<div class="flighttimingblack">10:25 am</div>
+<div class="airporttextsmall">E.A.T</div>
+</div>
+</div>
+<div class="col-sm-6 col-xs-6 padding5px">
+<div class="flightdistanceborder">
+<div class="flightstopcirclearea">
+<div class="flightdurationtime">14Hr 40Min</div>
+<div class="flightstopcircle"></div>
+<div class="flightstop">Non-Stop</div>
+</div>
+</div>
+</div>
+<div class="col-sm-3 col-xs-3 padding5px">
+<div class="flightarrivalarea">
+<div class="flighttimingblack">5:05 pm</div>
+<div class="airporttextsmall">Los Angeles LAX</div>
+</div>
+</div>
+</div>	
+</div>
+<div class="col-sm-3 rowmargin10">
+<div class="row nopaddingarea1">
+<div class="col-xs-6 nopadding1">
+<div class="luggagearea">
+<svg id="Group_1016" data-name="Group 1016" xmlns="http://www.w3.org/2000/svg" width="17" height="30" viewBox="0 0 17 30">
+  <path id="Path_385" data-name="Path 385" d="M14.1,7H13V2.469A1.456,1.456,0,0,0,11.56,1H11V.94A1.086,1.086,0,0,0,9.891,0H6.962A.948.948,0,0,0,6,.94V1H5.5A1.509,1.509,0,0,0,4,2.469V7H2.753A2.818,2.818,0,0,0,0,9.821V26.275A2.721,2.721,0,0,0,2,28.89,1.11,1.11,0,0,0,3.109,30H4a1,1,0,0,0,1-1h7a1,1,0,0,0,1,1h1a1,1,0,0,0,1-1v-.154a2.858,2.858,0,0,0,2-2.57V9.821A2.946,2.946,0,0,0,14.1,7ZM5,2.469A.508.508,0,0,1,5.5,2H6v.027A.975.975,0,0,0,6.962,3H9.891A1.112,1.112,0,0,0,11,2.027V2h.56a.454.454,0,0,1,.44.469V7H5Z"/>
+</svg>
+<br>
+Luggage
+</div>
+</div>
+<div class="col-xs-6 nopadding1">
+<div class="deluxetext">
+<svg xmlns="http://www.w3.org/2000/svg" width="23.333" height="14" viewBox="0 0 23.333 14">
+  <path id="Icon_awesome-money-bill-alt" data-name="Icon awesome-money-bill-alt" d="M12.833,12.667H12.25V9.458a.292.292,0,0,0-.292-.292h-.5a.874.874,0,0,0-.485.147l-.559.373a.291.291,0,0,0-.081.4l.324.485a.291.291,0,0,0,.4.081l.017-.011v2.021H10.5a.292.292,0,0,0-.292.292v.583a.292.292,0,0,0,.292.292h2.333a.292.292,0,0,0,.292-.292v-.583A.292.292,0,0,0,12.833,12.667ZM22.167,4.5h-21A1.167,1.167,0,0,0,0,5.667V17.333A1.167,1.167,0,0,0,1.167,18.5h21a1.167,1.167,0,0,0,1.167-1.167V5.667A1.167,1.167,0,0,0,22.167,4.5ZM1.75,16.75V14.417A2.333,2.333,0,0,1,4.083,16.75Zm0-8.167V6.25H4.083A2.333,2.333,0,0,1,1.75,8.583Zm9.917,7a3.826,3.826,0,0,1-3.5-4.083,3.825,3.825,0,0,1,3.5-4.083,3.825,3.825,0,0,1,3.5,4.083A3.826,3.826,0,0,1,11.667,15.583Zm9.917,1.167H19.25a2.333,2.333,0,0,1,2.333-2.333Zm0-8.167A2.333,2.333,0,0,1,19.25,6.25h2.333Z" transform="translate(0 -4.5)"/>
+</svg>
+<br>
+<a href="#">Deluxe <i class="fa fa-pencil"></i></a>
+</div>	
+</div>	
+</div>	
+</div>	
+</div>		
+</div>	
+</div>
+<div class="col-sm-2 nopadding">
+<div class="flightpricearea">
+<div class="text-center">$1,525</div>
+</div>	
+</div>	
+</div>	
+</div>
+<div class="flightlistboxarea">
+<div class="row nopaddingarea">
+<div class="col-sm-10 nopadding">
+<div class="flightlistbox">
+<div class="row">
+<div class="col-sm-3">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="50" valign="top"><div class="flightlogo"><img src="img/flightlogo.jpg" alt=""></div>	</td>
+<td><div class="flightname">Kenya Airways<br>
+<span>Operated by KLM</span></div></td>
+</tr>
+</tbody>
+</table>	
+</div>
+<div class="col-sm-6 rowmargin10">
+<div class="row padding5pxarea">
+<div class="col-sm-3 col-xs-3 padding5px">
+<div class="flightdeparturearea">
+<div class="flighttimingblack">10:25 am</div>
+<div class="airporttextsmall">E.A.T</div>
+</div>
+</div>
+<div class="col-sm-6 col-xs-6 padding5px">
+<div class="flightdistanceborder">
+<div class="flightstopcirclearea">
+<div class="flightdurationtime">14Hr 40Min</div>
+<div class="flightstopcircle"></div>
+<div class="flightstop">Non-Stop</div>
+</div>
+</div>
+</div>
+<div class="col-sm-3 col-xs-3 padding5px">
+<div class="flightarrivalarea">
+<div class="flighttimingblack">5:05 pm</div>
+<div class="airporttextsmall">Los Angeles LAX</div>
+</div>
+</div>
+</div>	
+</div>
+<div class="col-sm-3 rowmargin10">
+<div class="row nopaddingarea1">
+<div class="col-xs-6 nopadding1">
+<div class="luggagearea">
+<svg id="Group_1016" data-name="Group 1016" xmlns="http://www.w3.org/2000/svg" width="17" height="30" viewBox="0 0 17 30">
+  <path id="Path_385" data-name="Path 385" d="M14.1,7H13V2.469A1.456,1.456,0,0,0,11.56,1H11V.94A1.086,1.086,0,0,0,9.891,0H6.962A.948.948,0,0,0,6,.94V1H5.5A1.509,1.509,0,0,0,4,2.469V7H2.753A2.818,2.818,0,0,0,0,9.821V26.275A2.721,2.721,0,0,0,2,28.89,1.11,1.11,0,0,0,3.109,30H4a1,1,0,0,0,1-1h7a1,1,0,0,0,1,1h1a1,1,0,0,0,1-1v-.154a2.858,2.858,0,0,0,2-2.57V9.821A2.946,2.946,0,0,0,14.1,7ZM5,2.469A.508.508,0,0,1,5.5,2H6v.027A.975.975,0,0,0,6.962,3H9.891A1.112,1.112,0,0,0,11,2.027V2h.56a.454.454,0,0,1,.44.469V7H5Z"/>
+</svg>
+<br>
+Luggage
+</div>
+</div>
+<div class="col-xs-6 nopadding1">
+<div class="deluxetext">
+<svg xmlns="http://www.w3.org/2000/svg" width="23.333" height="14" viewBox="0 0 23.333 14">
+  <path id="Icon_awesome-money-bill-alt" data-name="Icon awesome-money-bill-alt" d="M12.833,12.667H12.25V9.458a.292.292,0,0,0-.292-.292h-.5a.874.874,0,0,0-.485.147l-.559.373a.291.291,0,0,0-.081.4l.324.485a.291.291,0,0,0,.4.081l.017-.011v2.021H10.5a.292.292,0,0,0-.292.292v.583a.292.292,0,0,0,.292.292h2.333a.292.292,0,0,0,.292-.292v-.583A.292.292,0,0,0,12.833,12.667ZM22.167,4.5h-21A1.167,1.167,0,0,0,0,5.667V17.333A1.167,1.167,0,0,0,1.167,18.5h21a1.167,1.167,0,0,0,1.167-1.167V5.667A1.167,1.167,0,0,0,22.167,4.5ZM1.75,16.75V14.417A2.333,2.333,0,0,1,4.083,16.75Zm0-8.167V6.25H4.083A2.333,2.333,0,0,1,1.75,8.583Zm9.917,7a3.826,3.826,0,0,1-3.5-4.083,3.825,3.825,0,0,1,3.5-4.083,3.825,3.825,0,0,1,3.5,4.083A3.826,3.826,0,0,1,11.667,15.583Zm9.917,1.167H19.25a2.333,2.333,0,0,1,2.333-2.333Zm0-8.167A2.333,2.333,0,0,1,19.25,6.25h2.333Z" transform="translate(0 -4.5)"/>
+</svg>
+<br>
+<a href="#">Deluxe <i class="fa fa-pencil"></i></a>
+</div>	
+</div>	
+</div>	
+</div>	
+</div>		
+</div>	
+</div>
+<div class="col-sm-2 nopadding">
+<div class="flightpricearea">
+<div class="text-center">$1,525</div>
+</div>	
+</div>	
+</div>	
+</div>	
+	
+<div class="side-heading">Stay Options</div>
+<div class="bookingoptionboxarea">
+<div class="row nopaddingarea">
+<div class="col-sm-10 nopadding">
+<div class="bookingoptionlistbox">
+<div class="row">
+<div class="col-sm-3 col-xs-12">
+<div class="row padding5pxarea">
+<div class="col-xs-3 padding5px">
+<div class="bookingoptionimg"><img src="img/hotel_room.jpg" alt=""/></div>	
+</div>
+<div class="col-xs-8 padding5px">
+<div class="bookingoptionname">Hotel Name<br>
+<span>City, County</span></div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 rowmargin10">
+<div class="textblack14">DELUXE</div>
+<div class="textgray12">Room type</div>	
+</div>
+<div class="col-sm-6 col-xs-6 rowmargin10">
+<div class="textblack14">3 Nights</div>
+<div class="textgray12">Duration</div>	
+</div>	
+</div>		
+</div>	
+</div>
+<div class="col-sm-2 nopadding">
+<div class="bookingoptionpricearea">
+<div class="text-center">$1,525</div>
+</div>	
+</div>	
+</div>	
+</div>	
+	
+<div class="side-heading">Transfer Options</div>
+<div class="bookingoptionboxarea">
+<div class="row nopaddingarea">
+<div class="col-sm-10 nopadding">
+<div class="bookingoptionlistbox">
+<div class="row">
+<div class="col-sm-3 col-xs-12">
+<div class="row padding5pxarea">
+<div class="col-xs-3 padding5px">
+<div class="bookingoptionimg"><img src="img/hotel_room.jpg" alt=""/></div>	
+</div>
+<div class="col-xs-8 padding5px">
+<div class="bookingoptionname">Uber<br>
+<span>Operator</span></div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 rowmargin10">
+<div class="textblack14">XYZ Airport 10:00am</div>
+<div class="textgray12">Pick up</div>	
+</div>
+<div class="col-sm-3 col-xs-6 rowmargin10">
+<div class="textblack14">XYZ Airport 12:00pm</div>
+<div class="textgray12">Drop off</div>	
+</div>	
+<div class="col-sm-3 col-xs-6 rowmargin10">
+<div class="textblack14">4 Pax Saloon car</div>
+<div class="textgray12">Type</div>	
+</div>	
+</div>		
+</div>	
+</div>
+<div class="col-sm-2 nopadding">
+<div class="bookingoptionpricearea">
+<div class="text-center">$1,525</div>
+</div>	
+</div>	
+</div>	
+</div>
+	
+<div class="side-heading">Things to do</div>
+<div class="bookingoptionboxarea">
+<div class="row nopaddingarea">
+<div class="col-sm-10 nopadding">
+<div class="bookingoptionlistbox">
+<div class="row">
+<div class="col-sm-3 col-xs-12">
+<div class="row padding5pxarea">
+<div class="col-xs-3 padding5px">
+<div class="bookingoptionimg"><img src="img/hotel_room.jpg" alt=""/></div>	
+</div>
+<div class="col-xs-8 padding5px">
+<div class="bookingoptionname">Dune Bashing<br>
+<span>Tour name</span></div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 rowmargin10">
+<div class="textblack14">Pickup | 10:00am</div>
+<div class="textgray12">Pick up</div>	
+</div>
+<div class="col-sm-3 col-xs-6 rowmargin10">
+<div class="textblack14">Drop off | 12:00pm</div>
+<div class="textgray12">Drop off</div>	
+</div>	
+<div class="col-sm-3 col-xs-6 rowmargin10">
+<div class="textblack11">Lorem ipsum dolor sit amet, consetetur sadipscing
+elitr, sed diam nonumy eirmod tempor</div>	
+</div>	
+</div>		
+</div>	
+</div>
+<div class="col-sm-2 nopadding">
+<div class="bookingoptionpricearea">
+<div class="text-center">$1,525</div>
+</div>	
+</div>	
+</div>	
+</div>	
+	
+<div class="side-heading">Extras</div>
+<div class="sideheading"><h5>Payment terms</h5></div>	
+<div class="infotextbox">
+<div class="infotxt">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.<br>
+<br>
+At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum</div>	
+</div>	
+
+<div class="sideheading"><h5>Terms and conditions for cancellations</h5></div>	
+<div class="infotextbox">
+<div class="infotxt">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.<br>
+<br>
+At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum</div>	
+</div>	
+	
+<div class="sideheading"><h5>+ Insurance</h5></div>	
+<div class="row">
+<div class="col-md-3 col-sm-4">
+<div class="insurancebox">
+<div class="insuranceheading">INSURANCE OPTION 1</div>
+<div class="insuranceboxcont">
+<ul>
+<li>Stet clita kasd gubergre</li>
+<li>Stet clita kasd gubergre</li>
+<li>Stet clita kasd gubergre</li>
+<li>Stet clita kasd gubergre</li>	
+</ul>	
+<div class="textgray12 topmargin20"><span class="textgreen15med">$21,070</span><br>
+*Total price
+including all taxes</div>	
+</div>	
+</div>	
+</div>
+<div class="col-md-6 col-sm-4">
+	
+</div>
+<div class="col-md-3 col-sm-4">
+<div class="textblack14 topmargin30">Total trip price</div>
+<div class="price">$21070 inc tax</div>
+<div class="note">*Total price including all taxes</div>
+<div class="topmargin10"><a href="invoice.html"><button class="submit_btn1">GENERATE INVOICE ></button></a></div>	
+</div>	
+</div>	
+
+	
+
+</section>
+</div>
+<!-- /.content-wrapper -->
+	
+<!-- Footer start here -->
+<div class="footer">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 left-mob-center">
+<div class="poweredbyarea">
+Powered by &nbsp; <img src="img/sidebar_logo.png">		
+</div>	
+</div>
+<div class="col-sm-6 right-mob-center">
+<div class="footerlinks"><a href="#">Home</a> <a href="#">About</a> <a href="#">Careers</a> <a href="#">Terms of service</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<!-- Footer end here -->	
+
+</div>
+<!-- ./wrapper --> 
+<!-- REQUIRED JS SCRIPTS --> 
+<!-- AdminLTE App --> 
+	
+
+	
+	
+<script src="js/adminlte.min.js"></script> 
+<script>
+(function($){
+$(window).on("load",function(){
+
+$("#myModal .modal-body").mCustomScrollbar({
+setHeight:340,
+theme:"minimal-dark"
+});
+
+$(".accordion .panel-body").mCustomScrollbar({
+setHeight:300,
+theme:"dark-3"
+});
+
+$("#myTab .tab-pane").mCustomScrollbar({
+setHeight:280,
+theme:"inset-2-dark"
+});
+
+});
+})(jQuery);
+</script>
+	
+<script>
+window.onscroll = function() {myFunction()};
+
+var header = document.getElementById("myHeader");
+var sticky = header.offsetTop;
+
+function myFunction() {
+  if (window.pageYOffset > sticky) {
+    header.classList.add("sticky");
+  } else {
+    header.classList.remove("sticky");
+  }
+}
+</script>	
+	
+</body>
+</html>

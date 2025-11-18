@@ -1,0 +1,688 @@
+body {
+	background: #fafafa;
+	margin:0px;
+	padding:0px;
+	font-family: 'Muli';
+	font-size:13px;
+	color:#606161;
+	font-weight:400;
+}
+.mainwrapper {
+	font-family: 'Muli';
+	margin: 0px 0px;
+	padding: 0px 0px;
+}
+.right-mob-left {
+	text-align: right;
+}
+.right-mob-center {
+	text-align: right;
+}
+.left-mob-center {
+	text-align: left;
+}
+.left-mob-right {
+	text-align: left;
+}
+.center-mob-left {
+	text-align:center;	
+}
+.center-mob-right {
+	text-align:center;	
+}
+.right-mobtab-left {
+	text-align: right;
+}
+.nopaddingarea {
+	padding:0px 15px;	
+}
+.nopadding {
+	padding:0px;	
+}
+.nopaddingarea1 {
+	padding:0px 14px;	
+}
+.nopadding1 {
+	padding:1px;	
+}
+.padding5pxarea {
+	padding:0px 10px;	
+}
+.padding5px {
+	padding:0px 5px;	
+}
+.topmargin5 {
+	margin-top:5px;	
+}
+.topmargin10 {
+	margin-top:10px;	
+}
+.topmargin20 {
+	margin-top:20px;	
+}
+.topmargin30 {
+	margin-top:30px;	
+}
+.topmargin40 {
+	margin-top:40px;	
+}
+.topmargin50 {
+	margin-top:50px;	
+}
+.topmargin60 {
+	margin-top:60px;	
+}
+.topmargin70 {
+	margin-top:70px;	
+}
+.topmargin120 {
+	margin-top:120px;	
+}
+.rowmargindesk30 {
+	margin-top: 30px;
+}
+.rowmargindesk20 {
+	margin-top: 20px;
+}
+.rowmargindesk10 {
+	margin-top: 10px;
+}
+	
+/****************************************************************************************************
+Topband Css Start here
+****************************************************************************************************/
+.topband {
+	position:absolute;
+	width:100%;
+	z-index:99;
+	padding: 0px 50px;
+}
+.toplinks {
+	padding: 0px;
+}
+.toplinks ul {
+	margin:0px 0px 0px 0px;
+	padding:0px 0px;
+}
+.toplinks ul li {
+	list-style-type: none;
+	display:inline-block;
+	margin-left: 15px;
+	padding: 0px 0px;
+	vertical-align:top;	
+}
+.homelogo{
+	margin-top: 30px;
+}
+.homelogo img{
+	width: auto;
+	height: 80px;
+}
+.dropdownbtn {
+	background:none;
+	padding:0px;
+	margin: 0px 0px 0px 0px;
+	font-size:17px;
+	font-weight: 700;
+	color:#fff;
+	border:none;
+	width:100%;
+	border-radius:0px;
+	text-align: right;
+}
+.dropdownbtn:focus {
+	outline: none;
+}
+.dropdownbtn2 {
+	background:none;
+	padding:0px;
+	margin: 0px 0px 0px 0px;
+	font-size:17px;
+	font-weight: 700;
+	color:#606060;
+	border:none;
+	width:100%;
+	border-radius:0px;
+	text-align: right;
+}
+.dropdownbtn2:focus {
+	outline: none;
+}
+.currencydropdown {
+	padding:0px 0px;
+	font-size:13px;
+	color:#2f3889;
+	border:none;
+	-webkit-appearance: none !important;
+	background: url(../img/selectarrow.png) no-repeat right center !important;
+	width:50px;
+	border-radius:0px;
+}
+.menulogobg {
+	padding:10px 0px;
+}
+.logo {
+	margin:0px;	
+	position: relative;
+	z-index: 9;
+}
+.toprightbtnarea {
+	margin-top: 18px;
+	text-align: right;
+}
+.menu {
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+
+
+/****************************************************************************************************
+Collage Css Start here
+****************************************************************************************************/
+
+.collage {
+	background: #000;
+	opacity: 1;
+	margin: 0px;
+	padding: 0px;
+}
+.tagline {
+	position:absolute;
+	width:100%;
+	z-index:98;
+	margin-top:230px;
+	padding: 0px 50px;
+	font-size:60px;
+	color:#fff;
+	text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+	font-weight:700;
+}
+.taglinesub {
+	font-size:19px;
+	color:#fff;
+	font-weight: 700;
+	line-height: 25px;
+}
+.taglineshape {
+	background:#fff;
+	width:7px;
+	border-radius:0px 5px 5px 0px;	
+}
+.explorebtn{
+	color: #fff;
+	font-size: 13px;
+	margin-top: 20px;
+}
+.explorebtn a{
+	background-color: #01aab1;
+	color: #fff;
+	font-size: 13px;
+	text-transform: uppercase;
+	font-weight: 700;
+	padding: 11px 50px;
+	display: inline-block;
+	transition: 0.4s;
+	text-decoration: none;
+	letter-spacing: 0.1em;
+}
+.explorebtn a:hover{
+	background-color: #009AA0;
+	color: #fff;
+}
+.collageform {
+	position:relative;
+	z-index:11;
+	margin-top:-100px;
+	width:100%;
+	background:none;
+}
+.collageformbg {
+	background:#fff;
+	padding:35px;
+}
+.formpopup {
+	background-color: #fff;
+	position: absolute;
+	z-index: 11;
+	-webkit-box-shadow: 0px 6px 10px 4px rgba(0,0,0,0.20);
+	-moz-box-shadow: 0px 6px 10px 4px rgba(0,0,0,0.20);
+	box-shadow: 0px 6px 10px 4px rgba(0,0,0,0.20);
+	width: 290px;
+	border-radius: 5px;
+	margin-top: 1px;
+	float: right;
+}
+.ArrowSelectionUp2 {
+	width: 0;
+	height: 0;
+	margin-top: -15px;
+	margin-left:30px;
+	position: absolute;
+	z-index: -99999;
+}
+.ArrowSelectionUp2 span {
+	display: inline-block;
+	transform: scaleX(2.0);
+	color: #fff;
+	text-shadow: 0px -3px 3px rgba(0,0,0,0.1);
+	font-size: 15px;
+}
+.formpopupheading {
+	font-size:16px;
+	color:#2b2f2b;
+	line-height:20px;
+	font-weight:400;
+	margin-bottom:10px;
+	padding-bottom:10px;
+	border-bottom:solid 1px #cbcbcb;
+}
+.formpopupcontent {
+	margin: 15px 15px;
+}
+.textgray13 {
+	font-size:13px;
+	color:#727272;
+	line-height:18px;
+}
+.textblack13 {
+	font-size:13px;
+	color:#000;
+	line-height:18px;
+}
+.txtblack13pxbold {
+	font-size:13px;
+	color:#000;
+	line-height:18px;
+	font-weight: 700;
+}
+.textblack14 {
+	font-size:14px;
+	color:#000;
+	line-height:22px;
+}
+.textblack14bold {
+	font-size:14px;
+	color:#000;
+	line-height:22px;
+	font-weight: 700;
+}
+.addroombox {
+	margin-bottom: 10px;
+}
+
+/****************************************************************************************************
+Toggle css start here
+****************************************************************************************************/
+
+.slider {
+	display: none;
+}
+.slider2 {
+	display: none;
+}
+.collapseSlider {
+	display: none;
+}
+.sliderExpanded .collapseSlider {
+	display: block;
+	clear: both;
+}
+.sliderExpanded .expandSlider {
+	display: none;
+}
+.slideropen {
+	display: block;
+}
+.slideropen2 {
+	display: none;
+}
+
+.userimg{
+	background-color: #fff;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+}
+.topdropdown{
+	margin-top: 55px;
+}
+.topdropdown ul{
+	padding: 0px;
+	margin: 0px;
+	float: right;
+}
+.topdropdown li{
+	display: inline-block;
+	list-style: none;
+	width: 40px;
+	height: 35px;
+	line-height: 30px;
+}
+.topdropdown li:last-child{
+	display: inline-block;
+	list-style: none;
+	width: auto;
+	height: 35px;
+}
+.dropdown-menu{
+	
+}
+.dropdown-menu li{
+	display: block;
+	width: 100% !important;
+}
+.bell{
+    color: #fff;
+    font-size: 20px !important;
+}
+.destinationarea {
+	margin: 70px 40px;
+}
+.fithomeheading {
+	font-size: 30px;
+	color: #1a1a1a;
+	line-height: 30px;
+	font-weight: 700;
+}
+.fithomeheading h2 {
+	font-size: 30px;
+	color: #1a1a1a;
+	line-height: 30px;
+	font-weight: 700;
+	margin-top: 0px;
+	margin-bottom: 30px;
+}
+.destinationsbox {
+	margin-bottom: 30px;
+}
+.destinationsboximg {
+	position: relative;
+	background-color: #000;
+}
+.destinationsboximg img {
+	width: 100%;
+	height: 500px;
+	opacity: 1;
+	-webkit-transition: .3s ease-in-out;
+	transition: .3s ease-in-out;
+	object-fit: cover;
+	object-position: 50% 50%;
+}
+.destinationsboximg img:hover {
+	opacity: 0.4;
+}
+.shade1 {
+	background: rgba(0,0,0,0.7);
+	width: 100%;
+	padding: 20px 20px;
+	position: absolute;
+	bottom: 0;
+	z-index: 9;
+}
+.destinationsboxheading {
+	width: 100%;
+}
+.destinationsboxheading h4 {
+	font-size: 26px;
+	color: #fff;
+	font-weight: 700;
+	line-height: 28px;
+	margin-top: 0px;
+	margin-bottom: 15px;
+}
+.destinationsboxheading h4 a {
+	color: #fff;
+	text-decoration: none;
+}
+.destinationsboxtext {
+	font-size: 18px;
+	color: #fff;
+	line-height: 24px;
+}
+.destinationname {
+	position: absolute;
+	z-index: 99;
+	margin-top: 30px;
+	margin-left: 30px;
+}
+.destinationname h3 {
+	font-size: 40px;
+	color: #fff;
+	font-weight: 700;
+	line-height: 40px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+.explorekenyabox {
+	margin: 0px 15px;
+}
+.explorekenyaboximg {
+	position: relative;
+	background-color: #000;
+}
+.explorekenyaboximg img {
+	width: 100%;
+	height: 550px;
+	opacity: 1;
+	-webkit-transition: .3s ease-in-out;
+	transition: .3s ease-in-out;
+	object-fit: cover;
+	object-position: 50% 50%;
+}
+.explorekenyaboximg img:hover {
+	opacity: 0.4;
+}
+.shade2 {
+	background: #f7941f;
+	width: 100%;
+	padding: 20px 20px;
+	position: absolute;
+	bottom: 0;
+	z-index: 9;
+}
+.explorekenyaboxheading {
+	width: 100%;
+}
+.explorekenyaboxheading h3 {
+	font-size: 25px;
+	color: #fff;
+	font-weight: 700;
+	line-height: 25px;
+	margin-top: 0px;
+	margin-bottom: 15px;
+}
+.explorekenyaboxheading h3 a {
+	color: #fff;
+	text-decoration: none;
+}
+.explorekenyaboxtext {
+	font-size: 14px;
+	color: #fff;
+	line-height: 22px;
+}
+.newsletterarea {
+	background: #fff;
+	padding: 50px 0px;
+	margin-bottom: 50px;
+} 
+.newsletterarea h4 {
+	font-size: 20px;
+	color: #03aab0;
+	font-weight: 700;
+	line-height: 22px;
+	margin-top: 0px;
+	margin-bottom: 30px;
+	text-align: center;
+}
+.footerhome {
+	background: #e6e6e6;
+	padding: 40px 0px;
+	text-align: center;
+}
+.footerhome ul {
+	margin: 0px 0px;
+	padding: 0px 0px;
+}
+.footerhome ul li {
+	list-style-type: none;
+	display: inline-block;
+	margin: 0px 0px;
+	padding: 0px 10px;
+	font-size: 14px;
+	color: #03aab0;
+}
+.footerhome ul li a {
+	color: #03aab0;
+	text-decoration: none;
+}
+.footerhome ul li a:hover {
+	color: #f7941f;
+	text-decoration: none;
+}
+.footerhometext {
+	font-size:13px;
+	color:#a1a1a1;
+	line-height:18px;
+}
+
+/****************************************************************************************************
+Media Query css start here
+****************************************************************************************************/
+
+@media screen and (max-width : 1024px) {
+
+}
+
+@media screen and (max-width : 900px) {
+
+.rowmargintabmob30 {
+	margin-top:30px;
+}
+.rowmargintabmob20 {
+	margin-top: 20px;
+}
+.rowmargintabmob10 {
+	margin-top:10px;
+}
+.topmargin120{
+	margin-top: 0px;
+}
+.collageformbg {
+    padding: 20px 20px;
+}
+.destinationarea {
+	margin: 50px 0px;
+}	
+.destinationsboxheading h4 {
+	font-size: 22px;
+	line-height: 24px;
+}
+.destinationsboxtext {
+	font-size: 14px;
+	line-height: 20px;
+}
+	
+}
+
+@media screen and (max-width : 767px) {
+
+.rowmargin30 {
+	margin-top:30px;
+}
+.rowmargin20 {
+	margin-top:20px;
+}
+.rowmargin10 {
+	margin-top:10px;
+}
+.right-mob-left {
+	text-align:left;
+}
+.right-mob-center {
+	text-align:center;
+}
+.left-mob-center {
+	text-align:center;
+}
+.left-mob-right {
+	text-align:right;
+}
+.center-mob-left {
+	text-align:left;
+}
+.center-mob-right {
+	text-align:right;
+}
+.rowmargindesk30 {
+	margin-top: 0px;
+}
+.rowmargindesk20 {
+	margin-top: 0px;
+}
+.rowmargindesk10 {
+	margin-top: 0px;
+}
+.hidemob{
+	display: none;
+}
+.toplinks ul li {
+	margin-left: 7px;
+	margin-right: 7px;
+}
+.topband {
+	padding: 0px 0px;
+}
+.collageformbg {
+    padding: 20px 0px;
+}
+.topdropdown {
+    margin-top: 8px;
+}
+.homelogo {
+    margin-top: 10px;
+}
+.tagline {
+	display: none;
+}
+.explorekenyabox {
+	margin: 0px 0px;
+}	
+
+}
+
+@media screen and (max-width : 768px) {
+.collageform {
+    margin-top: -45px;
+}
+.topdropdown {
+    margin-top: 8px;
+}
+.homelogo {
+    margin-top: 10px;
+}
+.tagline {
+	margin-top:125px;
+	padding: 0px 50px;
+	font-size:36px;
+}
+.taglinesub {
+	font-size:15px;
+	line-height: 20px;
+}	
+}
+
+@media screen and (max-width : 480px) {
+.collageform {
+    margin-top: 15px;
+}	
+}
+
+@media screen and (max-width : 375px) {
+
+}
+
+@media screen and (max-width : 320px) {
+
+}
+
+

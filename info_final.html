@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />	
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/skin-blue.min.css">
+
+<!-- jQuery 3 -->
+<script src="js/jquery.min.js"></script>
+	
+<!-- Bootstrap 3.3.7 -->
+<script src="js/bootstrap.min.js"></script>
+	
+<!-- Toggle start here-->
+<script type="text/javascript">
+function toggleSlides(){
+$('.toggler').click(function(e){
+    var id=$(this).attr('id');
+    var widgetId=id.substring(id.indexOf('-')+1,id.length);
+    $('#'+widgetId).slideToggle();
+    $(this).toggleClass('sliderExpanded');
+    $('.closeSlider').click(function(){
+            $(this).parent().hide('slow');
+            var relatedToggler='toggler-'+$(this).parent().attr('id');
+            $('#'+relatedToggler).removeClass('sliderExpanded');
+    });
+});
+};
+$(function(){
+toggleSlides();
+});
+</script>
+<!-- Toggle end here-->	
+	
+</head>
+
+<body class="hold-transition skin-blue sidebar-mini">
+	
+<!--Enquire Model start-->
+<div id="tourenquire" class="modal fade" role="dialog">
+<div class="modal-dialog modal-lg">
+<!-- Modal content-->
+<div class="modal-content">
+<div class="modal-header"><h5 class="modal-title" id="exampleModalLabel">Enquire</h5></div>		
+<div class="modal-body">
+<div class="sideheading"><h2>Theme Park Special Dubai Holiday</h2></div>	
+<div class="textgreen15med ">Personal Information</div>	
+<div class="row topmargin10">
+<div class="col-sm-2">
+<div class="form-group">
+<select class="generaltextfieldselect">
+<option>Mr</option>	
+</select>	
+</div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="First Name"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Surname"></div>	
+</div>
+<div class="col-sm-4">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Email ID:"></div>	
+</div>
+</div>	
+<div class="row">
+<div class="col-sm-5">
+<div class="form-group">
+<div class="row padding5pxarea">
+<div class="col-xs-3 padding5px">
+<input type="text" class="generaltextfield" placeholder="Code">
+</div>
+<div class="col-xs-9 padding5px">
+<input type="text" class="generaltextfield" placeholder="Mobile No">
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Travel Date"></div>	
+</div>
+
+</div>
+	
+<div class="textgreen15med topmargin10">Address Information</div>	
+<div class="row topmargin10">
+<div class="col-sm-8">
+<div class="form-group"><textarea class="generaltextfield" rows="3" placeholder="Address"></textarea></div></div>
+<div class="col-sm-4">
+<div class="form-group">
+<div class="row padding5pxarea">
+<div class="col-xs-3 padding5px">
+<input type="text" class="generaltextfield" placeholder="Code">
+</div>
+<div class="col-xs-9 padding5px">
+<input type="text" class="generaltextfield" placeholder="Phone No">
+</div>
+</div>	
+</div>	
+</div>
+</div>	
+	
+<div class="textgreen15med topmargin10">Passenger Information</div>	
+<div class="row topmargin10">
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Adult"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Child"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Infant"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group pricefromtext">Total<br>
+05</div>	
+</div>	
+</div>
+	
+<div class="form-group"><textarea class="generaltextfield" rows="3" placeholder="Special Note"></textarea></div>	
+
+<div class="text-right"><button class="submit_btn2">Submit</button> <button class="submit_btn3" data-dismiss="modal">Close</button></div>	
+
+</div>
+</div>
+</div>
+</div>
+<!--Enquire Model end-->	
+	
+<div class="wrapper"> 
+
+<!-- Main Header -->
+<header class="main-header"> 
+<!-- Logo --> 
+<div class="logo"><a href="index.html">Company Name Here</a></div>	 
+
+<!-- Header Navbar -->
+<nav class="navbar navbar-static-top" role="navigation"> 
+
+<!-- Navbar Right Menu -->
+<div class="navbar-custom-menu">
+<ul class="nav navbar-nav">
+<!-- Shopping Cart Menu -->
+<li class="dropdown notifications-menu"> 
+<!-- Menu toggle button --> 
+<a href="#" class="dropdown-toggle"> <i class="fa fa-shopping-cart"></i></a>
+<ul class="dropdown-menu">
+<li class="header">You have 10 notifications</li>
+<li> 
+<!-- Inner Menu: contains the notifications -->
+<ul class="menu">
+<li><!-- start notification --> 
+<a href="#"> <i class="fa fa-users text-aqua"></i> 5 new members joined today </a> </li>
+<!-- end notification -->
+</ul>
+</li>
+<li class="footer"><a href="#">View all</a></li>
+</ul>
+</li>
+	
+<!-- Messages: style can be found in dropdown.less-->
+<li class="dropdown messages-menu"> 
+
+
+<!-- Menu toggle button --> 
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><div class="mailnotification"></div>
+<i class="fa fa-envelope"></i></a>
+<ul class="dropdown-menu">
+<li class="header">You have 4 messages</li>
+<li> 
+<!-- inner menu: contains the messages -->
+<ul class="menu">
+<li><!-- start message --> 
+<a href="#">
+<div class="pull-left"> 
+<!-- User Image --> 
+<img src="img/user2-160x160.jpg" class="img-circle" alt="User Image"> </div>
+<!-- Message title and timestamp -->
+<h4> Support Team <small><i class="fa fa-clock-o"></i> 5 mins</small> </h4>
+<!-- The message -->
+<p>Lorem dolor ipsum sit amet</p>
+</a> </li>
+<!-- end message -->
+</ul>
+<!-- /.menu --> 
+</li>
+<li class="footer"><a href="#">See All Messages</a></li>
+</ul>
+</li>
+<!-- /.messages-menu --> 	
+	
+<!-- User Account Menu -->
+<li class="dropdown user user-menu"> 
+<!-- Menu Toggle Button --> 
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"> 
+<i class="fa fa-user"></i>
+</a>
+<ul class="dropdown-menu">
+<!-- The user image in the menu -->
+<li class="user-header"> <img src="img/user2-160x160.jpg" class="img-circle" alt="User Image">
+<p> Ayaz Ahmed - Web Developer <small>Member since Nov. 2012</small> </p>
+</li>
+<!-- Menu Body -->
+<li class="user-body">
+<div class="row">
+<div class="col-xs-4 text-center"> <a href="#">Followers</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Sales</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Friends</a> </div>
+</div>
+<!-- /.row --> 
+</li>
+<!-- Menu Footer-->
+<li class="user-footer">
+<div class="pull-left"> <a href="#" class="btn btn-default btn-flat">Profile</a> </div>
+<div class="pull-right"> <a href="#" class="btn btn-default btn-flat">Sign out</a> </div>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</nav>
+</header>
+	
+<!-- Content Wrapper. Contains page content -->
+<div class="innercontentarea">
+<div class="container-fluid">
+<div class="row">
+<div class="col-md-9">
+<div class="packagedetailsbox" style="margin-top: 0px;">
+<div class="infobox_servicescont">
+<h2>Your Flight Details</h2>
+<div class="flightbox">
+<div class="flightboxheading">
+<div class="row">
+<div class="col-sm-6">Mumbai - Jeddah</div>
+<div class="col-sm-6 texttourduration14 right-mob-left rowmargin10">Total Duration: 2h 35m <span>Non Stop</span></div>
+</div>
+</div>
+<div class="flightboxcont">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-4 col-xs-5 padding5px">
+<div class="departurearea">
+<div class="flighttiming">18:00 (BOM)</div>
+<div class="airporttext">
+<span class="hidemob">Chhatrapati Shivaji International Airport </span> Mumbai</div>
+<div class="flightdate">Sun Oct 20, 2019</div>
+</div>
+</div>
+<div class="col-sm-4 col-xs-2 padding5px">
+<div class="distanceborder">
+<div class="distancecircle">
+<div class="row">
+<div class="col-xs-6">
+<div class="distancecircle_left">
+</div>
+</div>
+<div class="col-xs-6">
+<div class="distancecircle_right">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-4 col-xs-5 padding5px">
+<div class="arrivalarea">
+<div class="flighttiming">22:35 (JED)</div>
+<div class="airporttext">
+<span class="hidemob">King Abdulaziz International Airport </span>Saudi Arabia</div>
+<div class="flightdate">Sun Oct 20, 2019</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-3 padding5px rowmargin20">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td valign="top" width="50" class="flightlogo"><img src="img/indigo_logo.jpg" alt=""></td>
+<td>
+<div class="row padding5pxarea">
+<div class="col-md-12 col-xs-6 padding5px">
+<div class="flightname"> Indigo<br />
+<span>IN-5114</span></div>
+</div>
+<div class="col-md-12 col-xs-6 padding5px">
+<div class="airlineclass">
+<span>Class</span> Economy</div>
+</div>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="flightbox">
+<div class="flightboxheading">
+
+<div class="row">
+<div class="col-sm-6">Jeddah - Mumbai </div>
+<div class="col-sm-6 texttourduration14 right-mob-left rowmargin10">Total Duration: 2h 10m <span>Non Stop</span></div>
+</div>
+</div>
+<div class="flightboxcont">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-4 col-xs-5 padding5px">
+<div class="departurearea">
+<div class="flighttiming">06:05 (JED)</div>
+<div class="airporttext">
+<span class="hidemob">King Abdulaziz International Airport </span>Saudi Arabia</div>
+<div class="flightdate">Thu Oct 31, 2019</div>
+</div>
+</div>
+<div class="col-sm-4 col-xs-2 padding5px">
+<div class="distanceborder">
+<div class="distancecircle">
+<div class="row">
+<div class="col-xs-6">
+<div class="distancecircle_left">
+</div>
+</div>
+<div class="col-xs-6">
+<div class="distancecircle_right">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-4 col-xs-5 padding5px">
+<div class="arrivalarea">
+<div class="flighttiming">08:15 (BOM)</div>
+<div class="airporttext">
+<span class="hidemob">Chhatrapati Shivaji International Airport </span> Mumbai</div>
+<div class="flightdate">Thu Oct 31, 2019</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-3 padding5px rowmargin20">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td valign="top" width="50" class="flightlogo"><img src="img/indigo_logo.jpg" alt=""></td>
+<td>
+<div class="row padding5pxarea">
+<div class="col-md-12 col-xs-6 padding5px">
+<div class="flightname"> Indigo<br />
+<span>IN-458</span></div>
+</div>
+<div class="col-md-12 col-xs-6 padding5px">
+<div class="airlineclass">
+<span>Class</span> Economy</div>
+</div>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>	    
+</div>   
+    
+<div class="packagedetailsbox">
+<div class="infobox_servicescont">
+<h2>Hotel Details</h2>
+<div class="row">
+<div class="col-sm-2">
+<div><img src="img/hotel_img01.jpg" class="img-responsive"></div>
+<div class="textblue11 topmargin10 text-center"><a href="#">Change</a>   |   <a href="#">Remove</a></div>
+</div>
+<div class="col-sm-7 rowmargin20">
+<h3>Mooreland Hotel Nairobi</h3>
+<div class="starratingtext"><i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i></div>
+<div class="textblack14 topmargin10"><i class="fa fa-map-marker"></i> Upper Hill, Mawensi Road, Nairobi, Kenya,</div>
+<div class="row topmargin20">
+<div class="col-sm-4 col-xs-5">
+<div class="textgray13">Room 1:<br>
+<span class="textblack13bold">2 adults, 0 child</span></div>
+</div>
+<div class="col-sm-8 col-xs-7">
+<div class="textgray13">Room Type:<br>
+<span class="textblack13bold">Superior King Room</span></div>
+</div>
+</div>
+<div class="row padding5pxarea topmargin20">
+<div class="col-sm-4 col-xs-5 padding5px">
+<div class="textgray13">Check-in Date<br>
+<span class="textblack13bold">26 Oct 2019</span></div>
+</div>
+<div class="col-sm-4 col-xs-5 padding5px">
+<div class="textgray13">Check-out Date<br>
+<span class="textblack13bold">31 Oct 2019</span></div>
+</div>
+<div class="col-sm-4 col-xs-2 padding5px">
+<div class="textgray13">Nights<br>
+<span class="textblack13bold">5</span></div>
+</div>
+</div>
+<div class="textgreen13 topmargin20"><a href="#" data-toggle="modal" data-target="#policy"><i class="fa fa-file-text-o"></i> Cancellation Policy</a></div>
+</div>
+<div class="col-sm-3 right-mob-left">
+<div class="onrequestlabel">On Request</div>
+<div class="cancelationlabel topmargin5">Booking Under Cancellation</div>
+</div>
+</div>
+</div>    
+</div>    
+    
+<div class="packagedetailsbox">
+<div class="infobox_servicescont">
+<h2>Transfer Details</h2>
+<div class="row">
+<div class="col-sm-2">
+<div class="transferdetborderbox"><img src="img/transfer_car_img.jpg" class="img-responsive" alt=""/></div>
+<div class="textblue11 topmargin10 text-center"><a href="#">Change</a>   |   <a href="#">Remove</a></div>
+</div>
+<div class="col-sm-5 col-xs-12">
+<div class="textblack14">Journey Types<br>
+
+<span class="textgreen15med">Full Round Transport</span></div>
+</div>
+<div class="col-sm-3 col-xs-7 rowmargin10">
+<div class="transferdetborderbox">Date: 20 / 10 / 2019</div>
+</div>
+<div class="col-sm-2 col-xs-5 rowmargin10">
+<div class="transferdetborderbox">1 Vehicle</div>
+</div>
+
+</div>
+<div class="textgreen15med topmargin15">Sedan - Ford Taurus</div>
+<div class="row topmargin10">
+<div class="col-sm-8">
+<div class="textorange14">Transfer includes</div>
+<div class="infotxt">
+<ul>
+<li>Airport to Hotel (JED-MAK)</li>
+<li>Makkah to Madinah (MAK-MED)</li>
+<li>Madinah Hotel to Airport (MED-JED)</li>
+<li>Hotel to Airport (HOTEL-JED)</li>
+</ul>
+</div>
+</div>
+<div class="col-sm-4 rowmargin20">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td class="text-right"><em>Fully air<br>
+conditioned</em></td>
+<td width="50"><div class="includebox"><img src="img/air_condition.png" alt=""/></div></td>
+</tr>
+<tr>
+<td height="5"></td>
+<td height="5"></td>
+</tr>
+<tr>
+<td class="text-right"><em>Luggage<br>
+up to 6 kg</em></td>
+<td width="50"><div class="includebox"><img src="img/luggage.png" alt=""/></div></td>
+</tr>
+<tr>
+<td height="5"></td>
+<td height="5"></td>
+</tr>
+<tr>
+<td class="text-right"><em>Maximum<br>
+3 - 5 passengers</em></td>
+<td width="50"><div class="includebox"><img src="img/pax.png" alt=""/></div></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>    
+</div>    
+    
+<div class="packagedetailsbox">
+<div class="infobox_servicescont">
+<h2>Your Visa Details</h2>
+<div class="row">
+<div class="col-sm-5 col-xs-12">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td class="transferdetborderbox" width="80"><i class="fa fa-file-text-o" style="font-size:50px; color:#90192c;"></i></td>
+<td width="20">&nbsp;</td>
+<td class="textgray13">Visa type<br>
+<span class="textblack13bold">2 Adults</span><br>
+<br>
+<span class="textblack13bold">SAR 731</span> per person</td>
+</tr>
+</table>
+<div class="textblue11 topmargin10"><a href="#">Remove</a></div>
+</div>
+<div class="col-sm-4 col-xs-6 rowmargin10">
+<div class="textgray13">Country of residence<br>
+<span class="textblack13bold">India</span>
+</div>
+</div>
+<div class="col-sm-3 col-xs-6 rowmargin10">
+<div class="textgray13">Visa cost<br>
+<span class="textblack13bold">SAR 1,462	</span>
+</div>
+</div>
+</div>
+</div>    
+</div>    
+    
+<div class="packagedetailsbox">
+<div class="infobox_servicescont">
+<h2>Your Tour Details</h2>
+<div class="row">
+<div class="col-sm-2">
+<div><img src="img/tour_img01.jpg" class="img-responsive"></div>
+<div class="textblue11 topmargin10 text-center"><a href="#.html">Change</a> | <a href="#.html">Remove</a></div>
+</div>
+<div class="col-sm-7 rowmargin20">
+<h3>City Sightseeing Al Madinah Hop-On Hop-Off Bus Tour</h3>
+<div class="row topmargin20">
+<div class="col-sm-6 col-xs-5">
+<div class="textgray13">Departure Point:<br>
+<span class="textblack13bold">King Saud University, Riyadh Saudi Arabia</span></div>
+</div>
+<div class="col-sm-6 col-xs-7">
+<div class="textgray13">Departure Time:<br>
+<span class="textblack13bold"> 9/8/2019 - 9/8/2021 Thursday - Saturday:03:00 PM - 10:00 PM</span></div>
+</div>
+</div>
+<div class="row topmargin20">
+<div class="col-sm-6 col-xs-5">
+<div class="textgray13">Return Details:<br>
+<span class="textblack13bold">King Saud University, Riyadh Saudi Arabia</span></div>
+</div>
+<div class="col-sm-6 col-xs-5">
+<div class="textgray13">Duration:<br>
+<span class="textblack13bold">3 Hours</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>    
+</div>    
+    
+    
+    
+<div class="text-right topmargin30"><a href="payments.html"><button type="button" class="submit_btn1">Proceed to Pay</button></a></div>
+</div>
+<div class="col-md-3">
+<div class="incl_excl_box">
+<div class="selectedhotelarea">
+<h3>Flight</h3>
+<h5>BOM - NAI</h5>
+<ul>
+<li>20 Oct 2019</li>
+<li><span>1</span> Ticket | <span>2</span> Adults</li>
+</ul>
+</div>	
+<div class="selectedhotelarea">
+<h3>Hotel</h3>
+<h5>Mooreland Hotel Nairobi</h5>	
+<ul>
+<li>Classic Twin Room</li>
+<li><span>1</span> Room: <span>5</span> Nights</li>
+</ul>
+</div>
+<div class="selectedhotelarea">
+<h3>Transfer</h3>
+<h5>Full Round Transport Inc.</h5>
+<ul>
+<li>Car Transfer</li>
+<li>20/10/2019</li>
+<li>2 Adults, 0 Child</li>
+</ul>
+</div>
+<div class="selectedhotelarea">
+<h3>Visa</h3>
+<h5>2 X Adults</h5>
+<ul>
+<li>Nationality: Indian</li>
+</ul>
+</div>
+<div class="selectedhotelarea">
+<h3>Tour</h3>
+<h5>City Sightseeing Al Madinah Hop-On Hop-Off Bus Tour</h5>
+<ul>
+<li>20 Oct 2019</li>
+<li><span>2</span> Adults</li>
+</ul>
+</div>
+<div class="selectedhotelarea">
+<div class="row padding5pxarea">
+<div class="col-xs-6 padding5px">Flight cost</div>
+<div class="col-xs-6 padding5px text-right">
+<div class="textblack13bold">KES 5,200</div></div>
+</div>	
+<div class="row padding5pxarea">
+<div class="col-xs-6 padding5px">Hotel cost</div>
+<div class="col-xs-6 padding5px text-right">
+<div class="textblack13bold">KES 5,200</div></div>
+</div>
+<div class="row padding5pxarea">
+<div class="col-xs-6 padding5px">Transfer cost</div>
+<div class="col-xs-6 padding5px text-right">
+<div class="textblack13bold">KES 5,200</div></div>
+</div>	
+<div class="row padding5pxarea">
+<div class="col-xs-6 padding5px">Tour cost</div>
+<div class="col-xs-6 padding5px text-right">
+<div class="textblack13bold">KES 5,200</div></div>
+</div>
+<div class="row padding5pxarea">
+<div class="col-xs-6 padding5px">Visa cost</div>
+<div class="col-xs-6 padding5px text-right">
+<div class="textblack13bold">KES 5,200</div></div>
+</div>
+</div>
+<div class="row padding5pxarea">
+<div class="col-xs-6 padding5px textblack13bold">Total cost</div>
+<div class="col-xs-6 padding5px text-right">
+<div class="price_orange">KES 10,197</div></div>
+</div>
+
+<div class="text-center topmargin10"><a href="payments.html"><button type="button" class="submit_btn3">Proceed to Pay</button></a></div>
+</div>
+</div>
+</div>	
+	
+</div>	
+</div>
+<!-- /.content-wrapper -->
+	
+<!-- Footer start here -->
+<div class="footer">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 left-mob-center">
+<div class="poweredbyarea">
+Powered by &nbsp; <img src="img/sidebar_logo.png">		
+</div>	
+</div>
+<div class="col-sm-6 right-mob-center">
+<div class="footerlinks"><a href="#">Home</a> <a href="#">About</a> <a href="#">Careers</a> <a href="#">Terms of service</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<!-- Footer end here -->	
+
+</div>
+<!-- ./wrapper --> 
+
+<!-- REQUIRED JS SCRIPTS --> 
+
+<!-- AdminLTE App --> 
+<script src="js/adminlte.min.js"></script> 
+<script>
+(function($){
+$(window).on("load",function(){
+
+$("#myModal .modal-body").mCustomScrollbar({
+setHeight:340,
+theme:"minimal-dark"
+});
+
+$(".accordion .panel-body").mCustomScrollbar({
+setHeight:300,
+theme:"dark-3"
+});
+
+$("#myTab .tab-pane").mCustomScrollbar({
+setHeight:280,
+theme:"inset-2-dark"
+});
+
+});
+})(jQuery);
+</script>
+	
+	
+</body>
+</html>

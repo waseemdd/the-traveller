@@ -1,0 +1,557 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">	
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/login.css" rel="stylesheet" type="text/css">
+<link href="css/static.css" rel="stylesheet" type="text/css">	
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	
+<script src="js/jquery-latest.min.js" type="text/javascript"></script>	
+	
+<!--Right Menu CSS and JS start here-->
+<link rel="stylesheet" href="menu/rightmenu.css">
+<!--Right Menu CSS and JS end here-->
+	
+<!-- Animated Css and script start-->
+<link rel="stylesheet" href="animate/animate.css">
+<script src="animate/wow.min.js"></script>
+<script>
+new WOW().init();
+</script>
+<!-- Animated Css and script end-->
+	
+<!-- Fixed Header script start--> 
+<script>
+$(window).on("scroll", function() {
+    if($(window).scrollTop() > 50) {
+        $(".topband").addClass("active");
+    } else {
+        //remove the background property so it comes transparent again (defined in your css)
+        $(".topband").removeClass("active");
+    }
+});
+</script> 
+	<script type="text/javascript">
+	function sticky_relocate() {
+  var window_top = $(window).scrollTop();
+  var div_top = $('#sticky-anchor').offset().top;
+  if (window_top > div_top) {
+    $('#sticky').addClass('stick');
+  } else {
+    $('#sticky').removeClass('stick');
+  }
+}
+
+$(function() {
+  $(window).scroll(sticky_relocate);
+  sticky_relocate();
+});
+	</script>	
+<!-- Fixed Header script end-->
+	
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="favicon.ico" type="image/x-icon">	
+	
+</head>	
+
+<body>
+	
+<main class="mainwrapper">
+<!--Topband start here-->
+<header class="topband">
+<div class="container">
+<div class="row">
+<div class="col-lg-6 col-md-5 col-sm-4">
+<div class="loginlogo"><a href="login.html"><img src="img/logo.jpg"></a></div>	
+</div>
+<div class="col-lg-6 col-md-7 col-sm-8">
+<div class="logintoprightarea">
+<div class="rightmenuarea">	
+<!--Right Menu start here-->
+<div class="rightmenunav">
+<ul class="list-unstyled main-menu">
+<!--Include your navigation here-->
+<li style="text-align: right;"><a href="#" id="nav-close"><img src="img/close.png"></a></li>
+<li><a href="aboutus.html">About us</a></li>
+<li><a href="#">Our Services</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="leisure.html">Leisure</a></li>
+<li class="sub-nav"><a href="meetings_incentives.html">Meetings & Incentives</a></li>
+<!--<li class="sub-nav"><a href="pco.html">PCO(?)</a></li>-->
+</ul>	
+</li>
+<!--<li><a href="#">Destinations</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="#">Singapore</a></li>
+<li class="sub-nav"><a href="#">Malaysia</a></li>
+<li class="sub-nav"><a href="#">Indonesia</a></li>	
+</ul>	
+</li>	
+<li><a href="journal.html">Journal</a></li>	
+<li><a href="news.html">News</a></li>
+<li><a href="career.html">Career</a></li>-->	
+<li><a href="contactus.html">Contact us</a></li>
+<li><a href="traveller_hub.html">Traveller Hub</a></li>
+<li><a href="latest_news.html">Latest News</a></li>
+<li><a href="journal.html">Journal</a></li>	
+</ul>
+</div>
+<div class="navbar-fixed-top"> 
+<!--Include your brand here-->
+<div class="pull-right"><a id="nav-expander" class="nav-expander fixed"></a></div>
+</div>
+<!--Right Menu end here-->
+</div>	
+<div class="logintoparea">	
+<div class="row padding5pxarea">
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-user"></i></div>
+<div class="loginformfieldbg">
+<input type="email" placeholder="Username" class="logintextfield">
+</div>
+</div>	
+</div>
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-lock"></i></div>
+<div class="loginformfieldbg">
+<input type="password" placeholder="Password" class="logintextfield">
+</div>
+</div>	
+</div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10">
+<a href="search_form.html"><button type="button" class="loginbtnnew">Login</button></a>	
+</div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10 text-right">
+<a href="traveller_hub.html"><button type="button" class="signupbtnnew">Signup</button></a>	
+</div>	
+</div>	
+</div>
+</div>		
+</div>	
+</div>
+</div>
+</header>
+<!--Topband end here-->	
+
+<div class="loginmaincontarea">	
+<!--Collage start here-->
+<section class="paradisecollage static-col">
+<div class="container">
+<div class="text-left hidden-xs"><a href="leisure.html"><i class="fa fa-arrow-left"></i> Back to Leisure</a>	</div>
+<span>Sustainable perfection in</span>	
+<h2>Paradise</h2>	
+<div class="topmargin10"><strong>Explore a piece of paradise!</strong><br>
+Just a hop away from Singapore, Sentosa offer eco-chic resorts surrounded by vibrant attractions and pristine beaches filled with exciting possibilities. Here you’ll find beach clubs, gastronomic experiences, fun parks and an exciting mix of unique activities.<br>
+<br>
+For a cultural immersion, head to Bintan by ferry where luxurious beachfront retreats alongside traditional markets and historical sites await you.
+Each island promises a unique blend of luxury, nature, and cultural experiences, ideal for unforgettable escapes and inspiring corporate retreats.</div>		
+</div>
+</section>
+<!--Collage end here-->	
+	
+<!--Middle section start here-->
+<div id="sticky-anchor"></div>
+<div class="static-tabs" id="sticky">
+<div class="container">	
+  <ul>
+    <li><a href="paradise.html" class="activetabs">Sentosa Development Corporation</a></li>
+    <li><a href="siloso-resort.html">Siloso Beach Resort - Sentosa</a></li>
+    <li><a href="sofitel-resort.html">Sofitel Singapore Sentosa Resort & Spa</a></li>
+    <li><a href="bintan-resort.html">Bintan Resorts</a></li>
+    <li><a href="sanchaya.html">The Sanchaya</a></li>
+	<li><a href="residence-bintan.html">The Residence Bintan</a></li>  
+  </ul>
+</div>
+</div>	
+<section class="innercontareawhite static-cont">
+<div class="container">
+<div class="row">
+<div class="col-sm-6">
+<img src="img/leisure/sentosa.jpg" alt=""/>	
+<h1 class="topmargin20">Sentosa Development Corporation</h1>	
+<div>
+Sentosa, where discovery never ends, is Asia’s leading leisure destination and Singapore’s premier island resort getaway. Located just 15 minutes away from the city centre, the island-in-the-city is filled with exciting possibilities, from lush greenery and golden sandy beaches, to a dazzling array of themed attractions, award-winning spa retreats, resort accommodations, world-renowned golf courses, a deep-water yachting marina, and luxurious residences.
+</div>	
+</div>	
+<div class="col-sm-6 rowmargin30">
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/LNF-6-PS1xg?si=6cY4DylpIj0E5geA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>	
+</div>		
+</div>
+<p>&nbsp;</p>	
+<div class="lightgreenbg">
+<div class="row">	
+<div class="col-sm-4">
+<h2 class="">Hotel & Spa</h2>
+<div><strong>Sentosa is a perfect retreat for a holistic recharge, with award-winning
+spas and some of Singapore’s finest hotels in one location. The hotels
+are also an ideal choice for MICE events, with facilities and services for
+business travelers.</strong><br>
+<br>
+Choose from 17 hotels offering over 4,000 rooms and 6 spas, including
+the up-and-coming Raffles Sentosa Resort & Spa. Whether you prefer to
+relax in a cozy hotel room or indulge in rejuvenating massages, Sentosa
+has something for everyone.</div>	
+</div>	
+<div class="col-sm-8 rowmargin30">
+<div class="prodimgbig">
+<div class="imgtag">Capella Singapore</div>	
+<img src="img/leisure/hotelspa1.jpg" alt=""/></div>
+<div class="row">
+<div class="col-sm-6">
+<div class="prodimgsm">
+<div class="imgtag">Shangri-La Rasa Sentosa</div>		
+<img src="img/leisure/hotelspa2.jpg" alt=""/></div>	
+</div>
+<div class="col-sm-6">
+<div class="prodimgsm">
+<div class="imgtag">W Singapore - Sentosa Cove</div>		
+<img src="img/leisure/hotelspa3.jpg" alt=""/></div>		
+</div>	
+</div>
+</div>
+</div>	
+</div>	
+<p>&nbsp;</p>
+
+<div class="row">	
+<div class="col-sm-4 col-sm-push-8">
+<h2 class="">Golfing Adventure</h2>
+<div><strong>Sentosa Golf Club, Singapore’s most sustainable and number one golf
+course offers a variety of meeting spaces with a resort-style ambience,
+some which take you to elegant rooftop terraces for experiences that
+are a cut above the rest.</strong><br>
+<br>
+These event spaces are equipped with the latest conference facilities
+and personalised service for an ideal networking venue with varied
+seating capacities. If you need a breather from work, know that
+prestigious world-class golfing courses are just a stone’s throw away.</div>	
+</div>	
+<div class="col-sm-8 col-sm-pull-4 rowmargin30">
+<div class="prodimgbig">
+<div class="imgtag">Sentosa Golf Club</div>			
+<img src="img/leisure/golfing_adventure.jpg" alt=""/></div>
+<div class="row">
+<div class="col-sm-6">
+<div class="prodimgsm"><img src="img/leisure/golfing_adventure1.jpg" alt=""/></div>	
+</div>
+<div class="col-sm-6">
+<div class="prodimgsm"><img src="img/leisure/golfing_adventure2.jpg" alt=""/></div>		
+</div>	
+</div>
+</div>	
+</div>		
+
+	<p>&nbsp;</p>	
+<div class="lightgreenbg">
+<div class="row">	
+<div class="col-sm-4">
+<h2 class="">Fun Discovery Pass</h2>
+<div><strong>Immerse yourself in a world of wonder at Sentosa, where new adventures
+and unforgettable moments await you. From thrilling experiences to
+family-friendly attractions, there’s something for everyone.
+Discover it all today with the help of<br>
+ <a href="https://www.sentosa.com.sg/en/deals/fun-discovery-pass?utm_campaign=TTSG&utm_source=BROCHURE&utm_content=THE-TRAVELLER-SG&utm_medium=referral" target="_blank"><i class="fa fa-arrow-right"></i> Sentosa Fun Discovery Pass</a></strong><br>
+<br>
+Choose from three pass tiers to work with your interests and budget – 60,
+95, or 130 tokens – and visit all the attractions with a single QR code, while
+checking your token balance on the go with ease.</div>	
+</div>	
+<div class="col-sm-8 rowmargin30">
+<div class="prodimgbig">
+	<div class="imgtag">S.E.A. Aquarium</div>	
+<img src="img/leisure/fundiscovery.jpg" alt=""/></div>
+<div class="row">
+<div class="col-sm-6">
+<div class="prodimgsm">
+	<div class="imgtag">Trickeye Singapore</div>	
+	<img src="img/leisure/fundiscovery1.jpg" alt=""/></div></div>
+<div class="col-sm-6">
+<div class="prodimgsm">
+	<div class="imgtag">Southern Albatross</div>	
+	<img src="img/leisure/fundiscovery2.jpg" alt=""/></div></div>
+</div>	
+</div>
+</div>
+</div>	
+
+	<p>&nbsp;</p>
+<div class="row">	
+<div class="col-sm-4 col-sm-push-8">
+<h2 class="">Golfing Adventure</h2>
+<div><strong>Sentosa Golf Club, Singapore’s most sustainable and number one golf
+course offers a variety of meeting spaces with a resort-style ambience,
+some which take you to elegant rooftop terraces for experiences that
+are a cut above the rest.</strong><br>
+<br>
+These event spaces are equipped with the latest conference facilities
+and personalised service for an ideal networking venue with varied
+seating capacities. If you need a breather from work, know that
+prestigious world-class golfing courses are just a stone’s throw away.</div>	
+</div>	
+<div class="col-sm-8 col-sm-pull-4 rowmargin30">
+<div class="prodimgbig">
+<div class="imgtag">Sentosa Golf Club</div>			
+<img src="img/leisure/golfing_adventure.jpg" alt=""/></div>
+<div class="row">
+<div class="col-sm-6">
+<div class="prodimgsm"><img src="img/leisure/golfing_adventure1.jpg" alt=""/></div>	
+</div>
+<div class="col-sm-6">
+<div class="prodimgsm"><img src="img/leisure/golfing_adventure2.jpg" alt=""/></div>		
+</div>	
+</div>
+</div>	
+</div>
+	<p>&nbsp;</p>	
+<div class="lightgreenbg">
+<div class="row">	
+<div class="col-sm-4">
+<h2 class="">Food Discovery Pass</h2>
+<div><strong>Discover convenience and indulge in the ultimate culinary
+experience with the <br>
+<a href="https://www.sentosa.com.sg/en/deals/food-discovery-pass?utm_campaign=TTSG&utm_source=BROCHURE&utm_content=THE-TRAVELLER-SG&utm_medium=referral" target="_blank"><i class="fa fa-arrow-right"></i> Food Discovery Pass</a>, valid for 180 days.</strong><br>
+<br>
+Your all-in-one, flexible pass to discover a multitude of gastronomic
+experience in Sentosa!<br>
+<br>
+Be it casual, fine or beachside dining, discover an island of culinary
+delights with this pass. Plus, complimentary food and beverage
+delights await when you spend with the Food Discovery Pass.</div>	
+</div>	
+<div class="col-sm-8 rowmargin30">
+<div class="prodimgbig">
+	<div class="imgtag">Coastes</div>	
+<img src="img/leisure/fooddiscovery.jpg" alt=""/></div>
+<div class="row">
+<div class="col-sm-6">
+<div class="prodimgsm">
+	<div class="imgtag">Sabio by the Sea</div>	
+	<img src="img/leisure/fooddiscovery1.jpg" alt=""/></div></div>
+<div class="col-sm-6">
+<div class="prodimgsm">
+	<div class="imgtag">Rumours Beach Club</div>	
+	<img src="img/leisure/fooddiscovery2.jpg" alt=""/></div></div>
+</div>	
+</div>
+</div>
+</div>	
+	
+		<p>&nbsp;</p>
+<div class="row">	
+<div class="col-sm-4 col-sm-push-8">
+<h2 class="">Unconventional MICE Venues</h2>
+<div><strong>At Sentosa, every business meeting becomes a breeze. Entertain in style
+and be inspired by the naturally relaxing ambience of an island where
+discovery never ends.</strong><br>
+<br>
+Go networking over cocktails and a sea view, make your conference
+meeting an island-hopping adventure, or dive into an underwater gala
+dinner function. Come seeking a change in scenery or pace, and you’ll
+find a whole new perspective.<br>
+<br>
+<a href="https://www.sentosa.com.sg/mice?utm_campaign=TTSG&utm_source=BROCHURE&utm_content=THE-TRAVELLER-SG&utm_medium=referral" target="_blank"><i class="fa fa-arrow-right" ></i> Learn more about Sentosa’s MICE offerings</a>	
+</div>	
+</div>	
+<div class="col-sm-8 col-sm-pull-4 rowmargin30">
+<div class="prodimgbig">
+<div class="imgtag">S.E.A. Aquarium</div>			
+<img src="img/leisure/unmicevenu.jpg" alt=""/></div>
+<div class="row">
+<div class="col-sm-6">
+<div class="prodimgsm">
+<div class="imgtag">1-Flowerhill</div>				
+<img src="img/leisure/unmicevenu1.jpg" alt=""/></div>	
+</div>
+<div class="col-sm-6">
+<div class="prodimgsm">
+<div class="imgtag">The Glasshouse @ Lazarus</div>				
+<img src="img/leisure/unmicevenu2.jpg" alt=""/></div>		
+</div>	
+</div>
+</div>	
+</div>
+
+		<p>&nbsp;</p>	
+<div class="lightgreenbg">
+<div class="row">	
+<div class="col-sm-4">
+<h2 class="">Team Building Activities</h2>
+<div><strong>Immerse your team in a world of adventure, fun, and bonding as you
+explore a diverse range of team building activities set against the
+stunning backdrop of Sentosa’s natural beauty. From thrilling outdoor
+challenges to interactive workshops and engaging group activities,
+Sentosa offers the perfect canvas for fostering teamwork and unity.</strong><br>
+<br>
+Whether you’re seeking to boost morale, enhance communication, or
+simply reward your hardworking team, Sentosa’s array of teambuilding
+options caters to all your needs.</div>	
+</div>	
+<div class="col-sm-8 rowmargin30">
+<div class="prodimgbig">
+	<div class="imgtag">Mega Adventure Park</div>	
+<img src="img/leisure/teambuilding.jpg" alt=""/></div>
+<div class="row">
+<div class="col-sm-6">
+<div class="prodimgsm">
+	<div class="imgtag">FOCUS Adventure Dragonboat</div>	
+	<img src="img/leisure/teambuilding1.jpg" alt=""/></div></div>
+<div class="col-sm-6">
+<div class="prodimgsm">
+	<div class="imgtag">Escape from St John’s Island</div>	
+	<img src="img/leisure/teambuilding2.jpg" alt=""/></div></div>
+</div>	
+</div>
+</div>
+</div>
+	
+	<p>&nbsp;</p>
+
+	<div class="row">
+		<div class="col-sm-12 text-center">
+		<h2 class="">Beach Clubs</h2>
+<div><strong>Discover the lively stretch of Siloso Beach and its array of beach clubs. Indulge in Rumours Beach Club’s delectable cuisine and refreshing
+cocktails, all while enjoying breathtaking sea views.</strong><br>
+<br>
+Engage in beachside activities like paddle boarding and relish in Hawaiianinspired dishes at Ola Beach Club. For a more relaxed atmosphere, head
+to Coastes, a kid-friendly beach bar offering Western cuisine and cocktails. For those seeking to host corporate events, these venues provide an
+ideal setting for an unparalleled and unforgettable gathering.	
+</div>
+		</div>
+	</div>
+	<div class="row topmargin30">	
+
+		<div class="col-sm-4">
+	<div class="prodimgsm">
+<div class="imgtag">Rumours Beach Club</div>			
+<img src="img/leisure/beachclub1.jpg" alt=""/></div>
+</div>	
+		
+		<div class="col-sm-4">
+	<div class="prodimgsm">
+<div class="imgtag">Ola Beach Club</div>			
+<img src="img/leisure/beachclub2.jpg" alt=""/></div>
+</div>	
+		
+		<div class="col-sm-4">
+	<div class="prodimgsm">
+<div class="imgtag">+Twelve</div>			
+<img src="img/leisure/beachclub3.jpg" alt=""/></div>
+</div>	
+	
+</div>
+	
+	<div class="row">	
+
+		<div class="col-sm-4">
+	<div class="prodimgsm">
+<div class="imgtag">Ola Beach Club</div>			
+<img src="img/leisure/beachclub4.jpg" alt=""/></div>
+</div>	
+		
+		<div class="col-sm-4">
+	<div class="prodimgsm">
+<div class="imgtag">Splash Tribe @ The Palawan</div>			
+<img src="img/leisure/beachclub5.jpg" alt=""/></div>
+</div>	
+		
+		<div class="col-sm-4">
+	<div class="prodimgsm">
+<div class="imgtag">Tipsy Unicorn</div>			
+<img src="img/leisure/beachclub6.jpg" alt=""/></div>
+</div>	
+	
+</div>
+	
+	
+	
+</div>		
+</div>	
+</section>	
+<!--Middle section end here-->	
+</div>
+	
+<!--Footer section start here-->
+<footer class="loginfooter">
+<div class="container">
+<div class="row">
+<div class="col-md-4 col-sm-5">
+<h5>The Traveller DMC Pte. Ltd.</h5>
+<div class="textwhite13px">140 Paya Lebar Road, #07-11 AZ Building <br class="hidden-xs hidden-sm">
+Singapore 409015.</div>	
+</div>
+<div class="col-md-3 col-sm-4 rowmargin20">
+<h6>Contact Information</h6>
+<div class="textwhite13px">P: +65 6225 2777<br>
+P: +65 6225 0700<br>
+E: <a href="mailto:mkt@thetraveller.sg">mkt@thetraveller.sg</a></div>	
+</div>
+<div class="col-md-2 col-sm-3 rowmargin20">
+<h6>Follow us</h6>
+<div><a href="https://www.facebook.com/profile.php?id=100090789803429" target="_blank"><img src="img/facebook.webp"></a> <a href="https://www.linkedin.com/posts/the-traveller-dmc_singapore-early-migrants-stories-and-snacks-activity-7041063159910076416-qpyF?utm_source=share&utm_medium=member_ios" target="_blank"><img src="img/linkedin.webp"></a></div>	
+</div>
+<div class="col-md-3 col-sm-12">
+<div class="textwhite13 topmargin30">© <script>document.write(new Date().getFullYear())</script>. All rights reserved. <br class="hidden-sm hidden-xs">
+The Traveller DMC.</div>	
+</div>	
+</div>
+</div>	
+</footer>	
+<!--Footer section start here-->	
+	
+</main>	
+	
+<!--Right Menu css script start here--> 
+<script src="menu/jquery.navgoco.js"></script> 
+<script>
+$(document).ready(function(){												
+   setTimeout(function(){
+	   $("#divReview").children("div:first-child").css("max-width","100%");
+   },1000);
+	
+   //Navigation Menu Slider
+	$('#nav-expander').on('click',function(e){
+		e.preventDefault();
+		$('body').toggleClass('nav-expanded');
+	});
+	$('#nav-close').on('click',function(e){
+		e.preventDefault();
+		$('body').removeClass('nav-expanded');
+	});
+	
+	
+	// Initialize navgoco with default options
+	$(".main-menu").navgoco({
+		caret: '<span class="caret"></span>',
+		accordion: false,
+		openClass: 'open',
+		save: true,
+		cookie: {
+			name: 'navgoco',
+			expires: false,
+			path: '/'
+		},
+		slide: {
+			duration: 300,
+			easing: 'swing'
+		}
+	});
+
+		
+  });
+</script> 
+	
+<!--Right Menu css script end here-->	
+	
+</body>
+</html>

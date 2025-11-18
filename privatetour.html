@@ -1,0 +1,491 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">	
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/login.css" rel="stylesheet" type="text/css">
+<link href="css/static.css" rel="stylesheet" type="text/css">	
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	
+<script src="js/jquery-latest.min.js" type="text/javascript"></script>	
+	
+<!--Right Menu CSS and JS start here-->
+<link rel="stylesheet" href="menu/rightmenu.css">
+<!--Right Menu CSS and JS end here-->
+	
+<!-- Animated Css and script start-->
+<link rel="stylesheet" href="animate/animate.css">
+<script src="animate/wow.min.js"></script>
+<script>
+new WOW().init();
+</script>
+<!-- Animated Css and script end-->
+	
+<!-- Fixed Header script start--> 
+<script>
+$(window).on("scroll", function() {
+    if($(window).scrollTop() > 50) {
+        $(".topband").addClass("active");
+    } else {
+        //remove the background property so it comes transparent again (defined in your css)
+        $(".topband").removeClass("active");
+    }
+});
+</script> 
+	<script type="text/javascript">
+	function sticky_relocate() {
+  var window_top = $(window).scrollTop();
+  var div_top = $('#sticky-anchor').offset().top;
+  if (window_top > div_top) {
+    $('#sticky').addClass('stick');
+  } else {
+    $('#sticky').removeClass('stick');
+  }
+}
+
+$(function() {
+  $(window).scroll(sticky_relocate);
+  sticky_relocate();
+});
+	</script>	
+<!-- Fixed Header script end-->
+	
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="favicon.ico" type="image/x-icon">	
+	
+</head>	
+
+<body>
+	
+<main class="mainwrapper">
+<!--Topband start here-->
+<header class="topband">
+<div class="container">
+<div class="row">
+<div class="col-lg-6 col-md-5 col-sm-4">
+<div class="loginlogo"><a href="login.html"><img src="img/logo.jpg"></a></div>	
+</div>
+<div class="col-lg-6 col-md-7 col-sm-8">
+<div class="logintoprightarea">
+<div class="rightmenuarea">	
+<!--Right Menu start here-->
+<div class="rightmenunav">
+<ul class="list-unstyled main-menu">
+<!--Include your navigation here-->
+<li style="text-align: right;"><a href="#" id="nav-close"><img src="img/close.png"></a></li>
+<li><a href="aboutus.html">About us</a></li>
+<li><a href="#">Our Services</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="leisure.html">Leisure</a></li>
+<li class="sub-nav"><a href="meetings_incentives.html">Meetings & Incentives</a></li>
+<!--<li class="sub-nav"><a href="pco.html">PCO(?)</a></li>-->
+</ul>	
+</li>
+<!--<li><a href="#">Destinations</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="#">Singapore</a></li>
+<li class="sub-nav"><a href="#">Malaysia</a></li>
+<li class="sub-nav"><a href="#">Indonesia</a></li>	
+</ul>	
+</li>	
+<li><a href="journal.html">Journal</a></li>	
+<li><a href="news.html">News</a></li>
+<li><a href="career.html">Career</a></li>-->	
+<li><a href="contactus.html">Contact us</a></li>
+<li><a href="traveller_hub.html">Traveller Hub</a></li>
+<li><a href="latest_news.html">Latest News</a></li>
+<li><a href="journal.html">Journal</a></li>	
+</ul>
+</div>
+<div class="navbar-fixed-top"> 
+<!--Include your brand here-->
+<div class="pull-right"><a id="nav-expander" class="nav-expander fixed"></a></div>
+</div>
+<!--Right Menu end here-->
+</div>	
+<div class="logintoparea">	
+<div class="row padding5pxarea">
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-user"></i></div>
+<div class="loginformfieldbg">
+<input type="email" placeholder="Username" class="logintextfield">
+</div>
+</div>	
+</div>
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-lock"></i></div>
+<div class="loginformfieldbg">
+<input type="password" placeholder="Password" class="logintextfield">
+</div>
+</div>	
+</div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10">
+<a href="search_form.html"><button type="button" class="loginbtnnew">Login</button></a>	
+</div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10 text-right">
+<a href="traveller_hub.html"><button type="button" class="signupbtnnew">Signup</button></a>	
+</div>	
+</div>	
+</div>
+</div>		
+</div>	
+</div>
+</div>
+</header>
+<!--Topband end here-->	
+
+<div class="loginmaincontarea">	
+<!--Collage start here-->
+<section class="daytourcollage static-col">
+<div class="container">
+<div class="text-left hidden-xs"><a href="leisure.html"><i class="fa fa-arrow-left"></i> Back to Leisure</a>	</div>
+<span>Private Tours</span>	
+<h2>Day Tours</h2>	
+</div>
+</section>
+<!--Collage end here-->	
+<div id="sticky-anchor"></div>
+<div class="static-tabs" id="sticky">
+<div class="container">	
+  <ul>
+    <li><a href="privatetour.html" class="activetabs">Day Tours</a></li>
+	<li><a href="nighttours.html">Night Tours</a></li>
+	<li><a href="outsidecity.html">Outside The City Tours</a></li>  
+	 </ul>  
+</div>
+</div>	
+<!--Middle section start here-->
+<section class="innercontareawhite static-cont">
+<div class="container">
+<div class="row">	
+<div class="col-sm-6">
+<h2 class="topmargin15">Pearl of the Peranakan Orient</h2>
+<div><strong>The Peranakan people, also known as the Straits Chinese,
+trace their heritage to the early Southern Chinese settlers in
+maritime Southeast Asia.</strong><br>
+<br>
+This vibrant community represents a unique fusion of ancient
+Chinese traditions with the indigenous cultures of the
+Nusantara region, culminating in a rich, transcultural tapestry.
+Singapore stands as the epitome of this Peranakan legacy!<br>
+<br>
+Embark on a journey that traverses both the relics and
+contemporary expressions of Peranakan culture. Immerse
+yourself in the nostalgic ambiance, engage in enriching
+dialogues, and delight in the melodious sounds of Peranakan
+patois—a charming blend of Hokkien and Malay. You might
+even catch the fragrant whiff of bunga rampai, a traditional
+potpourri of shredded pandan leaves and floral petals.<br>
+<br>
+Explore the meticulously restored 19th-century Peranakan
+houses, marvel at the ornate architecture, the authentic
+furnishings, and the beautifully painted ceramic tiles that echo
+a bygone era.<br>
+<br>
+Conclude your tour in a hidden gem near Chinatown, where
+you can shop for traditional enamel “tingkat” sets—an enduring
+symbol of Peranakan daily life.</div>	
+</div>	
+<div class="col-sm-6 rowmargin30">
+<div class="prodimgbig"><img src="img/leisure/pearl_peranakan.jpg" alt=""/></div>	
+</div>
+</div>
+<hr style="margin-top: 50px;" />
+<div class="row topmargin60">	
+<div class="col-sm-6 col-sm-push-6">
+<h2 class="rowmargin30">Early Migrant
+Singapore’s Culinary Roots</h2>
+<div><strong>Embark on a flavourful expedition through Singapore’s historical
+heart where the vibrant Hainanese community first laid roots.</strong><br>
+<br>
+Renowned for their culinary prowess, the Hainanese have left
+an indelible mark on Singapore’s gastronomic landscape with
+iconic dishes like the famed Singapore Chicken Rice. This tour
+delves deep into the Hainanese legacy, tracing their journey from
+China’s Hainan Island in the 1850s to becoming culinary artisans
+in British and Peranakan kitchens. They crafted staples such as
+Chicken Rice, the Singapore Sling, and spearheaded the
+beloved Kopitiam culture.<br>
+<br>
+Explore the vibrant streets near City Hall and Bugis, where
+Hainanese migrants honed their trade. Discover the local
+coffee shops in Bras Basah, savouring an array of snacks while
+uncovering the origins of Singapore’s unique coffee culture.
+Wander through Purvis and Liang Seah streets, where tales of the
+past and anecdotes about notable Hainanese figures come to
+life. The journey continues to the iconic Raffles Hotel, a landmark
+since 1887 and we end off at a good old local spot where you
+can taste authentic Hainanese Chicken Rice.<br>
+<br>
+Join us to explore, taste, and celebrate the rich heritage
+and enduring influence of the Hainanese on Singapore’s
+culinary past.</div>	
+</div>	
+<div class="col-sm-6 col-sm-pull-6 rowmargin30">
+<div class="prodimgbig"><img src="img/leisure/early_migrants.jpg" alt=""/></div>	
+</div>
+</div>	
+<hr style="margin-top: 50px;" />
+<div class="row topmargin60">	
+<div class="col-sm-6">
+<h2 class="rowmargin30">Chinatown Hidden Gems
+& Exotic Hawkers</h2>
+<div><strong>Dive deep into the vibrant heartbeat of Singapore’s heritage
+with our “Singapore Chinatown & Exotic Hawkers Tour.”</strong><br>
+<br>
+Once the settling grounds for early Chinese immigrants, today’s
+Chinatown is a dazzling fusion of tradition and modernity. Avantgarde
+eateries, trendy hostels, cultural treasures, and unique
+retail spots meld seamlessly into an eclectic urban tapestry.<br>
+<br>
+Chinatown’s labyrinth encompasses the historic sub-districts of
+Kreta Ayer, Telok Ayer, Tanjong Pagar, and Bukit Pasoh. Each turn
+and alley whispers stories of past and present, inviting explorers
+to delve deeper. Weave through Chinatown’s intricate mazes,
+unveiling hidden nooks where history resonates and modernity
+sparkles. Learn about the district’s pivotal role in Singapore’s
+development, from tales of early migrants to the shadows cast by
+opium dens and secret societies.<br>
+<br>
+Culinary adventurers, prepare your palates! Discover stalls
+brimming with local delights—savour the intricate layers of
+traditional Chinese dumplings, the velvety richness of egg tarts,
+and the irresistible soy sauce chicken rice of Michelin fame. Don’t
+miss “China Fritters,” a local favourite that promises to tantalize
+your taste buds. This journey through Chinatown is more than a
+tour; it’s a gateway to the soul of Singapore, served with a side of
+irresistible flavours. Get ready to explore, learn, and indulge.</div>	
+</div>	
+<div class="col-sm-6 rowmargin30">
+<div class="prodimgbig"><img src="img/leisure/china_town.jpg" alt=""/></div>	
+</div>
+</div>	
+<hr style="margin-top: 50px;" />
+<div class="row topmargin60">	
+<div class="col-sm-6 col-sm-push-6">
+<h2 class="rowmargin30">Immersive Singapore City Tour
+with local snacks</h2>
+<div><strong>Embark on an enchanting journey through Singapore’s
+bustling neighborhoods and hidden culinary gems.</strong><br>
+<br>
+This tour is not just a passage through places; it’s a deep dive
+into the vibrant tapestry that weaves the city’s culture, history,
+and gastronomy together.<br>
+<br>
+In the heart of Chinatown, beyond the spiritual grandeur of
+the Buddha Tooth Relic Temple, the Chinatown Complex
+thrums with life. Here, savor the unique aroma of robusta beans
+roasted in sugar and butter, and taste the egg tart, a local
+adaptation of the Portuguese classic, ingeniously transformed
+by Chinese bakers who embraced and altered foreign culinary
+traditions.<br>
+<br>
+Wander through Keong Saik, once a red-light district, now a
+chic hub of trendy cafes and boutiques. Nearby, Ann Siang Hill
+offers verdant escapes amidst quaint shophouses, echoing
+stories of Singapore’s colonial days.<br>
+<br>
+The vibrant lanes of Haji Lane and Arab Street burst with the
+colours and scents of the Malay and Arab quarters, where
+traditional crafts and cafes create a tapestry of cultural richness.
+This tour invites you to savour the hidden flavours and stories
+that form the heart and soul of Singapore’s diverse heritage.</div>	
+</div>	
+<div class="col-sm-6 col-sm-pull-6 rowmargin30">
+<div class="prodimgbig"><img src="img/leisure/immersive_singapore.jpg" alt=""/></div>	
+</div>
+</div>	
+	<hr style="margin-top: 50px;" />
+<div class="row topmargin60">	
+<div class="col-sm-6">
+<h2 class="rowmargin30">Tiong Bahru : A Timeless Tasting
+Tour through Singapore’s
+Oldest Neighbourhood</h2>
+<div><strong>Beyond Singapore’s iconic landmarks lie lesser-known precincts,
+rich with culinary heritage and cultural vibrancy. These areas,
+often overlooked by tourists, offer a blend of history and
+modernity where the past and present intertwine.</strong><br>
+<br>
+Imagine walking through historic neighbourhoods where
+modern high-rises give way to charming low-rise buildings that
+echo tales of yesteryears. The air is filled with the aromas of
+bustling wet markets, where fresh produce and artisanal goods
+paint a vivid picture of local life. Hidden gems, like old air raid
+shelters, stand as silent witnesses to Singapore’s resilient past.
+Streets lined with traditional shops and trendy boutiques reflect
+the seamless blend of old and new. Local bakeries present sweet
+surprises, where passionate bakers infuse modern twists into
+traditional flavours.<br>
+<br>
+Backstreets adorned with vibrant murals showcase the city’s
+artistic pulse, while beloved eateries offer a taste of everyday life
+with their authentic snacks and meals. Local food centres, alive
+with chatter and clinking cutlery, epitomize the communal dining
+experience integral to Singaporean culture.</div>	
+</div>	
+<div class="col-sm-6 rowmargin30">
+<div class="prodimgbig"><img src="img/leisure/tiongbahru.jpg" alt=""/></div>	
+</div>
+</div>	
+<hr style="margin-top: 50px;" />
+<div class="row topmargin60">	
+<div class="col-sm-6 col-sm-push-6">
+<h2 class="rowmargin30">Flagship Singapore Cultural
+City Tour</h2>
+<div><strong>Dive into the heart of Singapore, where hidden gems and
+untold stories unfold. We uncover the less trodden paths and
+secret tales that blanket the city’s rich tapestry.</strong><br>
+<br>
+<strong>Chinatown:</strong> Explore secretive alleyways and traditional shops
+passed down through generations. Discover crafts and customs
+that paint a vivid picture of early Chinese settlers.<br>
+<br>
+<strong>Civic District:</strong> Delve into the hidden narratives behind the grand
+facades of the National Gallery and Parliament House, and learn
+about secret wartime tunnels and architectural marvels.<br>
+<br>
+<strong>Kampong Glam:</strong> Beyond the Sultan Mosque and vibrant streets,
+uncover stories of Malay artisans whose legacies enrich the
+neighbourhood.<br>
+<br>
+<strong>Raffles Hotel:</strong> Discover forgotten tales and stories of famous
+guests rarely heard by the public in the iconic hotel’s
+polished halls.<br>
+<br>
+<strong>Singapore Botanic Gardens:</strong> Conclude in the lush Botanic
+Gardens, where secluded spots and rare botanicals await at the
+renowned Orchid Garden.<br>
+<br>
+Come uncover Singapore’s soul through its hidden stories and
+forgotten corners.</div>	
+</div>	
+<div class="col-sm-6 col-sm-pull-6 rowmargin30">
+<div class="prodimgbig"><img src="img/leisure/flagshipcultural.jpg" alt=""/></div>	
+</div>
+</div>
+	<hr style="margin-top: 50px;" />
+<div class="row topmargin60">	
+<div class="col-sm-6">
+<h2 class="rowmargin30">Sustainable Singapore Stories</h2>
+<div><strong>From its origins as a polluted backwater, Singapore has
+transformed into a beacon of sustainability, integrating
+green innovation within its urban framework.</strong><br>
+<br>
+This city is a testament to sustainable development,
+now proudly certified by the Global Sustainable Tourism
+Council (GSTC), recognizing its commitment to maintaining
+environmental, social, and economic standards.<br>
+<br>
+Explore the Central Business District (CBD), where
+skyscrapers incorporate energy-efficient technologies and
+vertical gardens. The nearby Marina Barrage exemplifies
+advanced environmental engineering with its multifunctional
+water management system. Marvel at Marina Bay Sands,
+a symbol of luxury and sustainability designed by Moshe
+Safdie, which demonstrates how eco-friendly practices can
+enhance commercial success.<br>
+<br>
+The journey culminates at Gardens by the Bay, under massive
+conservatory domes that house a world of biodiversity,
+embodying innovative ecological systems. This sanctuary not
+only showcases rare plant species but also serves as a model
+for future urban living—where nature and city life exist in
+perfect harmony.<br>
+<br>
+The Traveller, committed to these principles, is also on its
+way to becoming GSTC certified, promising guests tours that
+respect and celebrate Singapore’s sustainable ethos.</div>	
+</div>	
+<div class="col-sm-6 rowmargin30">
+<div class="prodimgbig"><img src="img/leisure/sustainable_stories.jpg" alt=""/></div>	
+</div>
+</div>	
+</div>	
+</section>	
+<!--Middle section end here-->	
+</div>
+	
+<!--Footer section start here-->
+<footer class="loginfooter">
+<div class="container">
+<div class="row">
+<div class="col-md-4 col-sm-5">
+<h5>The Traveller DMC Pte. Ltd.</h5>
+<div class="textwhite13px">140 Paya Lebar Road, #07-11 AZ Building <br class="hidden-xs hidden-sm">
+Singapore 409015.</div>	
+</div>
+<div class="col-md-3 col-sm-4 rowmargin20">
+<h6>Contact Information</h6>
+<div class="textwhite13px">P: +65 6225 2777<br>
+P: +65 6225 0700<br>
+E: <a href="mailto:mkt@thetraveller.sg">mkt@thetraveller.sg</a></div>	
+</div>
+<div class="col-md-2 col-sm-3 rowmargin20">
+<h6>Follow us</h6>
+<div><a href="https://www.facebook.com/profile.php?id=100090789803429" target="_blank"><img src="img/facebook.webp"></a> <a href="https://www.linkedin.com/posts/the-traveller-dmc_singapore-early-migrants-stories-and-snacks-activity-7041063159910076416-qpyF?utm_source=share&utm_medium=member_ios" target="_blank"><img src="img/linkedin.webp"></a></div>	
+</div>
+<div class="col-md-3 col-sm-12">
+<div class="textwhite13 topmargin30">© <script>document.write(new Date().getFullYear())</script>. All rights reserved. <br class="hidden-sm hidden-xs">
+The Traveller DMC.</div>	
+</div>	
+</div>
+</div>	
+</footer>	
+<!--Footer section start here-->	
+	
+</main>	
+	
+<!--Right Menu css script start here--> 
+<script src="menu/jquery.navgoco.js"></script> 
+<script>
+$(document).ready(function(){												
+   setTimeout(function(){
+	   $("#divReview").children("div:first-child").css("max-width","100%");
+   },1000);
+	
+   //Navigation Menu Slider
+	$('#nav-expander').on('click',function(e){
+		e.preventDefault();
+		$('body').toggleClass('nav-expanded');
+	});
+	$('#nav-close').on('click',function(e){
+		e.preventDefault();
+		$('body').removeClass('nav-expanded');
+	});
+	
+	
+	// Initialize navgoco with default options
+	$(".main-menu").navgoco({
+		caret: '<span class="caret"></span>',
+		accordion: false,
+		openClass: 'open',
+		save: true,
+		cookie: {
+			name: 'navgoco',
+			expires: false,
+			path: '/'
+		},
+		slide: {
+			duration: 300,
+			easing: 'swing'
+		}
+	});
+
+		
+  });
+</script> 
+	
+<!--Right Menu css script end here-->	
+	
+</body>
+</html>

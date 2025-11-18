@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />	
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/skin-blue.min.css">
+
+<!-- jQuery 3 -->
+<script src="js/jquery.min.js"></script>
+	
+<!-- Bootstrap 3.3.7 -->
+<script src="js/bootstrap.min.js"></script>
+	
+<!-- Left panel css start here -->
+<link href="filter/leftpanel.css" rel="stylesheet">
+<link href="filter/filter.css" rel="stylesheet" type="text/css">
+<!-- Left panel css end here -->
+	
+</head>
+
+<body class="hold-transition skin-blue sidebar-mini">
+	
+<!--Enquire Model start-->
+<div id="tourenquire" class="modal fade" role="dialog">
+<div class="modal-dialog modal-lg">
+<!-- Modal content-->
+<div class="modal-content">
+<div class="modal-header"><h5 class="modal-title" id="exampleModalLabel">Enquire</h5></div>		
+<div class="modal-body">
+<div class="sideheading"><h2>Theme Park Special Dubai Holiday</h2></div>	
+<div class="textgreen15med ">Personal Information</div>	
+<div class="row topmargin10">
+<div class="col-sm-2">
+<div class="form-group">
+<select class="generaltextfieldselect">
+<option>Mr</option>	
+</select>	
+</div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="First Name"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Surname"></div>	
+</div>
+<div class="col-sm-4">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Email ID:"></div>	
+</div>
+</div>	
+<div class="row">
+<div class="col-sm-5">
+<div class="form-group">
+<div class="row padding5pxarea">
+<div class="col-xs-3 padding5px">
+<input type="text" class="generaltextfield" placeholder="Code">
+</div>
+<div class="col-xs-9 padding5px">
+<input type="text" class="generaltextfield" placeholder="Mobile No">
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Travel Date"></div>	
+</div>
+
+</div>
+	
+<div class="textgreen15med topmargin10">Address Information</div>	
+<div class="row topmargin10">
+<div class="col-sm-8">
+<div class="form-group"><textarea class="generaltextfield" rows="3" placeholder="Address"></textarea></div></div>
+<div class="col-sm-4">
+<div class="form-group">
+<div class="row padding5pxarea">
+<div class="col-xs-3 padding5px">
+<input type="text" class="generaltextfield" placeholder="Code">
+</div>
+<div class="col-xs-9 padding5px">
+<input type="text" class="generaltextfield" placeholder="Phone No">
+</div>
+</div>	
+</div>	
+</div>
+</div>	
+	
+<div class="textgreen15med topmargin10">Passenger Information</div>	
+<div class="row topmargin10">
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Adult"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Child"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Infant"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group pricefromtext">Total<br>
+05</div>	
+</div>	
+</div>
+	
+<div class="form-group"><textarea class="generaltextfield" rows="3" placeholder="Special Note"></textarea></div>	
+
+<div class="text-right"><button class="submit_btn2">Submit</button> <button class="submit_btn3" data-dismiss="modal">Close</button></div>	
+
+</div>
+</div>
+</div>
+</div>
+<!--Enquire Model end-->	
+
+<div class="wrapper"> 
+
+<!-- Main Header -->
+<header class="main-header"> 
+<!-- Logo --> 
+<div class="logo"><a href="index.html">Company Name Here</a></div>	 
+
+<!-- Header Navbar -->
+<nav class="navbar navbar-static-top" role="navigation"> 
+
+<!-- Navbar Right Menu -->
+<div class="navbar-custom-menu">
+<ul class="nav navbar-nav">
+<!-- Shopping Cart Menu -->
+<li class="dropdown notifications-menu"> 
+<!-- Menu toggle button --> 
+<a href="#" class="dropdown-toggle"> <i class="fa fa-shopping-cart"></i></a>
+<ul class="dropdown-menu">
+<li class="header">You have 10 notifications</li>
+<li> 
+<!-- Inner Menu: contains the notifications -->
+<ul class="menu">
+<li><!-- start notification --> 
+<a href="#"> <i class="fa fa-users text-aqua"></i> 5 new members joined today </a> </li>
+<!-- end notification -->
+</ul>
+</li>
+<li class="footer"><a href="#">View all</a></li>
+</ul>
+</li>
+	
+<!-- Messages: style can be found in dropdown.less-->
+<li class="dropdown messages-menu"> 
+<!-- Menu toggle button --> 
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><div class="mailnotification"></div>
+<i class="fa fa-envelope"></i></a>
+<ul class="dropdown-menu">
+<li class="header">You have 4 messages</li>
+<li> 
+<!-- inner menu: contains the messages -->
+<ul class="menu">
+<li><!-- start message --> 
+<a href="#">
+<div class="pull-left"> 
+<!-- User Image --> 
+<img src="img/user2-160x160.jpg" class="img-circle" alt="User Image"> </div>
+<!-- Message title and timestamp -->
+<h4> Support Team <small><i class="fa fa-clock-o"></i> 5 mins</small> </h4>
+<!-- The message -->
+<p>Lorem dolor ipsum sit amet</p>
+</a> </li>
+<!-- end message -->
+</ul>
+<!-- /.menu --> 
+</li>
+<li class="footer"><a href="#">See All Messages</a></li>
+</ul>
+</li>
+<!-- /.messages-menu --> 	
+	
+<!-- User Account Menu -->
+<li class="dropdown user user-menu"> 
+<!-- Menu Toggle Button --> 
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"> 
+<i class="fa fa-user"></i>
+</a>
+<ul class="dropdown-menu">
+<!-- The user image in the menu -->
+<li class="user-header"> <img src="img/user2-160x160.jpg" class="img-circle" alt="User Image">
+<p> Ayaz Ahmed - Web Developer <small>Member since Nov. 2012</small> </p>
+</li>
+<!-- Menu Body -->
+<li class="user-body">
+<div class="row">
+<div class="col-xs-4 text-center"> <a href="#">Followers</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Sales</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Friends</a> </div>
+</div>
+<!-- /.row --> 
+</li>
+<!-- Menu Footer-->
+<li class="user-footer">
+<div class="pull-left"> <a href="#" class="btn btn-default btn-flat">Profile</a> </div>
+<div class="pull-right"> <a href="#" class="btn btn-default btn-flat">Sign out</a> </div>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</nav>
+</header>
+	
+<!-- Content Wrapper. Contains page content -->
+<div class="innercontentarea">
+<div class="container-fluid">
+<!-- Progress bar start here -->	
+<!--<div class="row">	
+<div class="col-sm-3 col-xs-6">
+<div class="progresstour"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="17.271" height="19.158" viewBox="0 0 17.271 19.158">
+  <g id="Icon_material-flight" data-name="Icon material-flight" transform="translate(-3 -3)">
+    <path id="Path_383" data-name="Path 383" d="M15.27,13.5" transform="translate(-4.834 -3.795)"/>
+    <path id="Path_384" data-name="Path 384" d="M20.271,16.411V14.495L13,9.705V4.437a1.365,1.365,0,1,0-2.727,0V9.705L3,14.495v1.916l7.272-2.395v5.268L8.454,20.721v1.437l3.182-.958,3.182.958V20.721L13,19.284V14.016Z" transform="translate(0)" />
+  </g>
+</svg>
+ Flights</a></div>	
+</div>
+<div class="col-sm-3 col-xs-6">
+<div class="progresstouractive"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="26.632" height="18.158" viewBox="0 0 26.632 18.158">
+  <path id="Icon_material-hotel" data-name="Icon material-hotel" d="M8.763,17.184a3.632,3.632,0,1,0-3.632-3.632A3.627,3.627,0,0,0,8.763,17.184ZM23.29,9.921H13.605v8.474H3.921V7.5H1.5V25.658H3.921V22.027h21.79v3.632h2.421V14.763A4.841,4.841,0,0,0,23.29,9.921Z" transform="translate(-1.5 -7.5)"/>
+</svg>
+ Stays</a></div>	
+</div>
+<div class="col-sm-3 col-xs-6">
+<div class="progresstour"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="21.448" height="17.158" viewBox="0 0 21.448 17.158">
+  <path id="Icon_awesome-car-alt" data-name="Icon awesome-car-alt" d="M19.6,11.128l-.5-1.256-.891-2.227A4.98,4.98,0,0,0,13.561,4.5H7.887A4.981,4.981,0,0,0,3.24,7.646L2.349,9.872l-.5,1.256A2.854,2.854,0,0,0,0,13.794v2.145a2.836,2.836,0,0,0,.715,1.874v2.416a1.43,1.43,0,0,0,1.43,1.43h1.43A1.43,1.43,0,0,0,5,20.228V18.8H16.443v1.43a1.43,1.43,0,0,0,1.43,1.43H19.3a1.43,1.43,0,0,0,1.43-1.43V17.812a2.835,2.835,0,0,0,.715-1.874V13.794A2.854,2.854,0,0,0,19.6,11.128ZM5.9,8.708A2.145,2.145,0,0,1,7.887,7.36h5.675a2.145,2.145,0,0,1,1.992,1.348l.891,2.227H5L5.9,8.708ZM3.575,15.93A1.349,1.349,0,0,1,2.145,14.5a1.349,1.349,0,0,1,1.43-1.425,2.751,2.751,0,0,1,2.145,2.138C5.719,16.072,4.433,15.93,3.575,15.93Zm14.3,0c-.858,0-2.145.143-2.145-.713a2.751,2.751,0,0,1,2.145-2.138A1.349,1.349,0,0,1,19.3,14.5a1.349,1.349,0,0,1-1.43,1.425Z" transform="translate(0 -4.5)"/>
+</svg>
+ Transfers</a></div>	
+</div>
+<div class="col-sm-3 col-xs-6">
+<div class="progresstour"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="13.754" height="22.005" viewBox="0 0 13.754 22.005">
+  <path id="Icon_awesome-walking" data-name="Icon awesome-walking" d="M8.939,4.125A2.063,2.063,0,1,0,6.876,2.063,2.063,2.063,0,0,0,8.939,4.125ZM13,10.533l-1-.507-.417-1.263A4.685,4.685,0,0,0,7.19,5.5,9.45,9.45,0,0,0,3.181,6.583,4.1,4.1,0,0,0,1.045,8.569l-.288.584A1.38,1.38,0,0,0,1.367,11a1.357,1.357,0,0,0,1.826-.615L3.481,9.8a1.366,1.366,0,0,1,.709-.662l1.152-.464L4.689,11.28a2.76,2.76,0,0,0,.64,2.527L7.9,16.618a2.773,2.773,0,0,1,.64,1.19l.786,3.15A1.375,1.375,0,1,0,12,20.292l-.954-3.825a2.749,2.749,0,0,0-.64-1.19L8.449,13.141l.739-2.952.236.709a2.741,2.741,0,0,0,1.362,1.59l1,.507a1.357,1.357,0,0,0,1.826-.615A1.391,1.391,0,0,0,13,10.533ZM3.163,16.579a2.667,2.667,0,0,1-.61.924L.4,19.656A1.375,1.375,0,0,0,2.347,21.6L4.9,19.05a2.793,2.793,0,0,0,.61-.924l.58-1.452c-2.376-2.591-1.663-1.8-2.037-2.308l-.89,2.213Z" transform="translate(-0.002)"/>
+</svg>
+ Things to do</a></div>
+</div>	
+</div>-->	
+<!-- Progress bar end here -->
+	
+<!-- Tour Form bar start here -->
+<div class="row">
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Please enter City/Town"></div>
+</div>	
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>All Nights</option>	
+</select>
+</div>	
+</div>	
+<div class="col-md-2 col-sm-4 col-xs-12">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>All Experience</option>	
+</select>
+</div>	
+</div>
+<div class="col-md-2 col-sm-4 col-xs-6">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>All Tours</option>	
+</select>
+</div>
+</div>
+<div class="col-md-2 col-sm-4 col-xs-12"><button class="flightsearchbtn">Search</button></div>	
+</div>	
+<!-- Tour Form bar end here -->	
+
+<!-- Tour list and filter start here -->
+<div class="row topmargin30">
+<div class="col-md-3"> 
+<!-- Left panel Start Here -->
+<form class="" id="search-filter">
+<section class="search-filters topmargin40" id="">
+<div class="filerbox">
+<div class="filerboxcont">
+<h3 class="search-filters-title searchtitle2" id="search-filters-title">Filter by</h3>	
+<div class="size-filters filter-group">
+<div class="cd-filter-block">
+<h4>Price Range</h4>
+<div class="cd-filter-content">
+<div>Price Range Slider Here</div>
+<!-- cd-select --> 
+</div>
+<!-- cd-filter-content --> 
+</div>
+<div class="cd-filter-block ">
+<h4>Category</h4>
+<div class="cd-filter-content">
+<div class="filerboxcont">
+<ul>
+<li><label><input type="checkbox"><span></span><span>India</span></label></li>
+<li><label><input type="checkbox"><span></span><span>Honeymoon</span></label></li>
+<li><label><input type="checkbox"><span></span><span>Family</span></label></li>
+<li><label><input type="checkbox"><span></span><span>Road Trip</span></label></li>
+<li><label><input type="checkbox"><span></span><span>Hill Station</span></label></li>
+<li><label><input type="checkbox"><span></span><span>Weekend Getaway</span></label></li>
+<li><label><input type="checkbox"><span></span><span>Wild Life</span></label></li>	
+</ul>
+</div>
+<!-- cd-select --> 
+</div>
+<!-- cd-filter-content --> 
+</div>	
+<div class="cd-filter-block ">
+<h4>No. of Nights</h4>
+<div class="cd-filter-content">
+<div class="filerboxcont">
+<ul>
+<li><label><input type="checkbox"><span></span><span>0-2 Nights</span></label></li>
+<li><label><input type="checkbox"><span></span><span>0-5 Nights</span></label></li>
+<li><label><input type="checkbox"><span></span><span>6-10 Nights</span></label></li>
+<li><label><input type="checkbox"><span></span><span>11-15 Nights</span></label></li>
+<li><label><input type="checkbox"><span></span><span>16-20 Nights</span></label></li>
+<li><label><input type="checkbox"><span></span><span>All Nights</span></label></li>	
+</ul>
+</div>
+<!-- cd-select --> 
+</div>
+<!-- cd-filter-content --> 
+</div>
+<div class="cd-filter-block ">
+<h4>Destination</h4>
+<div class="cd-filter-content">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>Select Destination</option>	
+</select>
+</div>
+<div class="text-center"><button class="submit_btn1" type="submit">Search</button></div>	
+<!-- cd-select --> 
+</div>
+<!-- cd-filter-content --> 
+</div>	
+</div>
+</div>
+</div>
+</section>
+</form>
+<!-- Left panel end Here -->
+</div>
+<div class="col-md-9"> 
+<div class="sideheading"><h2>Select Tour</h2></div>		
+<!-- Tour List Start Here -->
+<div class="tourlistbox">
+<div class="row">
+<div class="col-md-9 col-sm-9">
+<div class="tourvertdivider">
+<div class="row">
+<div class="col-sm-4">
+<div class="tourlistimg"><a href="tourdetails.html"><img src="img/package01.jpg" alt=""></a></div>	
+</div>
+<div class="col-sm-8 rowmargin20">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px"><h4><a href="tourdetails.html">Best of Dubai Adventure - 5N 6D</a></h4></div>
+<div class="col-sm-3 padding5px right-mob-left">
+<div class="num_nts">6 Days</div>	
+</div>	
+</div>	
+<div class="category_list rowmargin10">Category: <span>Adventure, Theme Park, Romantic</span></div>
+<div class="amenities_box">
+<ul>
+<li><img src="img/flight_icon.png" alt="Flight" title="Flight"></li>
+<li><img src="img/hotel_icon.png" alt="Hotel" title="Hotel"></li>
+<li><img src="img/transfers_icon.png" alt="Transfer" title="Transfer"></li>
+<li><img src="img/food_icon.png" alt="Meal" title="Meal"></li>
+<li><img src="img/sightseeing_icon.png" alt="Sightseeing" title="Sightseeing"></li>	
+</ul>
+</div>	
+<div class="textblack14 topmargin15"><i class="fa fa-map-marker"></i> Abu Dhabi 2Nts, Dubai 2Nts, Sharjah 1Nts</div>
+</div>	
+</div>
+</div>
+</div>
+<div class="col-md-3 col-sm-3">
+<div class="tourpricearea">
+<div class="row">
+<div class="col-sm-12 col-xs-5">
+<div class="right-mob-left">
+<div class="pricefromtext rowmargin10">Price on request</div>
+</div>
+</div>
+<div class="col-sm-12 col-xs-7">
+<div class="rowmargindesk10 text-right">	
+<a href="tourdetails.html"><button class="submit_btn3" type="submit">Book</button></a> <button class="submit_btn2 topmargin5" type="submit" data-toggle="modal" data-target="#tourenquire">Enquire</button>
+</div>
+</div>	
+</div>
+</div>
+</div>
+</div>
+	
+</div>
+<div class="tourlistbox">
+<div class="row">
+<div class="col-md-9 col-sm-9">
+<div class="tourvertdivider">
+<div class="row">
+<div class="col-sm-4">
+<div class="tourlistimg"><a href="tourdetails.html"><img src="img/package02.jpg" alt=""></a></div>	
+</div>
+<div class="col-sm-8 rowmargin20">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px"><h4><a href="tourdetails.html">Luxurious Dubai Stay with 1 Nights in Atlantis</a></h4></div>
+<div class="col-sm-3 padding5px right-mob-left">
+<div class="num_nts">6 Days</div>	
+</div>	
+</div>	
+<div class="category_list rowmargin10">Category: <span>Adventure, Theme Park, Romantic</span></div>
+<div class="amenities_box">
+<ul>
+<li><img src="img/flight_icon.png" alt="Flight" title="Flight"></li>
+<li><img src="img/hotel_icon.png" alt="Hotel" title="Hotel"></li>
+<li><img src="img/transfers_icon.png" alt="Transfer" title="Transfer"></li>
+<li><img src="img/food_icon.png" alt="Meal" title="Meal"></li>
+<li><img src="img/sightseeing_icon.png" alt="Sightseeing" title="Sightseeing"></li>	
+</ul>
+</div>	
+<div class="textblack14 topmargin15"><i class="fa fa-map-marker"></i> Abu Dhabi 2Nts, Dubai 2Nts, Sharjah 1Nts</div>
+</div>	
+</div>
+</div>
+</div>
+<div class="col-md-3 col-sm-3">
+<div class="tourpricearea">
+<div class="row">
+<div class="col-sm-12 col-xs-5">
+<div class="right-mob-left">
+<div class="pricefromtext rowmargin10">Price on request</div>
+</div>
+</div>
+<div class="col-sm-12 col-xs-7">
+<div class="rowmargindesk10 text-right">	
+<a href="tourdetails.html"><button class="submit_btn3" type="submit">Book</button></a> <button class="submit_btn2 topmargin5" type="submit" data-toggle="modal" data-target="#tourenquire">Enquire</button>
+</div>
+</div>	
+</div>
+</div>
+</div>
+</div>
+	
+</div>	
+<div class="tourlistbox">
+<div class="row">
+<div class="col-md-9 col-sm-9">
+<div class="tourvertdivider">
+<div class="row">
+<div class="col-sm-4">
+<div class="tourlistimg"><a href="tourdetails.html"><img src="img/package03.jpg" alt=""></a></div>	
+</div>
+<div class="col-sm-8 rowmargin20">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px"><h4><a href="tourdetails.html">Theme Park Special Dubai Holiday</a></h4></div>
+<div class="col-sm-3 padding5px right-mob-left">
+<div class="num_nts">6 Days</div>	
+</div>	
+</div>	
+<div class="category_list rowmargin10">Category: <span>Adventure, Theme Park, Romantic</span></div>
+<div class="amenities_box">
+<ul>
+<li><img src="img/flight_icon.png" alt="Flight" title="Flight"></li>
+<li><img src="img/hotel_icon.png" alt="Hotel" title="Hotel"></li>
+<li><img src="img/transfers_icon.png" alt="Transfer" title="Transfer"></li>
+<li><img src="img/food_icon.png" alt="Meal" title="Meal"></li>
+<li><img src="img/sightseeing_icon.png" alt="Sightseeing" title="Sightseeing"></li>	
+</ul>
+</div>	
+<div class="textblack14 topmargin15"><i class="fa fa-map-marker"></i> Abu Dhabi 2Nts, Dubai 2Nts, Sharjah 1Nts</div>
+</div>	
+</div>
+</div>
+</div>
+<div class="col-md-3 col-sm-3">
+<div class="tourpricearea">
+<div class="row">
+<div class="col-sm-12 col-xs-5">
+<div class="right-mob-left">
+<div class="pricefromtext rowmargin10">Price on request</div>
+</div>
+</div>
+<div class="col-sm-12 col-xs-7">
+<div class="rowmargindesk10 text-right">	
+<a href="tourdetails.html"><button class="submit_btn3" type="submit">Book</button></a> <button class="submit_btn2 topmargin5" type="submit" data-toggle="modal" data-target="#tourenquire">Enquire</button>
+</div>
+</div>	
+</div>
+</div>
+</div>
+</div>
+	
+</div>
+<div class="tourlistbox">
+<div class="row">
+<div class="col-md-9 col-sm-9">
+<div class="tourvertdivider">
+<div class="row">
+<div class="col-sm-4">
+<div class="tourlistimg"><a href="tourdetails.html"><img src="img/package01.jpg" alt=""></a></div>	
+</div>
+<div class="col-sm-8 rowmargin20">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px"><h4><a href="tourdetails.html">Best of Dubai Adventure - 5N 6D</a></h4></div>
+<div class="col-sm-3 padding5px right-mob-left">
+<div class="num_nts">6 Days</div>	
+</div>	
+</div>	
+<div class="category_list rowmargin10">Category: <span>Adventure, Theme Park, Romantic</span></div>
+<div class="amenities_box">
+<ul>
+<li><img src="img/flight_icon.png" alt="Flight" title="Flight"></li>
+<li><img src="img/hotel_icon.png" alt="Hotel" title="Hotel"></li>
+<li><img src="img/transfers_icon.png" alt="Transfer" title="Transfer"></li>
+<li><img src="img/food_icon.png" alt="Meal" title="Meal"></li>
+<li><img src="img/sightseeing_icon.png" alt="Sightseeing" title="Sightseeing"></li>	
+</ul>
+</div>	
+<div class="textblack14 topmargin15"><i class="fa fa-map-marker"></i> Abu Dhabi 2Nts, Dubai 2Nts, Sharjah 1Nts</div>
+</div>	
+</div>
+</div>
+</div>
+<div class="col-md-3 col-sm-3">
+<div class="tourpricearea">
+<div class="row">
+<div class="col-sm-12 col-xs-5">
+<div class="right-mob-left">
+<div class="pricefromtext rowmargin10">Price on request</div>
+</div>
+</div>
+<div class="col-sm-12 col-xs-7">
+<div class="rowmargindesk10 text-right">	
+<a href="tourdetails.html"><button class="submit_btn3" type="submit">Book</button></a> <button class="submit_btn2 topmargin5" type="submit" data-toggle="modal" data-target="#tourenquire">Enquire</button>
+</div>
+</div>	
+</div>
+</div>
+</div>
+</div>
+	
+</div>
+<div class="tourlistbox">
+<div class="row">
+<div class="col-md-9 col-sm-9">
+<div class="tourvertdivider">
+<div class="row">
+<div class="col-sm-4">
+<div class="tourlistimg"><a href="tourdetails.html"><img src="img/package02.jpg" alt=""></a></div>	
+</div>
+<div class="col-sm-8 rowmargin20">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px"><h4><a href="tourdetails.html">Luxurious Dubai Stay with 1 Nights in Atlantis</a></h4></div>
+<div class="col-sm-3 padding5px right-mob-left">
+<div class="num_nts">6 Days</div>	
+</div>	
+</div>	
+<div class="category_list rowmargin10">Category: <span>Adventure, Theme Park, Romantic</span></div>
+<div class="amenities_box">
+<ul>
+<li><img src="img/flight_icon.png" alt="Flight" title="Flight"></li>
+<li><img src="img/hotel_icon.png" alt="Hotel" title="Hotel"></li>
+<li><img src="img/transfers_icon.png" alt="Transfer" title="Transfer"></li>
+<li><img src="img/food_icon.png" alt="Meal" title="Meal"></li>
+<li><img src="img/sightseeing_icon.png" alt="Sightseeing" title="Sightseeing"></li>	
+</ul>
+</div>	
+<div class="textblack14 topmargin15"><i class="fa fa-map-marker"></i> Abu Dhabi 2Nts, Dubai 2Nts, Sharjah 1Nts</div>
+</div>	
+</div>
+</div>
+</div>
+<div class="col-md-3 col-sm-3">
+<div class="tourpricearea">
+<div class="row">
+<div class="col-sm-12 col-xs-5">
+<div class="right-mob-left">
+<div class="pricefromtext rowmargin10">Price on request</div>
+</div>
+</div>
+<div class="col-sm-12 col-xs-7">
+<div class="rowmargindesk10 text-right">	
+<a href="tourdetails.html"><button class="submit_btn3" type="submit">Book</button></a> <button class="submit_btn2 topmargin5" type="submit" data-toggle="modal" data-target="#tourenquire">Enquire</button>
+</div>
+</div>	
+</div>
+</div>
+</div>
+</div>
+	
+</div>	
+<div class="tourlistbox">
+<div class="row">
+<div class="col-md-9 col-sm-9">
+<div class="tourvertdivider">
+<div class="row">
+<div class="col-sm-4">
+<div class="tourlistimg"><a href="tourdetails.html"><img src="img/package03.jpg" alt=""></a></div>	
+</div>
+<div class="col-sm-8 rowmargin20">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px"><h4><a href="tourdetails.html">Theme Park Special Dubai Holiday</a></h4></div>
+<div class="col-sm-3 padding5px right-mob-left">
+<div class="num_nts">6 Days</div>	
+</div>	
+</div>	
+<div class="category_list rowmargin10">Category: <span>Adventure, Theme Park, Romantic</span></div>
+<div class="amenities_box">
+<ul>
+<li><img src="img/flight_icon.png" alt="Flight" title="Flight"></li>
+<li><img src="img/hotel_icon.png" alt="Hotel" title="Hotel"></li>
+<li><img src="img/transfers_icon.png" alt="Transfer" title="Transfer"></li>
+<li><img src="img/food_icon.png" alt="Meal" title="Meal"></li>
+<li><img src="img/sightseeing_icon.png" alt="Sightseeing" title="Sightseeing"></li>	
+</ul>
+</div>	
+<div class="textblack14 topmargin15"><i class="fa fa-map-marker"></i> Abu Dhabi 2Nts, Dubai 2Nts, Sharjah 1Nts</div>
+</div>	
+</div>
+</div>
+</div>
+<div class="col-md-3 col-sm-3">
+<div class="tourpricearea">
+<div class="row">
+<div class="col-sm-12 col-xs-5">
+<div class="right-mob-left">
+<div class="pricefromtext rowmargin10">Price on request</div>
+</div>
+</div>
+<div class="col-sm-12 col-xs-7">
+<div class="rowmargindesk10 text-right">	
+<a href="tourdetails.html"><button class="submit_btn3" type="submit">Book</button></a> <button class="submit_btn2 topmargin5" type="submit" data-toggle="modal" data-target="#tourenquire">Enquire</button>
+</div>
+</div>	
+</div>
+</div>
+</div>
+</div>
+	
+</div>	
+<!-- Tour List End Here -->
+<div class="text-center topmargin40"><button class="submit_btn1" type="submit">View Tour</button></div>	
+</div>
+</div>
+<!-- Tour list and filter end here -->
+
+</div>	
+</div>
+<!-- /.content-wrapper -->
+	
+<!-- Footer start here -->
+<div class="footer">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 left-mob-center">
+<div class="poweredbyarea">
+Powered by &nbsp; <img src="img/sidebar_logo.png">		
+</div>	
+</div>
+<div class="col-sm-6 right-mob-center">
+<div class="footerlinks"><a href="#">Home</a> <a href="#">About</a> <a href="#">Careers</a> <a href="#">Terms of service</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<!-- Footer end here -->	
+
+</div>
+<!-- ./wrapper --> 
+
+<!-- REQUIRED JS SCRIPTS --> 
+
+<!-- AdminLTE App --> 
+<script src="js/adminlte.min.js"></script> 
+<script>
+(function($){
+$(window).on("load",function(){
+
+$("#myModal .modal-body").mCustomScrollbar({
+setHeight:340,
+theme:"minimal-dark"
+});
+
+$(".accordion .panel-body").mCustomScrollbar({
+setHeight:300,
+theme:"dark-3"
+});
+
+$("#myTab .tab-pane").mCustomScrollbar({
+setHeight:280,
+theme:"inset-2-dark"
+});
+
+});
+})(jQuery);
+</script>
+	
+<!-- Left panel js start here --> 
+<script src="filter/jquery.mixitup.min.js"></script> 
+<script src="filter/main.js"></script> 
+<!--<script src="filter/jquery.js"></script> --> 
+<script>
+var Search = {
+    searchForm: $('#search-filter'),
+    searchTerms: $('#search-terms'),
+    searchFilters: $('#search-filters'),
+    searchFiltersTitle: $('#search-filters-title'),
+    offset: $('#search-filters-title').offset(),
+    win: $(window),
+    init: function () {
+        Search.bindUIEvents();
+    },
+    bindUIEvents: function () {
+        Search.searchFiltersTitle.on('click', Search.toggleSearchFilters);
+        Search.win.on('scroll', Search.filterHeaderPosition);
+        Search.searchForm.on('submit', Search.searchSubmit);
+    },
+    toggleSearchFilters: function () {
+        Search.searchForm.toggleClass('filters-open');
+    },
+    filterHeaderPosition: function () {
+        var scrollTop = Search.win.scrollTop();
+        if (scrollTop > Search.offset.top) {
+            Search.searchFilters.addClass('pinned');
+            Search.searchTerms.css('margin-bottom', Search.searchFilters.outerHeight());
+        } else {
+            Search.searchFilters.removeClass('pinned');
+            Search.searchTerms.css('margin-bottom', '10px');
+        }
+        ;
+    },
+    searchSubmit: function () {
+        return false;
+    }
+};
+Search.init();
+//# sourceURL=pen.js
+</script> 
+<!-- Left panel js end here -->	
+	
+</body>
+</html>

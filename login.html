@@ -1,0 +1,694 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">	
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/login.css" rel="stylesheet" type="text/css">	
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	
+<script src="js/jquery-latest.min.js" type="text/javascript"></script>	
+	
+<!-- Tabs CSS & JS Start Here -->
+<link href="tab/tabs3.css" rel="stylesheet">	
+<script src="tab/tab.js"></script>
+<script>
+    var Tabs = {
+    init: function () {
+        this.bindUIfunctions();
+        this.pageLoadCorrectTab();
+    },
+    bindUIfunctions: function () {
+        $(document).on('click', '.transformer-tabs3 a[href^=\'#\']:not(\'.active\')', function (event) {
+            Tabs.changeTab(this.hash);
+            event.preventDefault();
+        }).on('click', '.transformer-tabs3 a.active', function (event) {
+            Tabs.toggleMobileMenu(event, this);
+            event.preventDefault();
+        });
+    },
+    changeTab: function (hash) {
+        var anchor = $('[href=' + hash + ']');
+        var div = $(hash);
+        anchor.addClass('active').parent().siblings().find('a').removeClass('active');
+        div.addClass('active').siblings().removeClass('active');
+        anchor.closest('ul').removeClass('open');
+    },
+    pageLoadCorrectTab: function () {
+        this.changeTab(document.location.hash);
+    },
+    toggleMobileMenu: function (event, el) {
+        $(el).closest('ul').toggleClass('open');
+    }
+};
+Tabs.init();
+      //@ sourceURL=pen.js
+</script>	
+<!-- Tabs CSS & JS End Here -->
+	
+<!--Right Menu CSS and JS start here-->
+<link rel="stylesheet" href="menu/rightmenu.css">
+<!--Right Menu CSS and JS end here-->	
+	
+<!-- Bx css and script start-->
+<link rel="stylesheet" href="bxslider/jquery.bxslider.css">
+<script src="bxslider/jquery.bxslider.min.js"></script>
+<script>
+	$(document).ready(function(){
+		$('.bxslider1').bxSlider({
+			mode: 'horizontal',
+			moveSlides: 1,
+			slideMargin: 0,
+			infiniteLoop: true,
+			//slideWidth: 360,
+			minSlides: 1,
+			maxSlides: 1,
+			speed: 800,
+			auto: true,
+			pager:false,
+
+		});	
+	});
+</script>
+<!-- Bx slider css and script end-->	
+	
+<!-- Animated Css and script start-->
+<link rel="stylesheet" href="animate/animate.css">
+<script src="animate/wow.min.js"></script>
+<script>
+new WOW().init();
+</script>
+<!-- Animated Css and script end-->	
+	
+<!-- Fixed Header script start--> 
+<script>
+$(window).on("scroll", function() {
+    if($(window).scrollTop() > 50) {
+        $(".topband").addClass("active");
+    } else {
+        //remove the background property so it comes transparent again (defined in your css)
+        $(".topband").removeClass("active");
+    }
+});
+</script> 
+<!-- Fixed Header script end-->
+	
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="favicon.ico" type="image/x-icon">	
+	
+</head>	
+
+<body>
+	
+<main class="mainwrapper">
+<!--Topband start here-->
+<header class="topband">
+<div class="container">
+<div class="row">
+<div class="col-lg-6 col-md-5 col-sm-4">
+<div class="loginlogo"><a href="login.html"><img src="img/logo.jpg"></a></div>	
+</div>
+<div class="col-lg-6 col-md-7 col-sm-8">
+<div class="logintoprightarea">
+<div class="rightmenuarea">	
+<!--Right Menu start here-->
+<div class="rightmenunav">
+<ul class="list-unstyled main-menu">
+<!--Include your navigation here-->
+<li style="text-align: right;"><a href="#" id="nav-close"><img src="img/close.png"></a></li>
+<li><a href="aboutus.html">About us</a></li>
+<li><a href="#">Our Services</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="leisure.html">Leisure</a></li>
+<li class="sub-nav"><a href="meetings_incentives.html">Meetings & Incentives</a></li>
+<!--<li class="sub-nav"><a href="pco.html">PCO(?)</a></li>-->
+</ul>	
+</li>
+<!--<li><a href="#">Destinations</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="#">Singapore</a></li>
+<li class="sub-nav"><a href="#">Malaysia</a></li>
+<li class="sub-nav"><a href="#">Indonesia</a></li>	
+</ul>	
+</li>	
+<li><a href="journal.html">Journal</a></li>	
+<li><a href="news.html">News</a></li>
+<li><a href="career.html">Career</a></li>-->	
+<li><a href="contactus.html">Contact us</a></li>
+<li><a href="traveller_hub.html">Traveller Hub</a></li>
+<li><a href="latest_news.html">Latest News</a></li>
+<li><a href="journal.html">Journal</a></li>	
+</ul>
+</div>
+<div class="navbar-fixed-top"> 
+<!--Include your brand here-->
+<div class="pull-right"><a id="nav-expander" class="nav-expander fixed"></a></div>
+</div>
+<!--Right Menu end here-->
+</div>	
+<div class="headerlogo">
+	<img src="img/gstc.png" alt="GSTC"> <img src="img/cu.png" alt="Control Union">
+</div>
+</div>		
+</div>	
+</div>
+</div>
+</header>
+<!--Topband end here-->	
+	
+<div class="loginmaincontarea">
+<!--Top redband start here-->	
+<div class="takealookband">
+<div class="container">	
+<marquee>
+<a href="https://issuu.com/thetravellerdmc/docs/singapore_reimagined?fr=sMjRlZjYxMDk4Mzk" target="_blank">Click here to view our latest Singapore Re-imagined 2023 Product Brochure!</a>
+</marquee>
+</div>	
+</div>	
+<!--Top redband end here-->
+	
+<!--login Collage start here-->
+<section class="logincollage">	
+<div class="logincollagearea">	
+<div class="container">		
+<div class="logincollagecont">
+<div class="wow flipInX" style="visibility: visible; animation-name: flipInX;">	
+<h1>Singapore’s Leading<br>
+Leisure, Luxury FIT, Meetings <br>
+& Incentives Expert</h1>
+</div>
+</div>	
+</div>	
+</div>	
+<video width="100%" src="collagenew.mp4" autoplay loop muted preload="auto" style="margin-bottom: -5px;"></video>
+</section>
+<!--login Collage end here-->	
+	
+<!--Product section start here-->	
+<section class="loginproductarea">
+<div class="container">
+<div class="loginproductboxarea">
+<div class="row">
+<div class="col-lg-1"></div>
+<div class="col-lg-10">
+<div class="row">
+<div class="col-sm-4">
+<div class="loginproductbox">
+<div class="loginproductboximg"><a href="leisure.html"><img src="img/premium.webp"></a></div>
+<div class="loginproductboxcontarea">	
+<h3><a href="leisure.html">Leisure</a></h3>
+<div class="loginproductboxtext">Looking for a nature-adventure tour guided by a renowned wildlife photographer or day filled with the best cuisines in Singapore along with a meet-and-greet with the Chef? We’ve got you covered! Join us for the ultimate insider’s journey to Singapore!</div>
+<div class="topmargin20"><a href="leisure.html"><button type="button" class="submit_btn1">Learn More</button></a></div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-4">
+<div class="loginproductbox">
+<div class="loginproductboximg"><a href="#"><img src="img/marinabay.jpg"></a></div>
+<div class="loginproductboxcontarea">	
+<h3><a href="#">Luxury FIT</a></h3>
+<div class="loginproductboxtext">We’ve got years of experience building trips that cater to the most discerning and that can’t be replicated. Rely on our personal, long-standing connections with the leading Hotels, Attractions and Ground Suppliers for the best rates and local advice!</div>
+<div class="topmargin20"><button type="button" class="submit_btn1">Learn More</button></div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-4">
+<div class="loginproductbox">
+<div class="loginproductboximg"><a href="meetings_incentives.html"><img src="img/meeting.webp"></a></div>
+<div class="loginproductboxcontarea">	
+<h3><a href="meetings_incentives.html">Meetings & Incentives</a></h3>
+<div class="loginproductboxtext">With a track record of hosting some of the largest company’s meetings and incentives here in Singapore, you can rest assure that we always deliver innovative solutions that impress your clients. Our fully integrated business arms complement each other and provide synergies unlike any other operator.</div>	
+<div class="topmargin20"><a href="meetings_incentives.html"><button type="button" class="submit_btn1">Learn More</button></a></div>	
+</div>	
+</div>	
+</div>		
+</div>
+<div class="wow flipInX" style="visibility: visible; animation-name: flipInX;">	
+<div class="loginproductconttext text-center topmargin20">We are foremost travellers ourselves and truly believe that every person is an individual with unique perspectives and desires and we hope to understand and tailor the perfect travel story for each of our clients. Step into our world and reach out to us so we can share our insights for our region!</div>	
+</div>	
+</div>		
+</div>	
+</div>
+</div>	
+</section>	
+<!--Product section start here-->
+		
+<!--SingapoReimagine section end here-->	
+<section class="videoarea">
+<div class="container">
+<h2>Singapore Reimagined</h2>
+<div class="row">
+<div class="col-sm-10 col-sm-offset-1">
+<div class="loginmidboxconttext text-center">	
+We share the wealth of endless possibilities that Singapore has to offer. From some of the world's finest luxury and prestigious hotels to island hopping in paradise. Be indulged at unique sustainable, romantic and corporate retreats. Get inspired with the latest collection of experiences and attractions re-imagined. Whether you’re in town for business or leisure, on your own, with family, friends or colleagues - there’s something for everyone in Singapore!	
+</div>	
+</div>	
+</div>
+	
+	
+	
+<div class="row">
+<div class="col-sm-4 col-sm-push-4">
+	<div class="bigin">Begin your</div>
+<div class="brochurecont"><span>Made</span> in
+<span>Singapore</span>
+Experience</div>	
+</div>	
+<div class="col-sm-4 col-sm-pull-4"><a href="https://issuu.com/thetravellerdmc/docs/singapore_reimagined?fr=sMjRlZjYxMDk4Mzk" target="_blank"><img src="img/engbrochure.jpg" class="img-responsive center-block" alt=""/></a></div>	
+<div class="col-sm-4"><a href="https://issuu.com/thetravellerdmc/docs/the_traveller_singapur_brochure_2024-05" target="_blank"><img src="img/spanishbrochure.jpg" class="img-responsive mob-hide" alt=""/></a><a href="https://issuu.com/thetravellerdmc/docs/the_traveller_singapur_brochure_2024-05" target="_blank"><img src="img/spanishbrochuremob.jpg" class="img-responsive desk-hide" alt=""/></a></div>		
+	
+	
+<!--<div class="col-sm-12">
+<div class=""> <a href="https://issuu.com/thetravellerdmc/docs/singapore_reimagined?fr=sMjRlZjYxMDk4Mzk" target="_blank"><img src="img/sing_reimaginednew.jpg" class="img-responsive mob-hide" alt=""/> <img src="img/sing_reimaginednewmob.jpg" class="img-responsive desk-hide" alt=""/></a> </div>		
+</div>	-->	
+</div>		
+	
+	
+	
+	
+	
+<div class="row">
+<div class="col-sm-12 topmargin30">
+<div class="row topmargin30">
+<div class="col-sm-6">	
+<iframe width="100%" height="320" src="https://www.youtube.com/embed/PpA9iIt0kGs" title="Think you know Singapore?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>	
+</div>
+<div class="col-sm-6 ">	
+<iframe width="100%" height="320" src="https://www.youtube.com/embed/kij3n1iikKc" title="Made in Singapore" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>	
+</div>
+<div class="col-sm-6  topmargin25">	
+<iframe width="100%" height="320" src="https://www.youtube.com/embed/UdmQhPGwJ-A" title="Singapore for Progressors – Passion Made Possible" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>	
+</div>
+<div class="col-sm-6  topmargin25">	
+<iframe width="100%" height="320" src="https://www.youtube.com/embed/3GxgMAj-xHQ" title="USTOA SIR 3.0 Summit in Singapore Highlight Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>	
+</div>		
+</div>	
+</div>
+</div>
+	
+<div class="row topmargin40">
+<div class="col-md-2"></div>
+<div class="col-md-8">
+<div class="text-center textblack22">Visit <a href="https://www.visitsingapore.com/en/" target="_blank">www.visitsingapore.com</a> to find out how you can get the most out of your trip with essential information about Singapore and tips for getting around our city!</div>	
+</div>	
+</div>		
+</div>	
+</section>
+<!--SingapoReimagine section end here-->
+	
+<!--Middle section start here-->
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3>Iconic Hotels</h3>	
+<div class="loginmidboxconttext">From the historied Raffles Hotel Singapore to the magnificent Marina Bay Sands Singapore, let us tailor for you the most luxurious stays during your time here in Singapore. We are able toget you exclusive perks, the best rooms and bespoke arrangements.</div>		
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<!--Gallery start here-->
+<div class="bx-wrapper3">
+<div class="bxslider1">
+<div class="loginmidboximg"><img src="img/iconichotels_img01.webp"></div>
+<div class="loginmidboximg"><img src="img/iconichotels_img02.webp"></div>
+<div class="loginmidboximg"><img src="img/iconichotels_img03.webp"></div>	
+</div>
+</div>
+<!--Gallery end here-->		
+</div>		
+</div>	
+</div>	
+</div>	
+</div>
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 col-sm-push-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3>Fully Tailored Itineraries</h3>	
+<div class="loginmidboxconttext">Let us tailor complete creative itineraries for your presentation to your clients. We've scoped out the very best of Singapore and are able to present a wide variety of day tours catering to a wide cross section of the market. From solo adventurers, families to corporate groups, we've got something to excite them all!</div>		
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 col-sm-pull-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">
+<!--Gallery start here-->
+<div class="bx-wrapper3">
+<div class="bxslider1">
+<div class="loginmidboximg"><img src="img/fti_img01.webp"></div>
+<div class="loginmidboximg"><img src="img/fti_img02.webp"></div>
+<!--<div class="loginmidboximg"><img src="img/fti_img03.webp"></div>-->	
+</div>
+</div>
+<!--Gallery end here-->		
+</div>	
+</div>
+</div>	
+</div>	
+</div>	
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3>Private Tours</h3>	
+<div class="loginmidboxconttext">Let us tailor customised half to multi-day tour itineraries specific to your clients' needs - discover Singapore's diverse cultures, ethnicities and their endless variety of foods as they come together on one of our private tours! Whether you’re in for a full day of culture or on the look out for the best foods Singapore has to offer, we’ve got something for you!</div>		
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<!--Gallery start here-->
+<div class="bx-wrapper3">
+<div class="bxslider1">
+<div class="loginmidboximg"><img src="img/culturetours_img01.webp"></div>
+<div class="loginmidboximg"><img src="img/culturetours_img02.webp"></div>
+<div class="loginmidboximg"><img src="img/culturetours_img03.webp"></div>	
+</div>
+</div>
+<!--Gallery end here-->	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 col-sm-push-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3>Food Tours</h3>	
+<div class="loginmidboxconttext">Singapore's host to the greatest foods, eateries and restaurants on the planet! From hawker centres like the Newton Food Centre and Lau Pa Sat to Michelin-starred restaurants like Odette and Burnt Ends, embark on a tailored food discovery journey with us through the never-ending kaleidoscope of options and allow us to craft for your clients an itinerary that leaves them salivating for more!</div>		
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 col-sm-pull-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<!--Gallery start here-->
+<div class="bx-wrapper3">
+<div class="bxslider1">
+<div class="loginmidboximg"><img src="img/foodtours_img01.webp"></div>
+<div class="loginmidboximg"><img src="img/foodtours_img02.webp"></div>
+<div class="loginmidboximg"><img src="img/foodtours_img03.webp"></div>	
+</div>
+</div>
+<!--Gallery end here-->	
+</div>	
+</div>
+</div>	
+</div>	
+</div>	
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3>Attractions</h3>	
+<div class="loginmidboxconttext">From nature to theme parks, Singapore is home to many state-of-the-art attractions like the Gardens by the Bay, Singapore Botanic Gardens, Singapore Zoo, Night Safari, Singapore River Safari, the Universal Studios Singapore and museums like the National Gallery Singapore and ArtScience Museum, you will definitely not run out of opportunities to explore! Let us handle your ticketing with ease and at the most attractive rates!</div>
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<!--Gallery start here-->
+<div class="bx-wrapper3">
+<div class="bxslider1">
+<div class="loginmidboximg"><img src="img/jewelchangiairport.jpg"></div>
+<div class="loginmidboximg"><img src="img/attraction_img01.webp"></div>
+<div class="loginmidboximg"><img src="img/attraction_img02.webp"></div>
+<div class="loginmidboximg"><img src="img/attraction_img03.webp"></div>	
+</div>
+</div>
+<!--Gallery end here-->	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 col-sm-push-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3>Transportation</h3>	
+<div class="loginmidboxconttext">We provide a variety of standard and unique Transportation Services for individuals and large groups. Airport transfers, Manifest Management, Shuttle Services, Custom Signage and Vehical Decals.</div>		
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 col-sm-pull-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<!--Gallery start here-->
+<div class="bx-wrapper3">
+<div class="bxslider1">
+<div class="loginmidboximg"><img src="img/transport.jpg"></div>	
+<div class="loginmidboximg"><img src="img/transportation_img01.webp"></div>
+<div class="loginmidboximg"><img src="img/transportation_img02.webp"></div>
+<div class="loginmidboximg"><img src="img/transportation_img03.webp"></div>	
+</div>
+</div>
+<!--Gallery end here-->	
+</div>	
+</div>
+</div>	
+</div>	
+</div>
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3>F&B</h3>	
+<div class="loginmidboxconttext">We assist clients with a plethora of F&B options - from private chefs to interactive dining experiences. Food plays a main role in events in Southeast Asia - the possibilities are endless!</div>
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<!--Gallery start here-->
+<div class="bx-wrapper3">
+<div class="bxslider1">
+<div class="loginmidboximg"><img src="img/fb_img03.webp"></div>	
+<div class="loginmidboximg"><img src="img/fb_img04.webp"></div>		
+<div class="loginmidboximg"><img src="img/fb_img01.webp"></div>
+<div class="loginmidboximg"><img src="img/fb_img02.webp"></div>
+</div>
+</div>
+<!--Gallery end here-->	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 col-sm-push-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3>Team-Building Programs</h3>	
+<div class="loginmidboxconttext">We understand how teams work, given our own experience with building our
+company's! We build out of the box programs and work with creative thirdparties to ensure your team leaves re-charged and ready to conquer new challenges!</div>		
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 col-sm-pull-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<!--Gallery start here-->
+<div class="bx-wrapper3">
+<div class="bxslider1">
+<div class="loginmidboximg"><img src="img/tbp_img01.webp"></div>	
+</div>
+</div>
+<!--Gallery end here-->	
+</div>	
+</div>
+</div>	
+</div>	
+</div>	
+<!--Middle section end here-->	
+	
+	
+<!--About us section start here-->
+<section class="loginaboutusbg">
+<div class="container">
+<div class="row">
+<div class="col-md-4">
+<div class="wow flipInX" style="visibility: visible; animation-name: flipInX;">	
+<h4>ABOUT US</h4>
+</div>	
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginaboutustext text-justify">The Traveller is an established & award-winning regional destination management company that specialises in creating unique tailormade experiences designed to suit the needs of all travellers.</div>	
+</div>	
+</div>
+<div class="col-sm-1">&nbsp;</div>		
+<div class="col-md-7 rowmargintabmob30">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<!-- Login about us section start here-->
+<div class="tabs"> 
+<!--Tab Name start here-->
+<nav role="navigation" class="transformer-tabs3">
+<ul>
+<li><a href="#OurStory" class="active">Our Story</a></li>
+<li><a href="#OurValues">Our Values</a></li>
+<li><a href="#AwardsAffiliations">Awards & Affiliations</a></li>
+</ul>
+</nav>
+<!--Tab Name end here--> 
+
+<!--Our Story tab content start-->
+<div id="OurStory" class="active">
+<div class="tabcont3">
+<h3>Our Story</h3>
+<div class="row">
+<div class="col-sm-6">
+<div class="loginaboutuscontext">We specialise in creating truly authentic Leisure and MICE itineraries.Our boots on the ground travel advisors scour the region for the greatest experiences and build the strongest relationships with leading Hotels, Attractions and Tour Operators. In this new fast-changing world, expertise on the ground matters. An understanding of the business landscape, trust, long-standing relationships and safe-hands are ever so important. We’ve been awarded Singapore Tatler’s Best Inbound Travel consistently for over a decade. Talk to us about our insights into how we can create and fulfill the greatest travel stories for your clients in this brave new world.</div>		
+</div>
+<div class="col-sm-6 rowmargin30">
+<div class="loginaboutusconimg"><img src="img/ourstory.jpg"></div>	
+</div>	
+</div>	
+</div>
+</div>
+
+<!--Our Values tab content start-->
+<div id="OurValues">
+<div class="tabcont3">
+<h3>Our Values</h3>
+<div class="row">
+<div class="col-sm-6">
+<div class="loginaboutuscontext">We are guided by our vision, mission and values. We strive for Excellence and Innovation in whatever we do. Our People make our company what it is and are encouraged to succeed. Our Customers are our priority. We provide consistent service with honesty, integrity and a great attitude.</div>		
+</div>
+<div class="col-sm-6 rowmargin30">
+<div class="loginaboutusconimg"><img src="img/ourvalues.webp"></div>	
+</div>	
+</div>	
+</div>
+</div>
+	
+<!--Awards & Affiliations tab content start-->
+<div id="AwardsAffiliations">
+<div class="tabcont3">
+<h3>Awards & Affiliations</h3>
+<div class="clientlogosbox"><img src="img/awards_affiliations.jpg" class="img-responsive center-block"></div>
+</div>
+</div>
+	
+
+</div>
+<!-- Login about us section end here-->
+</div>	
+</div>	
+</div>	
+</div>	
+</section>	
+<!--About us section end here-->
+</div>	
+	
+<!--Footer section start here-->
+<footer class="loginfooter">
+<div class="container">
+<div class="row">
+<div class="col-md-4 col-sm-5">
+<h5>The Traveller DMC Pte. Ltd.</h5>
+<div class="textwhite13px">140 Paya Lebar Road, #07-11 AZ Building <br class="hidden-xs hidden-sm">
+Singapore 409015.<br>
+Singapore Tourism Board Licence Number : TA01422.</div>	
+</div>
+<div class="col-md-3 col-sm-4 rowmargin20">
+<h6>Contact Information</h6>
+<div class="textwhite13px">P: +65 6225 2777<br>
+P: +65 6225 0700<br>
+Enquiries: <a href="mailto:mkt@thetraveller.sg">mkt@thetraveller.sg</a><br>
+Business: <a href="mailto:engloo@thetraveller.sg">engloo@thetraveller.sg</a></div>	
+</div>
+<div class="col-md-2 col-sm-3 rowmargin20">
+<h6>Follow us</h6>
+<div><a href="https://www.facebook.com/profile.php?id=100090789803429" target="_blank"><img src="img/facebook.webp"></a> <a href="https://www.linkedin.com/posts/the-traveller-dmc_singapore-early-migrants-stories-and-snacks-activity-7041063159910076416-qpyF?utm_source=share&utm_medium=member_ios" target="_blank"><img src="img/linkedin.webp"></a></div>	
+</div>
+<div class="col-md-3 col-sm-12">
+<div class="textwhite13 topmargin30">© <script>document.write(new Date().getFullYear())</script>. All rights reserved. <br class="hidden-sm hidden-xs">
+The Traveller DMC.</div>	
+</div>	
+</div>
+</div>	
+</footer>	
+<!--Footer section start here-->	
+	
+</main>	
+	
+<!--Right Menu css script start here--> 
+<script src="menu/jquery.navgoco.js"></script> 
+<script>
+$(document).ready(function(){												
+   setTimeout(function(){
+	   $("#divReview").children("div:first-child").css("max-width","100%");
+   },1000);
+	
+   //Navigation Menu Slider
+	$('#nav-expander').on('click',function(e){
+		e.preventDefault();
+		$('body').toggleClass('nav-expanded');
+	});
+	$('#nav-close').on('click',function(e){
+		e.preventDefault();
+		$('body').removeClass('nav-expanded');
+	});
+	
+	
+	// Initialize navgoco with default options
+	$(".main-menu").navgoco({
+		caret: '<span class="caret"></span>',
+		accordion: false,
+		openClass: 'open',
+		save: true,
+		cookie: {
+			name: 'navgoco',
+			expires: false,
+			path: '/'
+		},
+		slide: {
+			duration: 300,
+			easing: 'swing'
+		}
+	});
+
+		
+  });
+</script> 
+<!--Right Menu css script end here-->	
+	
+</body>
+</html>

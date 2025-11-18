@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />	
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/skin-blue.min.css">
+
+<!-- jQuery 3 -->
+<script src="js/jquery.min.js"></script>
+	
+<!-- Bootstrap 3.3.7 -->
+<script src="js/bootstrap.min.js"></script>
+	
+<!-- Photo Gallery Start here -->
+<link href="imagegallery/galleria.classic.css" rel="stylesheet" type="text/css">
+<script src="imagegallery/jquery.js"></script>
+<script src="imagegallery/galleria-1.3.5.min.js"></script>
+<!-- Photo Gallery end here -->
+    
+<!-- Accordion Start here -->
+<link href="accor/style1845.css" rel="stylesheet" type="text/css">
+<script src="accor/accor.js"></script>
+<!-- Accordion end here -->	
+
+<!-- Tabs CSS & JS Start Here -->
+<link href="tab/tabs1.css" rel="stylesheet">	
+<script src="tab/tab.js"></script>
+<script>
+    var Tabs = {
+    init: function () {
+        this.bindUIfunctions();
+        this.pageLoadCorrectTab();
+    },
+    bindUIfunctions: function () {
+        $(document).on('click', '.transformer-tabs1 a[href^=\'#\']:not(\'.active\')', function (event) {
+            Tabs.changeTab(this.hash);
+            event.preventDefault();
+        }).on('click', '.transformer-tabs1 a.active', function (event) {
+            Tabs.toggleMobileMenu(event, this);
+            event.preventDefault();
+        });
+    },
+    changeTab: function (hash) {
+        var anchor = $('[href=' + hash + ']');
+        var div = $(hash);
+        anchor.addClass('active').parent().siblings().find('a').removeClass('active');
+        div.addClass('active').siblings().removeClass('active');
+        anchor.closest('ul').removeClass('open');
+    },
+    pageLoadCorrectTab: function () {
+        this.changeTab(document.location.hash);
+    },
+    toggleMobileMenu: function (event, el) {
+        $(el).closest('ul').toggleClass('open');
+    }
+};
+Tabs.init();
+      //@ sourceURL=pen.js
+</script>	
+<!-- Tabs CSS & JS End Here -->    
+	
+<!-- Toggle start here-->
+<script type="text/javascript">
+function toggleSlides(){
+$('.toggler').click(function(e){
+    var id=$(this).attr('id');
+    var widgetId=id.substring(id.indexOf('-')+1,id.length);
+    $('#'+widgetId).slideToggle();
+    $(this).toggleClass('sliderExpanded');
+    $('.closeSlider').click(function(){
+            $(this).parent().hide('slow');
+            var relatedToggler='toggler-'+$(this).parent().attr('id');
+            $('#'+relatedToggler).removeClass('sliderExpanded');
+    });
+});
+};
+$(function(){
+toggleSlides();
+});
+</script>
+<!-- Toggle end here-->	
+	
+</head>
+
+<body class="hold-transition skin-blue sidebar-mini">
+	
+<!--Enquire Model start-->
+<div id="tourenquire" class="modal fade" role="dialog">
+<div class="modal-dialog modal-lg">
+<!-- Modal content-->
+<div class="modal-content">
+<div class="modal-header"><h5 class="modal-title" id="exampleModalLabel">Enquire</h5></div>		
+<div class="modal-body">
+<div class="sideheading"><h2>Theme Park Special Dubai Holiday</h2></div>	
+<div class="textgreen15med ">Personal Information</div>	
+<div class="row topmargin10">
+<div class="col-sm-2">
+<div class="form-group">
+<select class="generaltextfieldselect">
+<option>Mr</option>	
+</select>	
+</div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="First Name"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Surname"></div>	
+</div>
+<div class="col-sm-4">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Email ID:"></div>	
+</div>
+</div>	
+<div class="row">
+<div class="col-sm-5">
+<div class="form-group">
+<div class="row padding5pxarea">
+<div class="col-xs-3 padding5px">
+<input type="text" class="generaltextfield" placeholder="Code">
+</div>
+<div class="col-xs-9 padding5px">
+<input type="text" class="generaltextfield" placeholder="Mobile No">
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Travel Date"></div>	
+</div>
+
+</div>
+	
+<div class="textgreen15med topmargin10">Address Information</div>	
+<div class="row topmargin10">
+<div class="col-sm-8">
+<div class="form-group"><textarea class="generaltextfield" rows="3" placeholder="Address"></textarea></div></div>
+<div class="col-sm-4">
+<div class="form-group">
+<div class="row padding5pxarea">
+<div class="col-xs-3 padding5px">
+<input type="text" class="generaltextfield" placeholder="Code">
+</div>
+<div class="col-xs-9 padding5px">
+<input type="text" class="generaltextfield" placeholder="Phone No">
+</div>
+</div>	
+</div>	
+</div>
+</div>	
+	
+<div class="textgreen15med topmargin10">Passenger Information</div>	
+<div class="row topmargin10">
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Adult"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Child"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group"><input type="text" class="generaltextfield" placeholder="Infant"></div>	
+</div>
+<div class="col-sm-3">
+<div class="form-group pricefromtext">Total<br>
+05</div>	
+</div>	
+</div>
+	
+<div class="form-group"><textarea class="generaltextfield" rows="3" placeholder="Special Note"></textarea></div>	
+
+<div class="text-right"><button class="submit_btn2">Submit</button> <button class="submit_btn3" data-dismiss="modal">Close</button></div>	
+
+</div>
+</div>
+</div>
+</div>
+<!--Enquire Model end-->	
+	
+<div class="wrapper"> 
+
+<!-- Main Header -->
+<header class="main-header"> 
+<!-- Logo --> 
+<div class="logo"><a href="index.html">Company Name Here</a></div>	 
+
+<!-- Header Navbar -->
+<nav class="navbar navbar-static-top" role="navigation"> 
+
+<!-- Navbar Right Menu -->
+<div class="navbar-custom-menu">
+<ul class="nav navbar-nav">
+<!-- Shopping Cart Menu -->
+<li class="dropdown notifications-menu"> 
+<!-- Menu toggle button --> 
+<a href="#" class="dropdown-toggle"> <i class="fa fa-shopping-cart"></i></a>
+<ul class="dropdown-menu">
+<li class="header">You have 10 notifications</li>
+<li> 
+<!-- Inner Menu: contains the notifications -->
+<ul class="menu">
+<li><!-- start notification --> 
+<a href="#"> <i class="fa fa-users text-aqua"></i> 5 new members joined today </a> </li>
+<!-- end notification -->
+</ul>
+</li>
+<li class="footer"><a href="#">View all</a></li>
+</ul>
+</li>
+	
+<!-- Messages: style can be found in dropdown.less-->
+<li class="dropdown messages-menu"> 
+
+
+<!-- Menu toggle button --> 
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><div class="mailnotification"></div>
+<i class="fa fa-envelope"></i></a>
+<ul class="dropdown-menu">
+<li class="header">You have 4 messages</li>
+<li> 
+<!-- inner menu: contains the messages -->
+<ul class="menu">
+<li><!-- start message --> 
+<a href="#">
+<div class="pull-left"> 
+<!-- User Image --> 
+<img src="img/user2-160x160.jpg" class="img-circle" alt="User Image"> </div>
+<!-- Message title and timestamp -->
+<h4> Support Team <small><i class="fa fa-clock-o"></i> 5 mins</small> </h4>
+<!-- The message -->
+<p>Lorem dolor ipsum sit amet</p>
+</a> </li>
+<!-- end message -->
+</ul>
+<!-- /.menu --> 
+</li>
+<li class="footer"><a href="#">See All Messages</a></li>
+</ul>
+</li>
+<!-- /.messages-menu --> 	
+	
+<!-- User Account Menu -->
+<li class="dropdown user user-menu"> 
+<!-- Menu Toggle Button --> 
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"> 
+<i class="fa fa-user"></i>
+</a>
+<ul class="dropdown-menu">
+<!-- The user image in the menu -->
+<li class="user-header"> <img src="img/user2-160x160.jpg" class="img-circle" alt="User Image">
+<p> Ayaz Ahmed - Web Developer <small>Member since Nov. 2012</small> </p>
+</li>
+<!-- Menu Body -->
+<li class="user-body">
+<div class="row">
+<div class="col-xs-4 text-center"> <a href="#">Followers</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Sales</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Friends</a> </div>
+</div>
+<!-- /.row --> 
+</li>
+<!-- Menu Footer-->
+<li class="user-footer">
+<div class="pull-left"> <a href="#" class="btn btn-default btn-flat">Profile</a> </div>
+<div class="pull-right"> <a href="#" class="btn btn-default btn-flat">Sign out</a> </div>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</nav>
+</header>
+	
+<!-- Content Wrapper. Contains page content -->
+<div class="innercontentarea">
+<div class="container-fluid">
+<!--Package details & price area start here-->	
+<div class="row">
+<div class="col-md-3 col-md-push-9">
+<div class="row">
+<div class="col-sm-12 col-xs-12">
+	<div class="order_detailed_box">
+<div class="order_box_content order_heading hidedesk">
+      <h3><label class="read-more2-toggle-label arrow-down" for="read-more-toggle-2" onclick="this.classList.toggle('active')">Book Now</label></h3>
+      </div>
+	<input id="read-more-toggle-2" class="read-more2-toggle" type="checkbox"> 
+<div class="read-more2-content">
+<div class="packagedetail_price_box">
+<div class="form-group">
+<div class="priceboxlabel"><label>Departure City</label></div>
+<select class="priceboxfieldselect">
+<option>Ex. Mumbai</option>
+<option>Ex. Delhi</option>
+</select>
+</div>	
+<div class="form-group">
+<div class="priceboxlabel"><label>Select Travel Date</label></div>
+<div class="row">
+<div class="col-xs-6">
+<select class="priceboxfieldselect">
+<option>Jan</option>
+<option>Feb</option>
+</select>	
+</div>
+<div class="col-xs-6">
+<select class="priceboxfieldselect">
+<option>1</option>
+<option>2</option>
+</select>	
+</div>	
+</div>	
+</div>	
+<div class="hoteltypebox"><i class="fa fa-bed" style="color: #90192c;"></i> Hotel Type: <strong>Standard</strong></div>	
+</div>
+<div class="packagepricebox">
+<div class="row padding5pxarea">
+<div class="col-xs-6 padding5px">
+<div class="pricebreakuptext"><a href="#">Price Breakup <img src="img/info_icon.png" alt=""></a></div>	
+</div>
+<div class="col-xs-6 padding5px text-right">
+<div class="start_frm_txt">From SAR<br>
+<span class="price">380</span><br>
+Per Adult</div>	
+</div>	
+</div>	
+</div>	
+<div class="packagedetail_price_box">
+<div class="row nopaddingarea">
+<div class="col-xs-7 nopadding"><button class="submit_btn1">Added to Cart</button></div>
+<div class="col-xs-5 nopadding text-right"><a href="login_guest.html"><button class="submit_btn3">Book</button></a></div>
+</div>
+</div>	
+	</div>
+</div>
+	</div>
+<div class="col-sm-12 col-xs-12 rowmargin20 rowmargintabmob20">
+<div class="whyus">
+<h3>Why book with us?</h3>
+<ul>
+<li>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="30"><img src="img/reserve_icon.png"></td>
+<td>Reserve Now & Pay Later</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="30"><img src="img/24hours_icon.png"></td>
+<td>Free Cancellation up to 24 hours in advance</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="30"><img src="img/lowprice_icon.png"></td>
+<td>Low Price Guarantee</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="30"><img src="img/nobookingfee_icon.png"></td>
+<td>No Booking Fees</td>
+</tr>
+</tbody>
+</table>
+</li>	
+<li>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="30"><img src="img/secure_icon.png"></td>
+<td>Secure Payments</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td width="30"><img src="img/support_icon.png"></td>
+<td>24/7 SupportCall: 00-0123-100</td>
+</tr>
+</tbody>
+</table>
+</li>	
+</ul>	
+</div>	
+</div>
+</div>		
+</div>
+<div class="col-md-9 col-md-pull-3 rowmargintabmob30">
+<div class="row">
+<div class="col-sm-8">
+<div class="mainheading"><h1>Theme Park Special Dubai Holiday</h1></div>
+<div class="category_list">Category: <span>Adventure, Theme Park, Romantic</span></div>	
+</div>
+<div class="col-sm-4 rowmargin10 right-mob-left"><button class="submit_btn3" type="submit">Download Itinerary</button></div>	
+</div>	
+<div class="row topmargin20">
+<div class="col-sm-6">
+<!--Gallery start here-->
+<div class="galleria">
+<a href="img/hotelgallery01.jpg"><img src="img/hotelgallery01.jpg"></a>
+<a href="img/hotelgallery02.jpg"><img src="img/hotelgallery02.jpg"></a>
+<a href="img/hotelgallery03.jpg"><img src="img/hotelgallery03.jpg"></a>
+<a href="img/hotelgallery04.jpg"><img src="img/hotelgallery04.jpg"></a>
+<a href="img/hotelgallery01.jpg"><img src="img/hotelgallery01.jpg"></a>
+<a href="img/hotelgallery02.jpg"><img src="img/hotelgallery02.jpg"></a>
+<a href="img/hotelgallery03.jpg"><img src="img/hotelgallery03.jpg"></a>
+<a href="img/hotelgallery04.jpg"><img src="img/hotelgallery04.jpg"></a>	
+</div>
+<!--Gallery end here-->
+</div>
+<div class="col-sm-6 rowmargin30">
+<div class="textblack13bold">Cities:</div>
+<div class="textblack13cont">Riyad (2N)   |    Dammam (1N)</div>
+<hr class="solidlineshor">
+<div class="textblack13bold">Themes:</div>
+<div class="textblack13cont">Historical   |    Adventure</div>
+<hr>
+<div class="textblack13bold">Package Highlights</div>
+<div class="textblack13cont">
+<ul>
+<li>1 Day at Riyad</li>
+<li>1 Hour Limo Ride</li>
+<li>This is dummy content</li>
+<li>Just for look and feel lorem dolor</li>
+</ul>
+</div>
+<hr>    
+<div class="amenities_box">
+<ul>
+<li><img src="img/flight.png" alt="Flight" title="Flight"/></li>
+<li><img src="img/hotel.png" alt="Hotel" title="Hotel"/></li>
+<li><img src="img/transfer1.png" alt="Transfer" title="Transfer"/></li>
+<li><img src="img/meal.png" alt="Meal" title="Meal"/></li>
+</ul>
+</div>
+</div>
+</div>	
+    
+<div class="packagedetailsbox">
+<!--Tab Panel start here-->
+<div class="tabs"> 
+<!--Tab Name start here-->
+<nav role="navigation" class="transformer-tabs1">
+<ul>
+<li><a href="#Overview" class="active">Overview</a></li>
+<li><a href="#Itinerary">Itinerary</a></li>
+<li><a href="#Sightseeing">Sightseeing</a></li>
+<li><a href="#TourCost">Tour Cost</a></li>
+<li><a href="#Hotels">Hotels</a></li>    
+<li><a href="#InclusionsExclusions">Inclusions / Exclusions</a></li>
+<li><a href="#Terms">Terms</a></li>        
+</ul>
+</nav>
+<!--Tab Name end here--> 
+
+<!--Overview tab content start-->
+<div id="Overview" class="active">
+<div class="tabcont topmargin20">
+<div class="textblack13cont">The Edge of the World (Jebel Fihrayn) is an unexpected and dramatic geological wonder in the rocky desert northwest of Riyadh, Saudi Arabia. The site earned its nickname because from atop the escarpment, you have an uninterrupted view of the horizon.<br>
+<br>
+It’s part of the much longer Tuwaiq Escarpment, and drops down 1,000 feet into an ancient ocean bed. While standing on the cliffs, you’ll spot dried rivers weaving across the land, and see camels moving far below. These camels and their herders are following a well-trodden path, as an ancient caravan route once passed within its shadow.</div>	
+<p>&nbsp;</p>	
+<div class="overviewconbox">
+<h5>Flight & Transport</h5>
+<div class="textblack13cont">
+<ul>
+<li>Economy Class Return Airfare - Ex Mumbai (SAR 90 Airfare consider as of now. Airfare is subject to availability at the time of booking)</li>
+<li>All Transfer are Private Basis</li>
+</ul>
+</div>
+</div>
+<div class="overviewconbox">
+<h5>Accommodation</h5>
+<div class="textblack13cont">
+<ul>
+<li>2 Night(s) in Riyad at Makarem Hotel Apartments or similar</li>
+<li>1 Night(s) in Dammam at Sendan Residence or similar</li>
+</ul>
+</div>
+</div>
+<div class="overviewconbox">
+<h5>Meals</h5>
+<div class="textblack13cont">
+<ul>
+<li>3 Breakfast</li>
+<li>2 Indian Lunch</li>
+<li>3 Indian Dinner</li>
+<li>1 BBQ Dinner</li>
+</ul>
+</div>
+</div>
+<div class="overviewconbox">
+<h5>Visa & Taxes</h5>
+<div class="textblack13cont">
+<ul>
+<li>Saudi visa & OTB Charges</li>
+<li>Tourism SAR Fees</li>
+<li>5% Saudi VAT Tax Included</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!--Itinerary tab content start-->
+<div id="Itinerary">
+<div class="tabcont topmargin20">
+<div class="tour-accordion">
+<div class="tour-acc-item open1">
+<span class="tour-acc-head">Day 01 - Arrive At Riyadh,Check In at Hotel</span>
+<div class="tour-acc-content">
+<div class="textblack14cont text-justify">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+<div class="includeditinerary">
+<ul>
+<li>Lunch</li>
+<li>Dinner</li>	
+</ul>
+</div>
+</div>
+</div>
+<div class="tour-acc-item close1">
+<span class="tour-acc-head">Day 02 - Riyad city tour with Limo Ride</span>
+<div class="tour-acc-content">
+<div class="textblack14cont text-justify">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+<div class="includeditinerary">
+<ul>
+<li>Lunch</li>
+<li>Dinner</li>	
+</ul>
+</div>
+</div>
+</div>	
+<div class="tour-acc-item close1">
+<span class="tour-acc-head">Day 03 - This is dummy content</span>
+<div class="tour-acc-content">
+<div class="textblack14cont text-justify">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+<div class="includeditinerary">
+<ul>
+<li>Lunch</li>
+<li>Dinner</li>	
+</ul>
+</div>
+</div>
+</div>
+<div class="tour-acc-item close1">
+<span class="tour-acc-head">Day 04 - Free For Shopping & Return Home</span>
+<div class="tour-acc-content">
+<div class="textblack14cont text-justify">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+<div class="includeditinerary">
+<ul>
+<li>Lunch</li>
+<li>Dinner</li>	
+</ul>
+</div>
+</div>
+</div>
+</div>	
+</div>
+</div>
+
+<!--Sightseeing tab content start-->
+<div id="Sightseeing">
+<div class="tabcont topmargin20">
+<div class="sightseeingbox">
+<div class="row">
+<div class="col-sm-3"><img src="img/featuredtour_img01.jpg" alt="" class="img-responsive"></div>
+<div class="col-sm-9 rowmargin20">
+<h5>Heading will come here</h5>
+<div class="textblack14cont">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ullamco laboris nisi ut aliquip ex ea commodo consequat.</div>
+</div>
+</div>
+</div>
+<div class="sightseeingbox">
+<div class="row">
+<div class="col-sm-3"><img src="img/featuredtour_img02.jpg" alt="" class="img-responsive"></div>
+<div class="col-sm-9 rowmargin20">
+<h5>Heading will come here</h5>
+<div class="textblack14cont">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ullamco laboris nisi ut aliquip ex ea commodo consequat.</div>
+</div>
+</div>
+</div>
+<div class="sightseeingbox">
+<div class="row">
+<div class="col-sm-3"><img src="img/featuredtour_img03.jpg" alt="" class="img-responsive"></div>
+<div class="col-sm-9 rowmargin20">
+<h5>Heading will come here</h5>
+<div class="textblack14cont">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ullamco laboris nisi ut aliquip ex ea commodo consequat. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ullamco laboris nisi ut aliquip ex ea commodo consequat. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ullamco laboris nisi ut aliquip ex ea commodo consequat.</div>
+</div>
+</div>
+</div>
+<div class="sightseeingbox">
+<div class="row">
+<div class="col-sm-3"><img src="img/featuredtour_img02.jpg" alt="" class="img-responsive"></div>
+<div class="col-sm-9 rowmargin20">
+<h5>Heading will come here</h5>
+<div class="textblack14cont">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ullamco laboris nisi ut aliquip ex ea commodo consequat.</div>
+</div>
+</div>
+</div>
+<div class="sightseeingbox">
+<div class="row">
+<div class="col-sm-3"><img src="img/featuredtour_img03.jpg" alt="" class="img-responsive"></div>
+<div class="col-sm-9 rowmargin20">
+<h5>Heading will come here</h5>
+<div class="textblack14cont">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ullamco laboris nisi ut aliquip ex ea commodo consequat. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ullamco laboris nisi ut aliquip ex ea commodo consequat. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat ullamco laboris nisi ut aliquip ex ea commodo consequat.</div>
+</div>
+</div>
+</div>	
+</div>
+</div>
+    
+<!--Tour Cost tab content start-->
+<div id="TourCost">
+<div class="tabcont topmargin20">
+<div class="rating_option"><h5>3 Stars</h5> Option 01</div>    
+<div class="infotxt">
+<ul>
+<li><strong class="textorange13">Nairobi</strong> <strong>(Serena Hotels - Mountain Lodge</strong> (Standard Rooms Room on FB Basis ) )</li>    
+<li><strong class="textorange13">Mount Kenya</strong> <strong>(Fairmont Mount Kenya Safari Club</strong> (Deluxe Room Room on FB Basis ) )</li>    
+<li><strong class="textorange13">Nakuru</strong> <strong>(Oberoi</strong> (Standard Room Room on FB Basis ) )</li>        
+</ul>        
+</div>
+<div class="textblack13bold topmargin20">Travel Date Between 01/02/2021 - 28/02/2022 (6 Nights) </div>    
+<div class="table-responsive topmargin10">
+<table class="table table-bordered">
+<thead>
+<tr>
+<th>Pax Range</th>
+<th>SGL</th>
+<th>DBL / TWIN</th>
+<th>TPL</th>
+<th>&nbsp;</th>    
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 - 2</td>
+<td>SAR 7632</td>
+<td>SAR 7673</td>
+<td>SAR 7714</td>
+<td><a href="packagebooking.html"><button class="submit_btn2" type="submit">Book</button></a> <button class="submit_btn3" type="submit" data-toggle="modal" data-target="#tourenquire">Enquire</button></td>    
+</tr>
+<tr>
+<td>2 - 4</td>
+<td>SAR 7590</td>
+<td>SAR 7632</td>
+<td>SAR 7673</td>
+<td><a href="packagebooking.html"><button class="submit_btn2" type="submit">Book</button></a> <button class="submit_btn3" type="submit" data-toggle="modal" data-target="#tourenquire">Enquire</button></td>    
+</tr>
+<tr>
+<td>4 - 5</td>
+<td>SAR 7549</td>
+<td>SAR 7590</td>
+<td>SAR 7632</td>
+<td><a href="packagebooking.html"><button class="submit_btn2" type="submit">Book</button></a> <button class="submit_btn3" type="submit" data-toggle="modal" data-target="#tourenquire">Enquire</button></td>    
+</tr>    
+</tbody>
+</table>
+</div>    
+    
+<div class="row topmargin20">
+<div class="col-sm-4"><strong>SGL:</strong> Single Traveller</div>
+<div class="col-sm-4"><strong>DBL/TWIN:</strong> Per Person in double/twin sharing</div>
+<div class="col-sm-4"><strong>TPL:</strong> Per person in triple sharing </div>
+</div>
+<div class="row topmargin20">
+<div class="col-sm-4"><strong>CWB:</strong> Child with bed</div>
+<div class="col-sm-4"><strong>CWOB:</strong> Child without bed</div>
+</div>    
+</div>
+</div> 
+    
+<!--Hotels tab content start-->
+<div id="Hotels">
+<div class="tabcont topmargin20">
+<div class="hotelslistbox">
+<div class="hotellistpadding">
+<div class="infobox_servicescont">
+<div class="row">
+<div class="col-sm-3">
+<div><img src="img/hotel_img01.jpg" class="img-responsive"></div>
+</div>
+<div class="col-sm-9 rowmargin20">
+<h3>Mooreland Hotel Nairobi</h3>
+<div class="starratingtext"><i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i></div>
+<div class="textblack14 topmargin10"><i class="fa fa-map-marker"></i> Upper Hill, Mawensi Road, Nairobi, Kenya,</div>
+<div class="row topmargin20">
+<div class="col-sm-4 col-xs-5">
+<div class="textgray13">Room 1:<br>
+<span class="textblack13bold">2 adults, 0 child</span></div>
+</div>
+<div class="col-sm-8 col-xs-7">
+<div class="textgray13">Room Type:<br>
+<span class="textblack13bold">Superior King Room</span></div>
+</div>
+</div>
+<div class="row padding5pxarea topmargin20">
+<div class="col-sm-4 col-xs-5 padding5px">
+<div class="textgray13">Check-in Date<br>
+<span class="textblack13bold">26 Oct 2019</span></div>
+</div>
+<div class="col-sm-4 col-xs-5 padding5px">
+<div class="textgray13">Check-out Date<br>
+<span class="textblack13bold">31 Oct 2019</span></div>
+</div>
+<div class="col-sm-4 col-xs-2 padding5px">
+<div class="textgray13">Nights<br>
+<span class="textblack13bold">5</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>    
+</div>
+</div>	
+</div>
+</div>    
+
+<!--Inclusions / Exclusions tab content start-->
+<div id="InclusionsExclusions">
+<div class="tabcont topmargin20">
+<div class="row">
+<div class="col-sm-6">
+<div class="overviewconbox">
+<h5>Inclusions</h5>
+<div class="textblack13cont">
+<ul>
+<li>Full Board accommodation in Makkah & Madinah in the hotels mentioned or similar.</li>
+<li>Round trip airfare in economy class on Saudi Airlines</li>
+<li>Internal Transportation by Deluxe coaches in groups.</li>
+<li>Meet and assist at Jeddah / Madinah airport.</li>
+<li>For Booking, a non-refundable deposit of INR 25,000 is required.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-sm-6">
+<div class="overviewconbox">
+<h5>Exclusions</h5>
+<div class="textblack13cont">
+<ul>
+<li>Rates based on 1 SAR @ Rs 19 & ticket @ Rs 29,000 - 35,000</li>
+<li>Travel other than group dates will incur additional cost. To be advised at the time of booking.</li>
+<li>5% Govt. Tax Additional On Total Tour Cost</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+    
+<!--Terms tab content start-->
+<div id="Terms">
+<div class="tabcont topmargin20">
+<div class="overviewconbox">
+<h5>Policy</h5>
+<div class="textblack13cont">
+<ul>
+<li>Full Board accommodation in Makkah & Madinah in the hotels mentioned or similar.</li>
+<li>Round trip airfare in economy class on Saudi Airlines</li>
+<li>Internal Transportation by Deluxe coaches in groups.</li>
+<li>Meet and assist at Jeddah / Madinah airport.</li>
+<li>For Booking, a non-refundable deposit of INR 25,000 is required.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>    
+    
+</div>
+<!--Tab Panel end here-->
+</div>	
+</div>
+</div>
+<!--Package details & price area end here-->    
+    
+    
+
+
+	
+</div>	
+</div>
+<!-- /.content-wrapper -->
+	
+<!-- Footer start here -->
+<div class="footer">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 left-mob-center">
+<div class="poweredbyarea">
+Powered by &nbsp; <img src="img/sidebar_logo.png">		
+</div>	
+</div>
+<div class="col-sm-6 right-mob-center">
+<div class="footerlinks"><a href="#">Home</a> <a href="#">About</a> <a href="#">Careers</a> <a href="#">Terms of service</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<!-- Footer end here -->	
+
+</div>
+<!-- ./wrapper --> 
+
+<!-- REQUIRED JS SCRIPTS --> 
+
+<!-- AdminLTE App --> 
+<script src="js/adminlte.min.js"></script> 
+<script>
+(function($){
+$(window).on("load",function(){
+
+$("#myModal .modal-body").mCustomScrollbar({
+setHeight:340,
+theme:"minimal-dark"
+});
+
+$(".accordion .panel-body").mCustomScrollbar({
+setHeight:300,
+theme:"dark-3"
+});
+
+$("#myTab .tab-pane").mCustomScrollbar({
+setHeight:280,
+theme:"inset-2-dark"
+});
+
+});
+})(jQuery);
+</script>
+	
+<!-- Gallery JS start Here -->
+<script>
+
+    // Load the classic theme
+    Galleria.loadTheme('imagegallery/galleria.classic.min.js');
+
+    // Initialize Galleria
+    Galleria.run('.galleria');
+
+</script>
+<!-- Gallery JS end Here -->	
+	
+	
+</body>
+</html>

@@ -1,0 +1,132 @@
+.transformer-tabs3 {
+	white-space: nowrap;
+	overflow-x: hiiden !important;
+	overflow-y: hidden;
+	-webkit-overflow-scrolling: touch;
+}
+.transformer-tabs3 ul {
+	list-style: none;
+	padding: 0px 0px 0px 0px;
+	margin:0px 0px 0px 0px;
+}
+.transformer-tabs3 li {
+	display: inline-block;
+	padding: 0px;
+	margin-right: 2px;
+}
+.transformer-tabs3 li .active {
+	background: #fff;
+	border: 2px solid #fff;
+	color: #AC1D39;
+	display:block;
+}
+
+/*.transformer-tabs3 li:nth-child(2) .active {
+	color: #8bc4ea;
+	border-bottom-color: #3498db;
+}
+.transformer-tabs3 li:nth-child(3) .active {
+	color: #f0b37e;
+	border-bottom-color: #e67e22;
+}
+.transformer-tabs3 li:nth-child(4) .active {
+	color: #df7c72;
+	border-bottom-color: #c0392b;
+}*/
+.transformer-tabs3 a {
+	background:none;
+	display:block;
+	color: #fff;
+	font-size: 15px;
+	text-decoration: none;
+	font-weight: 500;
+	padding:8px 15px;
+	margin-bottom: 0px;
+	border:0px;
+	border-radius: 6px;
+	transition: background-color 0.5s ease;
+	/*text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.7);
+	letter-spacing: 0.5px;*/
+	border: solid 2px #fff;
+}
+.transformer-tabs3 a img {
+	opacity: 0.4;
+}
+.transformer-tabs3 a:hover {
+	background: #fff;
+	border: 2px solid #fff;
+	color: #AC1D39;
+}
+.transformer-tabs3 a:hover img {
+	opacity: 1;
+}
+.transformer-tabs3 a.active {
+	background: #fff;
+	border: 2px solid #fff;
+	color: #AC1D39;
+	position: relative;
+}
+.transformer-tabs3 a.active img {
+	opacity: 1;
+}
+a {
+	outline: none !important;
+}
+.tabcont3 {
+	padding-top: 30px;
+}
+
+@media (max-width: 1080px) {
+
+.transformer-tabs3 a {
+	font-size: 14px;
+	padding:8px 12px;
+}
+	
+}
+
+@media (max-width: 900px) {
+
+.transformer-tabs3 {
+	overflow-x: scroll;
+    white-space: nowrap;	
+}
+	
+
+}
+
+.tabs > div {
+	display: none;
+	padding: 0px;
+	margin-top: 0px;
+}
+.tabs > div:nth-of-type(1) {
+	background: none;
+}
+.tabs > div:nth-of-type(2) {
+	background: none;
+}
+.tabs > div:nth-of-type(3) {
+	background: none;
+}
+.tabs > div:nth-of-type(4) {
+	background: none;
+}
+.tabs > div:nth-of-type(5) {
+	background: none;
+}
+.tabs > div:nth-of-type(6) {
+	background: none;
+}
+.tabs > div:nth-of-type(7) {
+	background: none;
+}
+.tabs > div:nth-of-type(7) {
+	background: none;
+}
+.tabs > .active {
+	display: block;
+}
+
+
+

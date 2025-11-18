@@ -1,0 +1,556 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">	
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/login.css" rel="stylesheet" type="text/css">	
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	
+<script src="js/jquery-latest.min.js" type="text/javascript"></script>	
+	
+<!-- Tabs CSS & JS Start Here -->
+<link href="tab/tabs3.css" rel="stylesheet">	
+<script src="tab/tab.js"></script>
+<script>
+    var Tabs = {
+    init: function () {
+        this.bindUIfunctions();
+        this.pageLoadCorrectTab();
+    },
+    bindUIfunctions: function () {
+        $(document).on('click', '.transformer-tabs3 a[href^=\'#\']:not(\'.active\')', function (event) {
+            Tabs.changeTab(this.hash);
+            event.preventDefault();
+        }).on('click', '.transformer-tabs3 a.active', function (event) {
+            Tabs.toggleMobileMenu(event, this);
+            event.preventDefault();
+        });
+    },
+    changeTab: function (hash) {
+        var anchor = $('[href=' + hash + ']');
+        var div = $(hash);
+        anchor.addClass('active').parent().siblings().find('a').removeClass('active');
+        div.addClass('active').siblings().removeClass('active');
+        anchor.closest('ul').removeClass('open');
+    },
+    pageLoadCorrectTab: function () {
+        this.changeTab(document.location.hash);
+    },
+    toggleMobileMenu: function (event, el) {
+        $(el).closest('ul').toggleClass('open');
+    }
+};
+Tabs.init();
+      //@ sourceURL=pen.js
+</script>	
+<!-- Tabs CSS & JS End Here -->	
+	
+<!--Right Menu CSS and JS start here-->
+<link rel="stylesheet" href="menu/rightmenu.css">
+<!--Right Menu CSS and JS end here-->
+	
+<!-- Animated Css and script start-->
+<link rel="stylesheet" href="animate/animate.css">
+<script src="animate/wow.min.js"></script>
+<script>
+new WOW().init();
+</script>
+<!-- Animated Css and script end-->	
+	
+</head>	
+
+<body>
+	
+<main class="mainwrapper">
+<!--login Collage top border start here-->
+<div class="container-fluid">
+<div class="row">
+<div class="col-xs-3 nopadding">
+<div class="logintopborderleft"></div>	
+</div>
+<div class="col-xs-9 nopadding">
+<div class="logintopborderright"></div>	
+</div>	
+</div>	
+</div>
+<!--login Collage top border end here-->	
+	
+<!--login Collage start here-->
+<section class="logincollage">
+<div class="logincollagearea">
+<div class="container">
+<div class="row padding5pxarea">
+<div class="col-xs-9 padding5px">
+<div class="loginlogo"><a href="login.html"><img src="img/logo.jpg"></a></div>	
+</div>
+<div class="col-xs-3 padding5px">
+<div class="rightmenuarea">
+<!--Right Menu start here-->
+<div class="rightmenunav">
+<ul class="list-unstyled main-menu">
+<!--Include your navigation here-->
+<li style="text-align: right;"><a href="#" id="nav-close"><img src="img/close.png"></a></li>
+<li><a href="login.html">Login</a></li>
+<li><a href="#">Your Premium</a></li>    
+<li><a href="#">Your Mice</a></li>    
+<li><a href="#">Your Liesure</a></li>    
+<li><a href="#">Your Experiences</a></li>
+<li><a href="#">Your Prestige</a></li>
+<li><a href="#">Your Attractions</a></li>
+<li><a href="#">Your Dining</a></li>
+<li><a href="#">Your Paradise</a></li>
+<li><a href="#">Your Comfort</a></li>
+</ul>
+</div>
+<div class="navbar-fixed-top"> 
+<!--Include your brand here-->
+<div class="pull-right"><a id="nav-expander" class="nav-expander fixed"></a></div>
+</div>
+<!--Right Menu end here-->	
+</div>		
+</div>	
+</div>	
+<div class="logincollagecont">
+<div class="row">
+<div class="col-sm-4 col-sm-push-8">
+<div class="wow flipInX" style="visibility: visible; animation-name: flipInX;">	
+<h3>Welcome!</h3>
+</div>	
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">
+<div class="textwhite13">To keep connected with us please login with your personal information.</div>
+</div>	
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="topmargin20">
+<div class="form-group">
+<input type="email" placeholder="Username" class="logintextfield">	
+</div>	
+<div class="form-group">
+<input type="password" placeholder="Password" class="logintextfield">	
+</div>
+<div class="textwhite13px"><a href="#">Forgot password?</a></div>	
+<div class="topmargin20"><a href="search_form.html"><button type="button" class="loginbtnnew">Log in</button></a></div>	
+<div class="textwhite13px topmargin15">No account? <a href="#">Signup now</a></div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-8 col-sm-pull-4 rowmargin30">
+<div class="wow flipInX" style="visibility: visible; animation-name: flipInX;">	
+<h1>Your One Stop <span>Destination Management <br class="hidden-sm hidden-xs">
+Solution</span> in <span>Singapore</span>, and <span>Malaysia</span>.</h1>
+</div>	
+<div class="logincollagetext">
+<ul>
+<div class="wow fadeInUp" style="visibility: visible; animation-name: fadeInUp; animation-name: fadeInUp; animation-delay: 0.1s;">
+<li>Local experts in Singapore, and Malaysia</li>
+</div>	
+<div class="wow fadeInUp" style="visibility: visible; animation-name: fadeInUp; animation-name: fadeInUp; animation-delay: 0.3s;">
+<li>Superior Value</li>
+</div>		
+<div class="wow fadeInUp" style="visibility: visible; animation-name: fadeInUp; animation-name: fadeInUp; animation-delay: 0.5s;">
+<li>24/7 Accessibility with Customer Support</li>
+</div>	
+<div class="wow fadeInUp" style="visibility: visible; animation-name: fadeInUp; animation-name: fadeInUp; animation-delay: 0.7s;">
+<li>Book Transport, Hotels, Tours and Attractions in Real Time</li>
+</div>		
+<div class="wow fadeInUp" style="visibility: visible; animation-name: fadeInUp; animation-name: fadeInUp; animation-delay: 0.9s;">
+<li>Instant Confirmation</li>	
+</div>		
+</ul>	
+</div>	
+</div>
+</div>
+</div>	
+</div>	
+</div>	
+</section>
+<!--login Collage end here-->	
+	
+<!--Product section start here-->	
+<section class="loginproductarea">
+<div class="container">
+<div class="loginproductboxarea">
+<div class="row">
+<div class="col-md-1"></div>
+<div class="col-md-10">
+<div class="row">
+<div class="col-sm-3">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp; -webkit-animation-duration: 1.5s; -webkit-animation-delay: 0.3s;">	
+<div class="loginproductbox">
+<div class="loginproductboximg"><a href="#"><img src="img/premium.webp"></a></div>
+<h3><a href="#">YOUR<br>
+<span>PREMIUM</span></a></h3>
+</div>	
+</div>	
+</div>
+<div class="col-sm-3">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp; -webkit-animation-duration: 1.5s; -webkit-animation-delay: 0.5s;">	
+<div class="loginproductbox">
+<div class="loginproductboximg"><a href="#"><img src="img/mice.webp"></a></div>
+<h3><a href="#">YOUR<br>
+<span>MICE</span></a></h3>
+</div>	
+</div>	
+</div>
+<div class="col-sm-3">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp; -webkit-animation-duration: 1.5s; -webkit-animation-delay: 0.7s;">	
+<div class="loginproductbox">
+<div class="loginproductboximg"><a href="#"><img src="img/liesure.webp"></a></div>
+<h3><a href="#">YOUR<br>
+<span>LIESURE</span></a></h3>
+</div>	
+</div>	
+</div>	
+<div class="col-sm-3">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp; -webkit-animation-duration: 1.5s; -webkit-animation-delay: 0.9s;">	
+<div class="loginproductbox">
+<div class="loginproductboximg"><a href="#"><img src="img/experience.webp"></a></div>
+<h3><a href="#">YOUR<br>
+<span>EXPERIENCES</span></a></h3>
+</div>	
+</div>	
+</div>	
+</div>
+<div class="wow flipInX" style="visibility: visible; animation-name: flipInX;">	
+<div class="loginproductconttext text-center topmargin20">Extraordinary experiences and thrilling adventures, a rich heritage and modern innovation. You will always discover new places to visit and find new things to do. Wherever you are from, whatever you enjoy, capture your memories here, with us in Singapore.</div>	
+</div>	
+</div>		
+</div>	
+</div>
+</div>	
+</section>	
+<!--Product section start here-->
+	
+<!--Middle section start here-->
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3><span>Finest Luxury Hotels</span><br>
+Your Prestige</h3>	
+<div class="loginmidboxconttext">Enjoy a taste of the high life. Take in stunning views, drift to sleep on premium linen and be pampered in luxurious facilities. Besides distinct features and immaculate, personalised service, these grand hotels offer a special touch that sets them apart. Whether you choose an exclusive world-renowned chain or heritage-style hotel, your stay...</div>	
+<div class="loginmidboxmoretext topmargin30"><i class="fa fa-chevron-right"></i> <a href="#">Read More</a></div>	
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<div class="loginmidboximg"><img src="img/prestige.webp"></div>	
+</div>		
+</div>	
+</div>	
+</div>	
+</div>
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 col-sm-push-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3><span>Sensational Sights to Behold</span><br>
+Your Attractions</h3>	
+<div class="loginmidboxconttext">Get ready for fun. Explore tropical gardens, watch exotic wildlife up-close, experience unique themed parks, jump into adrenaline-pumping rides, enjoy the beach, a yacht and soar through the sky. There’s a kaleidoscope of extraordinary experiences waiting for you. Experience award-winning attractions like never before.</div>	
+<div class="loginmidboxmoretext topmargin30"><i class="fa fa-chevron-right"></i> <a href="#">Read More</a></div>	
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 col-sm-pull-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<div class="loginmidboximg"><img src="img/attraction.webp"></div>	
+</div>	
+</div>
+</div>	
+</div>	
+</div>	
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3><span>Exquisite Gourmet Experiences</span><br>
+Your Dining</h3>	
+<div class="loginmidboxconttext">Savour world-class cuisine catered to every food lover’s diverse taste and budget. Satisfy your appetite with the best of local favourites, Michelin Star restaurants, dazzling sky dining with stunning views, or chill out at an iconic venue, featuring
+world-renowned celebrity chefs.</div>	
+<div class="loginmidboxmoretext topmargin30"><i class="fa fa-chevron-right"></i> <a href="#">Read More</a></div>	
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<div class="loginmidboximg"><img src="img/dining.webp"></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 col-sm-push-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3><span>Tropical Island Retreats</span><br>
+Your Paradise</h3>	
+<div class="loginmidboxconttext">Your idyllic retreat beckons. Relax under the equatorial sun, witness breath-taking sea views and extreme luxury. Kick back to the sound of waves, take sunset walks along the beach, splash into signature pools or tuck into barbecued delicacies. Rejuvenate at a spa for the ultimate sensory experience for your mind, body and soul.</div>	
+<div class="loginmidboxmoretext topmargin30"><i class="fa fa-chevron-right"></i> <a href="#">Read More</a></div>	
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 col-sm-pull-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<div class="loginmidboximg"><img src="img/paradise.webp"></div>	
+</div>	
+</div>
+</div>	
+</div>	
+</div>	
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3><span>Unwind and Relax</span><br>
+Your Comfort</h3>	
+<div class="loginmidboxconttext">Indulge in sheer comfort. Stay in the heart of Orchard Road, in the city centre, near the Singapore River, along a heritage trail, or in a charming historical district. Whether you’re in town for business or leisure, enjoy convenient locations, boutique hotels and more, as you unwind in these contemporary hotels.</div>	
+<div class="loginmidboxmoretext topmargin30"><i class="fa fa-chevron-right"></i> <a href="#">Read More</a></div>	
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<div class="loginmidboximg"><img src="img/comfort.webp"></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<div class="loginmidsection">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 col-sm-push-6 nopadding">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginmidboxcontarea">
+<div class="loginmidboxcont">
+<h3><span>Plan Something Special</span><br>
+Your Experiences</h3>	
+<div class="loginmidboxconttext">Plan something special. Enrich your next holiday and dazzle your delegates on their next incentive program with something unique and memorable. The variety of choices in Singapore is truly astounding. Be inspired by combinations of some of our thought-provoking ideas for your ultimate experience.</div>	
+<div class="loginmidboxmoretext topmargin30"><i class="fa fa-chevron-right"></i> <a href="#">Read More</a></div>	
+</div>
+</div>	
+</div>	
+</div>
+<div class="col-sm-6 col-sm-pull-6 nopadding">
+<div class="wow fadeIn" style="visibility: visible; animation-name: fadeIn;">	
+<div class="loginmidboximg"><img src="img/experience2.webp"></div>	
+</div>	
+</div>
+</div>	
+</div>	
+</div>	
+<!--Middle section end here-->	
+	
+<!--About us section start here-->
+<section class="loginaboutusbg">
+<div class="container">
+<div class="row">
+<div class="col-md-3">
+<div class="wow flipInX" style="visibility: visible; animation-name: flipInX;">	
+<h4>ABOUT US</h4>
+</div>	
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<div class="loginaboutustext">The Traveller is an established & award-winning regional destination management company that specialises in creating unique tailormade experiences designed to suit the needs of all travellers.</div>	
+</div>	
+</div>
+<div class="col-md-9 rowmargintabmob30">
+<div class="wow slideInUp" style="visibility: visible; animation-name: slideInUp;">	
+<!-- Login about us section start here-->
+<div class="tabs"> 
+<!--Tab Name start here-->
+<nav role="navigation" class="transformer-tabs3">
+<ul>
+<li><a href="#OurStory" class="active">Our Story</a></li>
+<li><a href="#OurValues">Our Values</a></li>
+<li><a href="#OurTeam">Our Team</a></li>
+<li><a href="#WhyChooseUs">Why Choose Us</a></li>
+<li><a href="#AwardsAffiliations">Awards & Affiliations</a></li>	
+</ul>
+</nav>
+<!--Tab Name end here--> 
+
+<!--Our Story tab content start-->
+<div id="OurStory" class="active">
+<div class="tabcont3">
+<h3>Our Story</h3>
+<div class="row">
+<div class="col-sm-6">
+<div class="loginaboutuscontext">The Traveller’s contribution to the travel industry has been recognised through the attainment of numerous Awards, including the prestigious Best Inbound Travel Award by Singapore Tatler for 11 consecutive years (2007- 2018). They have attained their Masters in MICE Accreditation from the travel intermediaries and are a member of the Singapore Association of Convention Exhibition (SACEO).</div>		
+</div>
+<div class="col-sm-6 rowmargin30">
+<div class="loginaboutusconimg"><img src="img/ourstory.webp"></div>	
+</div>	
+</div>	
+</div>
+</div>
+
+<!--Our Values tab content start-->
+<div id="OurValues">
+<div class="tabcont3">
+<h3>Our Values</h3>
+<div class="row">
+<div class="col-sm-6">
+<div class="loginaboutuscontext">We are guided by our vision, mission and values. We strive for Excellence and Innovation in whatever we do. Our People make our company what it is and are encouraged to succeed. Our Customers are our priority. We provide consistent service with honesty, integrity and a great attitude.</div>		
+</div>
+<div class="col-sm-6 rowmargin30">
+<div class="loginaboutusconimg"><img src="img/ourvalues.webp"></div>	
+</div>	
+</div>	
+</div>
+</div>
+	
+<!--Our Team tab content start-->
+<div id="OurTeam">
+<div class="tabcont3">
+<h3>Our Team</h3>
+<div class="row">
+<div class="col-sm-6">
+<div class="loginaboutuscontext">The Traveller is led by an energetic and vibrant team of directors each with more than 30 years of experience and all actively involved in the management of day-to-day operations. They are supported by a dedicated team of over 50 employees working across Sales, Business Development, MICE, FIT, Customer Services, Finances, Admin and Fleet.</div>		
+</div>
+<div class="col-sm-6 rowmargin30">
+<div class="loginaboutusconimg"><img src="img/ourteam.webp"></div>	
+</div>	
+</div>	
+</div>
+</div>
+	
+<!--Why Choose Us tab content start-->
+<div id="WhyChooseUs">
+<div class="tabcont3">
+<h3>Why Choose Us</h3>
+<div class="row">
+<div class="col-sm-6">
+<div class="loginaboutuscontext">Collaboration with the best hotels, venues and world-class attractions gives The Traveller the ability to create customised travel solutions to meet speciﬁc needs and to appeal to discerning leisure and business travellers.</div>		
+</div>
+<div class="col-sm-6 rowmargin30">
+<div class="loginaboutusconimg"><img src="img/whychooseus.webp"></div>	
+</div>	
+</div>	
+</div>
+</div>
+	
+<!--Awards & Affiliations tab content start-->
+<div id="AwardsAffiliations">
+<div class="tabcont3">
+<h3>Awards & Affiliations</h3>
+<div class="row">
+<div class="col-sm-6">
+<div class="loginaboutuscontext">For 12 consecutive years, from 2007 – 2019, The Traveller has been awarded the Best Inbound Travel Award – as selected by the readers and editors of Singapore Tatler, a leading luxury lifestyle magazine. Personalised services include 360° coverage of offerings from hotel accommodation, transportation, ground handling services, premium sightseeing tours to incentive programmes, conferences, creative theme parties and events logistics management.</div>		
+</div>
+<div class="col-sm-6 rowmargin30">
+<div class="loginaboutusconimg"><img src="img/awards.webp"></div>	
+</div>	
+</div>	
+</div>
+</div>	
+</div>
+<!-- Login about us section end here-->
+</div>	
+</div>	
+</div>	
+</div>	
+</section>	
+<!--About us section end here-->
+	
+<!--Footer section start here-->
+<footer class="loginfooter">
+<div class="container">
+<div class="row">
+<div class="col-md-4 col-sm-5">
+<h5>The Traveller DMC Pte. Ltd.</h5>
+<div class="textwhite13px">140 Paya Lebar Road, #07-11 AZ Building <br class="hidden-xs hidden-sm">
+Singapore 409015.</div>	
+</div>
+<div class="col-md-3 col-sm-4 rowmargin20">
+<h6>Contact Information</h6>
+<div class="textwhite13px">P: +65 6225 2777<br>
+P: +65 6225 0700<br>
+E: <a href="mailto:mkt@thetraveller.sg">mkt@thetraveller.sg</a></div>	
+</div>
+<div class="col-md-2 col-sm-3 rowmargin20">
+<h6>Follow us</h6>
+<div><img src="img/facebook.webp"> <img src="img/instagram.webp"> <img src="img/linkedin.webp"></div>	
+</div>
+<div class="col-md-3 col-sm-12">
+<div class="textwhite13 topmargin30">© <script>document.write(new Date().getFullYear())</script>. All rights reserved. <br class="hidden-sm hidden-xs">
+The Traveller DMC.</div>	
+</div>	
+</div>
+</div>	
+</footer>	
+<!--Footer section start here-->	
+	
+</main>
+	
+<!--Right Menu css script start here--> 
+<script src="menu/jquery.navgoco.js"></script> 
+<script>
+$(document).ready(function(){												
+   setTimeout(function(){
+	   $("#divReview").children("div:first-child").css("max-width","100%");
+   },1000);
+	
+   //Navigation Menu Slider
+	$('#nav-expander').on('click',function(e){
+		e.preventDefault();
+		$('body').toggleClass('nav-expanded');
+	});
+	$('#nav-close').on('click',function(e){
+		e.preventDefault();
+		$('body').removeClass('nav-expanded');
+	});
+	
+	
+	// Initialize navgoco with default options
+	$(".main-menu").navgoco({
+		caret: '<span class="caret"></span>',
+		accordion: false,
+		openClass: 'open',
+		save: true,
+		cookie: {
+			name: 'navgoco',
+			expires: false,
+			path: '/'
+		},
+		slide: {
+			duration: 300,
+			easing: 'swing'
+		}
+	});
+
+		
+  });
+</script> 
+<!--Right Menu css script end here-->	
+	
+</body>
+</html>

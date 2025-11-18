@@ -1,0 +1,1514 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />	
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/skin-blue.min.css">
+
+<!-- jQuery 3 -->
+<script src="js/jquery.min.js"></script>
+	
+<!-- Bootstrap 3.3.7 -->
+<script src="js/bootstrap.min.js"></script>
+	
+<!-- Tabs CSS & JS Start Here -->
+<link href="tab/tabs.css" rel="stylesheet">
+<link href="tab/tabs1.css" rel="stylesheet">
+<link href="tab/tabs2.css" rel="stylesheet">	
+<script src="tab/tab.js"></script>
+<script>
+    var Tabs = {
+    init: function () {
+        this.bindUIfunctions();
+        this.pageLoadCorrectTab();
+    },
+    bindUIfunctions: function () {
+        $(document).on('click', '.transformer-tabs a[href^=\'#\']:not(\'.active\')', function (event) {
+            Tabs.changeTab(this.hash);
+            event.preventDefault();
+        }).on('click', '.transformer-tabs a.active', function (event) {
+            Tabs.toggleMobileMenu(event, this);
+            event.preventDefault();
+        });
+    },
+    changeTab: function (hash) {
+        var anchor = $('[href=' + hash + ']');
+        var div = $(hash);
+        anchor.addClass('active').parent().siblings().find('a').removeClass('active');
+        div.addClass('active').siblings().removeClass('active');
+        anchor.closest('ul').removeClass('open');
+    },
+    pageLoadCorrectTab: function () {
+        this.changeTab(document.location.hash);
+    },
+    toggleMobileMenu: function (event, el) {
+        $(el).closest('ul').toggleClass('open');
+    }
+};
+Tabs.init();
+      //@ sourceURL=pen.js
+</script>	
+
+<script>
+    var Tabs = {
+    init: function () {
+        this.bindUIfunctions();
+        this.pageLoadCorrectTab();
+    },
+    bindUIfunctions: function () {
+        $(document).on('click', '.transformer-tabs2 a[href^=\'#\']:not(\'.active\')', function (event) {
+            Tabs.changeTab(this.hash);
+            event.preventDefault();
+        }).on('click', '.transformer-tabs2 a.active', function (event) {
+            Tabs.toggleMobileMenu(event, this);
+            event.preventDefault();
+        });
+    },
+    changeTab: function (hash) {
+        var anchor = $('[href=' + hash + ']');
+        var div = $(hash);
+        anchor.addClass('active').parent().siblings().find('a').removeClass('active');
+        div.addClass('active').siblings().removeClass('active');
+        anchor.closest('ul').removeClass('open');
+    },
+    pageLoadCorrectTab: function () {
+        this.changeTab(document.location.hash);
+    },
+    toggleMobileMenu: function (event, el) {
+        $(el).closest('ul').toggleClass('open');
+    }
+};
+Tabs.init();
+      //@ sourceURL=pen.js
+</script>	
+<!-- Tabs CSS & JS End Here -->	
+<style>
+    .canvasjs-chart-credit{
+        display: none !important;
+        opacity: 0 !important;
+    }  
+</style>	
+<!-- Collage slider css start-->    
+<link rel="stylesheet" href="owl/owl.carousel.min.css">
+<link rel="stylesheet" href="owl/owl.theme.default.css">
+<!-- Collage slider end start-->   	
+</head>
+
+<body class="hold-transition skin-blue sidebar-mini">
+	
+<!--My Selections Model start-->
+<div id="myselection" class="modal fade" role="dialog">
+<div class="modal-dialog modal-lg">
+<!-- Modal content-->
+<div class="modal-content">
+<div class="modal-header"><h5 class="modal-title" id="exampleModalLabel">My Selection</h5></div>		
+<div class="modal-body">
+<div class="myselection_contbox">
+<h3>Flights</h3>
+<div class="row">
+<div class="col-sm-3">
+<div class="myselection_infotxt2">
+<span class="myselection_infotxt">Outbound: 26/10/2020</span><br>	
+9W 558 Air India<br>
+BOM-NBO</div>	
+</div>
+<div class="col-sm-3 rowmargin10">
+<div class="myselection_infotxt2">
+<span class="myselection_infotxt">Inbound: 31/10/2020</span><br>	
+9W 528 Kenya Airways<br>
+NBO-BOM</div>
+</div>
+<div class="col-sm-2 rowmargin10">
+<div class="myselection_infotxt2">
+1 Adult, 0 Child, 0 Infant</div>
+</div>
+<div class="col-sm-2 rowmargin10">
+<div class="myselection_infotxt2">
+Sub Total:
+<br>
+<span class="price_orange">$425.00</span>	
+</div>
+</div>
+<div class="col-sm-2 right-mob-left rowmargin10">
+<button class="submit_btn4" type="button">Remove</button>
+</div>
+</div>
+</div>	
+<div class="row">
+<div class="col-sm-4 textgreen13">Clear all selections</div>
+<div class="col-sm-4 col-xs-7 rowmargin10 center-mob-left"><button class="submit_btn2">Book your selection</button></div>
+<div class="col-sm-4 col-xs-5 text-right">
+<div class="pricefromtext">
+Total Price<br>
+<span class="price">$425.00</span>
+</div>
+</div>		
+</div>
+<div class="topmargin10">
+<div class="textgray14">Would you like to add service?</div>
+<div class="topmargin5"><button class="submit_btn3" type="button">Hotel</button> <button class="submit_btn3" type="button">Transfer</button> <button class="submit_btn3" type="button">Attraction</button></div>
+</div>	
+</div>
+</div>
+</div>
+</div>
+<!--My Selections Model end-->
+	
+<div class="wrapper"> 
+
+<!-- Main Header -->
+<header class="main-header"> 
+
+<!-- Header Navbar -->
+<nav class="navbar navbar-static-top" role="navigation"> 
+<!-- Sidebar toggle button-->
+<a href="#" class="sidebar-toggle" data-toggle="push-menu" role="button"> <span class="sr-only">Toggle navigation</span> </a> 
+
+<div class="agentnamearea">Welcome: <span>Michelle Foo</span></div>	
+	
+<!-- Navbar Right Menu -->
+<div class="navbar-custom-menu">
+<ul class="nav navbar-nav">
+<li><button type="button" class="creditagentbtn">Credit Agent</button></li>
+<li>
+<select class="currencydropdown">
+<option>USD 99958224</option>	
+</select>	
+</li>
+<li>
+<select class="currencydropdown">
+<option>USD</option>	
+</select>	
+</li>	
+	
+<!-- Shopping Cart Menu -->
+<li class="dropdown notifications-menu"> 
+<!-- Menu toggle button -->     
+<a href="#" class="dropdown-toggle cartbtn">
+<i class="fa fa-shopping-cart"></i> <span class="label label-warning">4</span></a>
+<ul class="dropdown-menu">
+<li class="header">You have 10 notifications</li>
+<li> 
+<!-- Inner Menu: contains the notifications -->
+<ul class="menu">
+<li><!-- start notification --> 
+<a href="#"> <i class="fa fa-users text-aqua"></i> 5 new members joined today </a> </li>
+<!-- end notification -->
+</ul>
+</li>
+<li class="footer"><a href="#">View all</a></li>
+</ul>
+</li>
+
+<!-- User Account Menu -->
+<li class="dropdown user user-menu"> 
+<!-- Menu Toggle Button --> 
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"> 
+<div class="userbtn"><i class="fa fa-user"></i></div>
+</a>
+<ul class="dropdown-menu">
+<!-- The user image in the menu -->
+<li class="user-header"> <img src="img/user2-160x160.jpg" class="img-circle" alt="User Image">
+<p> Waseem - <small>Member since Nov. 2007</small> </p>
+</li>
+<!-- Menu Body -->
+<li class="user-body">
+<div class="row">
+<div class="col-xs-4 text-center"> <a href="#">Followers</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Sales</a> </div>
+<div class="col-xs-4 text-center"> <a href="#">Friends</a> </div>
+</div>
+<!-- /.row --> 
+</li>
+<!-- Menu Footer-->
+<li class="user-footer">
+<div class="pull-left"> <a href="#" class="btn btn-default btn-flat">Profile</a> </div>
+<div class="pull-right"> <a href="#" class="btn btn-default btn-flat">Sign out</a> </div>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</nav>
+</header>
+	
+<!-- Left side column. contains the logo and sidebar -->
+<aside class="main-sidebar"> 
+
+<!-- sidebar: style can be found in sidebar.less -->
+<section class="sidebar"> 
+<!-- Sidebar Menu -->     
+<ul class="sidebar-menu" data-widget="tree">
+<div class="logo"><img src="img/logo.jpg"  alt=""/></div>	
+<!-- Optionally, you can add icons to the links -->
+<!--<li class="header">Header</li>    -->
+<li class="active"><a href="dashboard.html"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="19.95" viewBox="0 0 20 19.95">
+  <path id="chart-donut-variant" d="M13,2.05A10.006,10.006,0,0,1,22,12a9.876,9.876,0,0,1-.88,4.07L18.5,14.54A6.726,6.726,0,0,0,19,12a7,7,0,0,0-6-6.92V2.05M12,19a6.89,6.89,0,0,0,5.45-2.62l2.6,1.53A9.994,9.994,0,1,1,11,2.05V5.08A7,7,0,0,0,12,19M12,6a6,6,0,0,1,1,11.92V14.83A3,3,0,0,0,12,9l-.55.05L9.91,6.38A5.787,5.787,0,0,1,12,6M6,12A6.012,6.012,0,0,1,8.18,7.38l1.54,2.67A3,3,0,0,0,11,14.83v3.09A6.008,6.008,0,0,1,6,12Z" transform="translate(-2 -2.05)"/>
+</svg> Dashboard</a></li>
+	
+<li><a href="#"><svg id="request_quote_black_24dp" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <rect id="Rectangle_14" data-name="Rectangle 14" width="24" height="24" fill="none"/>
+  <path id="Path_34" data-name="Path 34" d="M14,2H6A2.006,2.006,0,0,0,4,4V20a2.006,2.006,0,0,0,2,2H18a2.006,2.006,0,0,0,2-2V8ZM6,20V4h7V8h5V20Zm5-1h2V18h1a1,1,0,0,0,1-1V14a1,1,0,0,0-1-1H11V12h4V10H13V9H11v1H10a1,1,0,0,0-1,1v3a1,1,0,0,0,1,1h3v1H9v2h2Z"/>
+</svg> Quotation</a></li>	
+	
+<li><a href="#"><svg id="library_books_black_24dp" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <path id="Path_31" data-name="Path 31" d="M0,0H24V24H0Z" fill="none"/>
+  <path id="Path_32" data-name="Path 32" d="M4,6H2V20a2.006,2.006,0,0,0,2,2H18V20H4ZM20,2H8A2.006,2.006,0,0,0,6,4V16a2.006,2.006,0,0,0,2,2H20a2.006,2.006,0,0,0,2-2V4A2.006,2.006,0,0,0,20,2Zm0,14H8V4H20ZM10,9h8v2H10Zm0,3h4v2H10Zm0-6h8V8H10Z" />
+</svg> Booking</a></li>
+	
+<li><a href="users.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <path id="account" d="M12,4A4,4,0,1,1,8,8a4,4,0,0,1,4-4m0,10c4.42,0,8,1.79,8,4v2H4V18C4,15.79,7.58,14,12,14Z" transform="translate(-4 -4)" />
+</svg> Users</a></li>	
+	
+<li><a href="travellers.html"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="19" viewBox="0 0 20 19">
+  <path id="briefcase-account-outline" d="M20,6a1.87,1.87,0,0,1,1.42.59A1.99,1.99,0,0,1,22,8V19a1.99,1.99,0,0,1-.58,1.41A1.87,1.87,0,0,1,20,21H4a1.87,1.87,0,0,1-1.42-.59A1.99,1.99,0,0,1,2,19V8a1.99,1.99,0,0,1,.58-1.41A1.87,1.87,0,0,1,4,6H8V4a1.9,1.9,0,0,1,.58-1.42A1.9,1.9,0,0,1,10,2h4a1.9,1.9,0,0,1,1.42.58A1.9,1.9,0,0,1,16,4V6h4M4,8V19H20V8H4M14,6V4H10V6h4M12,9a2.25,2.25,0,1,1-2.25,2.25A2.25,2.25,0,0,1,12,9m4.5,9h-9V16.88c0-1.25,2-2.25,4.5-2.25s4.5,1,4.5,2.25Z" transform="translate(-2 -2)" />
+</svg> Travellers</a></li>	
+	
+<li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="19.231" viewBox="0 0 20 19.231">
+  <g id="_4177548_ecommerce_shop_transaction_icon" data-name="4177548_ecommerce_shop_transaction_icon" transform="translate(-6 -7)">
+    <path id="Path_5" data-name="Path 5" d="M23.692,7H8.308A2.308,2.308,0,0,0,6,9.308V23.923a2.308,2.308,0,0,0,2.308,2.308H23.692A2.308,2.308,0,0,0,26,23.923V9.308A2.308,2.308,0,0,0,23.692,7Zm.769,16.923a.769.769,0,0,1-.769.769H8.308a.769.769,0,0,1-.769-.769V9.308a.769.769,0,0,1,.769-.769H23.692a.769.769,0,0,1,.769.769Z"/>
+    <path id="Path_6" data-name="Path 6" d="M27.154,22.913a.769.769,0,1,0,0-1.538H18.627l.992-1a.769.769,0,0,0-1.085-1.085L16.227,21.6a.766.766,0,0,0,.542,1.312Z" transform="translate(-6.154 -7.452)" />
+    <path id="Path_7" data-name="Path 7" d="M29.154,36H18.769a.769.769,0,1,0,0,1.538H27.3l-.992,1a.769.769,0,1,0,1.085,1.085L29.7,37.312A.766.766,0,0,0,29.154,36Z" transform="translate(-7.385 -17.846)" />
+  </g>
+</svg> Transactions</a></li>	
+	
+<li><a href="#"><svg id="payments_black_24dp" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <rect id="Rectangle_13" data-name="Rectangle 13" width="24" height="24" fill="none"/>
+  <path id="Path_33" data-name="Path 33" d="M19,14V6a2.006,2.006,0,0,0-2-2H3A2.006,2.006,0,0,0,1,6v8a2.006,2.006,0,0,0,2,2H17A2.006,2.006,0,0,0,19,14Zm-2,0H3V6H17ZM10,7a3,3,0,1,0,3,3A3,3,0,0,0,10,7ZM23,7V18a2.006,2.006,0,0,1-2,2H4V18H21V7Z" />
+</svg> Payable Ledger</a></li>
+	
+<li><a href="support.html"><svg id="info_black_24dp" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <path id="Path_29" data-name="Path 29" d="M0,0H24V24H0Z" fill="none"/>
+  <path id="Path_30" data-name="Path 30" d="M12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm1,15H11V11h2Zm0-8H11V7h2Z" />
+</svg> Support</a></li>
+	
+<li><a href="#"><svg id="checklist_black_24dp" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <rect id="Rectangle_12" data-name="Rectangle 12" width="24" height="24" fill="none"/>
+  <path id="Path_14" data-name="Path 14" d="M22,7H13V9h9Zm0,8H13v2h9ZM5.54,11,2,7.46,3.41,6.05,5.53,8.17,9.77,3.93l1.41,1.41Zm0,8L2,15.46l1.41-1.41,2.12,2.12,4.24-4.24,1.41,1.41Z" transform="translate(0 4.07)"/>
+</svg> Amendment</a></li>
+	
+<li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="19.886" height="19.88" viewBox="0 0 19.886 19.88">
+  <g id="Group_16" data-name="Group 16" transform="translate(-587.865 -327.001)">
+    <path id="Path_39" data-name="Path 39" d="M607.751,336.938c-.336,0-.673-.006-1.009,0-.126,0-.157-.032-.161-.158a8.621,8.621,0,0,0-2.787-6.251,8.437,8.437,0,0,0-4.9-2.3,8.771,8.771,0,0,0-5.15,16.48,8.511,8.511,0,0,0,5.24.913,8.7,8.7,0,0,0,6.136-3.84c.071-.1.037-.137-.05-.182-.1-.053-.2-.114-.3-.172l-.316-.185,2.5-1.449v2.893c-.211-.122-.416-.229-.609-.354-.112-.072-.165-.056-.237.055a9.971,9.971,0,0,1-1.891,2.148,9.483,9.483,0,0,1-4.408,2.143c-.381.075-.766.117-1.152.157-.031,0-.066-.005-.077.038h-1.592c-.014-.054-.06-.037-.095-.041a9.916,9.916,0,0,1-7.842-14.575,9.7,9.7,0,0,1,10.316-5.13,10.148,10.148,0,0,1,3.818,1.431,9.272,9.272,0,0,1,4.454,6.823,3.624,3.624,0,0,0,.107.732Z" transform="translate(0)" />
+    <path id="Path_40" data-name="Path 40" d="M713.43,459.775c-.041-.038-.075-.067-.107-.1-.2-.2-.4-.408-.607-.6-.1-.1-.089-.146,0-.239q1.7-1.689,3.391-3.387c1.111-1.111,2.226-2.22,3.33-3.338.137-.139.2-.128.323.007a6.855,6.855,0,0,0,.549.548c.106.1.087.148-.005.239q-1.411,1.4-2.815,2.81l-3.924,3.924C713.526,459.686,713.479,459.729,713.43,459.775Z" transform="translate(-118.708 -118.928)" />
+    <path id="Path_41" data-name="Path 41" d="M710.168,447.418a1.747,1.747,0,1,1-1.753,1.731A1.763,1.763,0,0,1,710.168,447.418Zm.575,1.744a.582.582,0,1,0-.574.584A.587.587,0,0,0,710.743,449.163Z" transform="translate(-114.683 -114.557)" />
+    <path id="Path_42" data-name="Path 42" d="M807.688,544.941a1.747,1.747,0,1,1-1.735-1.749A1.763,1.763,0,0,1,807.688,544.941Zm-1.741-.584a.582.582,0,1,0,.576.583A.587.587,0,0,0,805.947,544.358Z" transform="translate(-205.803 -205.671)"/>
+  </g>
+</svg> Series Comission</a></li>	
+	
+<div class="logoclient"><img src="img/logoclient.jpg"  alt=""/></div>	
+	
+</ul>
+<!-- /.sidebar-menu --> 
+	
+</section>
+<!-- /.sidebar --> 
+</aside>
+
+<!-- Content Wrapper. Contains page content -->
+<div class="content-wrapper">
+<section class="content container-fluid"> 
+<div class="row">
+<div class="col-md-12">
+<div class="dashboardpadding">
+<!--Tab Panel start here-->
+<div class="tabs"> 
+<!--Tab Name start here-->
+<nav role="navigation" class="transformer-tabs1">
+<ul>
+<li><a href="#Dashboard" class="active"><svg xmlns="http://www.w3.org/2000/svg" width="25" height="24.938" viewBox="0 0 25 24.938">
+  <path id="chart-donut-variant" d="M15.75,2.05A12.507,12.507,0,0,1,27,14.488a12.345,12.345,0,0,1-1.1,5.087l-3.275-1.913a8.407,8.407,0,0,0,.625-3.175,8.744,8.744,0,0,0-7.5-8.65V2.05M14.5,23.238a8.613,8.613,0,0,0,6.813-3.275l3.25,1.913A12.493,12.493,0,1,1,13.25,2.05V5.838a8.745,8.745,0,0,0,1.25,17.4m0-16.25a7.5,7.5,0,0,1,1.25,14.9V18.025a3.751,3.751,0,0,0-1.25-7.287l-.687.063L11.887,7.463A7.234,7.234,0,0,1,14.5,6.988M7,14.488A7.515,7.515,0,0,1,9.725,8.713L11.65,12.05a3.752,3.752,0,0,0,1.6,5.975v3.863A7.51,7.51,0,0,1,7,14.488Z" transform="translate(-2 -2.05)" />
+</svg>
+<br>
+Dashboard</a></li>
+<li><a href="#Flights"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="23.989" viewBox="0 0 24 23.989">
+  <path id="airplane" d="M27.318,4.087a2.1,2.1,0,0,1,0,2.982L21.846,12.54l2.982,12.927-1.983,2L17.387,17.013,11.9,22.5l.506,3.474L10.9,27.464,8.427,22.991,3.94,20.5l1.491-1.519,3.516.52,5.444-5.444L3.94,8.56l2-1.983L18.864,9.559l5.472-5.472A2.123,2.123,0,0,1,27.318,4.087Z" transform="translate(-3.94 -3.475)" />
+</svg>
+<br>
+Flights</a></li>	
+<li><a href="#Hotels"><svg xmlns="http://www.w3.org/2000/svg" width="30.8" height="21" viewBox="0 0 30.8 21">
+  <path id="bed" d="M26.2,7.8H15v9.8H3.8V5H1V26H3.8V21.8H29V26h2.8V13.4a5.6,5.6,0,0,0-5.6-5.6M9.4,16.2A4.2,4.2,0,1,0,5.2,12,4.2,4.2,0,0,0,9.4,16.2Z" transform="translate(-1 -5)" />
+</svg>
+<br>
+Hotels</a></li>
+<li><a href="#ToursAttractions"><svg xmlns="http://www.w3.org/2000/svg" width="26.25" height="25" viewBox="0 0 26.25 25">
+  <path id="beach" d="M18.25,22.675A57.459,57.459,0,0,1,27,22v5H5.75c0-.812,4-2.675,10-3.875V15a4.407,4.407,0,0,0-2.5,1.937,4.371,4.371,0,0,0-7.5,0c.038-4.475,4.375-8.15,10-8.637V8.25a1.25,1.25,0,1,1,2.5,0V8.3c5.625.488,9.95,4.163,10,8.637a4.371,4.371,0,0,0-7.5,0,4.48,4.48,0,0,0-2.5-1.95v7.688M8.25,2A6.25,6.25,0,0,1,2,8.25V2Z" transform="translate(-2 -2)" />
+</svg>
+<br>
+Tours & Attractions</a></li>	
+<li><a href="#Transfers"><svg xmlns="http://www.w3.org/2000/svg" width="25.875" height="23" viewBox="0 0 25.875 23">
+  <path id="car" d="M5.875,13.625,8.031,7.156H23.844L26,13.625m-2.156,7.188A2.156,2.156,0,1,1,26,18.656a2.156,2.156,0,0,1-2.156,2.156m-15.812,0a2.156,2.156,0,1,1,2.156-2.156,2.156,2.156,0,0,1-2.156,2.156M25.885,6.438A2.154,2.154,0,0,0,23.844,5H8.031A2.154,2.154,0,0,0,5.99,6.438L3,15.063v11.5A1.438,1.438,0,0,0,4.438,28H5.875a1.438,1.438,0,0,0,1.438-1.437V25.125h17.25v1.438A1.438,1.438,0,0,0,26,28h1.438a1.438,1.438,0,0,0,1.438-1.437v-11.5Z" transform="translate(-3 -5)"/>
+</svg>
+<br>
+Transfers</a></li>	
+<li><a href="#FITPackages"><svg xmlns="http://www.w3.org/2000/svg" width="27.778" height="25" viewBox="0 0 27.778 25">
+  <path id="bag-checked" d="M29.778,25.222H2V28H29.778V25.222m-25-5.556a2.848,2.848,0,0,0,2.778,2.778V7.167A2.848,2.848,0,0,0,4.778,9.944v9.722m13.194-12.5H13.806a2.089,2.089,0,0,1,.556-1.528,1.9,1.9,0,0,1,1.528-.556,2.089,2.089,0,0,1,1.528.556,2.912,2.912,0,0,1,.556,1.528m-9.028,0V22.444H22.833V7.167H20.056a4,4,0,0,0-1.25-2.917,4.028,4.028,0,0,0-5.833,0,4,4,0,0,0-1.25,2.917H8.944M24.222,22.444A2.848,2.848,0,0,0,27,19.667V9.944a2.848,2.848,0,0,0-2.778-2.778Z" transform="translate(-2 -3)" />
+</svg>
+<br>
+FIT Packages</a></li>
+<li><a href="#Insurance"><svg xmlns="http://www.w3.org/2000/svg" width="20.455" height="25" viewBox="0 0 20.455 25">
+  <path id="shield-account" d="M13.227,1,3,5.545v6.818C3,18.67,7.364,24.568,13.227,26c5.864-1.432,10.227-7.33,10.227-13.636V5.545L13.227,1m0,4.545A3.409,3.409,0,1,1,9.818,8.955a3.409,3.409,0,0,1,3.409-3.409m5.83,13.636a11.011,11.011,0,0,1-5.83,4.455A11.011,11.011,0,0,1,7.4,19.182a11.552,11.552,0,0,1-.989-1.739c0-1.875,3.08-3.409,6.818-3.409s6.818,1.5,6.818,3.409A11.552,11.552,0,0,1,19.057,19.182Z" transform="translate(-3 -1)" />
+</svg><br>
+Insurance</a></li>	
+</ul>
+</nav>
+<!--Tab Name end here--> 
+
+<div id="Dashboard" class="active">
+<div class="tabcont">	
+<div class="row">
+<div class="col-md-3"> 
+<div class="head greengrbox_sm">
+<div class="row padding5pxarea">
+<div class="col-xs-8 padding5px">
+<div class="bookingstatustext"><span>Confirmed</span><br>
+Bookings</div>	
+</div>	
+<div class="col-xs-4 padding5px">
+<div class="greengrbox_number">24</div>
+</div>		
+</div>
+</div>
+<div class="head orangegrbox2_sm">
+<div class="row padding5pxarea">
+<div class="col-xs-8 padding5px">
+<div class="bookingstatustext"><span>Cancelled</span><br>
+Bookings</div>	
+</div>	
+<div class="col-xs-4 padding5px">
+<div class="orangegrbox2_number">00</div>
+</div>		
+</div>
+</div>
+<div class="head redgrbox_sm">
+<div class="row padding5pxarea">
+<div class="col-xs-8 padding5px">
+<div class="bookingstatustext"><span>On Hold</span><br>
+Bookings</div>	
+</div>	
+<div class="col-xs-4 padding5px">
+<div class="redgrbox_number">07</div>
+</div>		
+</div>
+</div>				
+</div>
+<div class="col-md-6">
+<div class="paymentinfobox">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<h3>Monthly Report Based on Each Segment</h3>	
+</div>
+<div class="col-sm-3 padding5px right-mob-left">
+<select class="datedropdown">
+<option>May, 2022</option>	
+</select>	
+</div>	
+</div>	
+	
+<!-- Monthly Report start here-->
+<div class="tabs topmargin10"> 
+<!--Tab Name start here-->
+<nav role="navigation" class="transformer-tabs">
+<ul>
+<li><a href="#Flights1" class="active">Flights</a></li>
+<li><a href="#Hotels1">Hotels</a></li>
+<li><a href="#ToursAttractions1">Tours & Attractions</a></li>
+<li><a href="#Transfers1">Transfers</a></li>
+<li><a href="#FITPackages1">FIT Packages</a></li>	
+</ul>
+</nav>
+<!--Tab Name end here--> 
+
+<!--Flights Notes tab content start-->
+<div id="Flights1" class="active">
+<div class="tabcont1">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="newbookingtext">86</div>
+<div class="textblack13normal">New Bookings</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="confirmbookingtext">75</div>
+<div class="textblack13normal">Confirmed</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="cancelledbookingtext">02</div>
+<div class="textblack13normal">Cancelled</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="onholdbookingtext">09</div>
+<div class="textblack13normal">On Hold</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<button class="submit_btn1 text-left">Generate Report <i class="fa fa-chevron-right" style="font-size: 10px;"></i></button>	
+</div>	
+</div>	
+</div>
+</div>
+
+<!--Hotels tab content start-->
+<div id="Hotels1">
+<div class="tabcont1">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="newbookingtext">75</div>
+<div class="textblack13normal">New Bookings</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="confirmbookingtext">05</div>
+<div class="textblack13normal">Confirmed</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="cancelledbookingtext">14</div>
+<div class="textblack13normal">Cancelled</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="onholdbookingtext">00</div>
+<div class="textblack13normal">On Hold</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<button class="submit_btn1 text-left">Generate Report <i class="fa fa-chevron-right" style="font-size: 10px;"></i></button>
+</div>	
+</div>	
+</div>
+</div>
+
+<!--Tours & Attractions tab content start-->
+<div id="ToursAttractions1">
+<div class="tabcont1">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="newbookingtext">45</div>
+<div class="textblack13normal">New Bookings</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="confirmbookingtext">36</div>
+<div class="textblack13normal">Confirmed</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="cancelledbookingtext">00</div>
+<div class="textblack13normal">Cancelled</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="onholdbookingtext">04</div>
+<div class="textblack13normal">On Hold</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<button class="submit_btn1 text-left">Generate Report <i class="fa fa-chevron-right" style="font-size: 10px;"></i></button>
+</div>	
+</div>	
+</div>
+</div>
+	
+<!--Transfers tab content start-->
+<div id="Transfers1">
+<div class="tabcont1">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="newbookingtext">55</div>
+<div class="textblack13normal">New Bookings</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="confirmbookingtext">19</div>
+<div class="textblack13normal">Confirmed</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="cancelledbookingtext">25</div>
+<div class="textblack13normal">Cancelled</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="onholdbookingtext">09</div>
+<div class="textblack13normal">On Hold</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<button class="submit_btn1 text-left">Generate Report <i class="fa fa-chevron-right" style="font-size: 10px;"></i></button>
+</div>	
+</div>	
+</div>
+</div>
+	
+<!--FIT Packages tab content start-->
+<div id="FITPackages1">
+<div class="tabcont1">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="newbookingtext">47</div>
+<div class="textblack13normal">New Bookings</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="confirmbookingtext">08</div>
+<div class="textblack13normal">Confirmed</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="cancelledbookingtext">21</div>
+<div class="textblack13normal">Cancelled</div>	
+</div>	
+</div>
+<div class="col-sm-3 col-xs-6 padding5px">
+<div class="bookingcountarea">
+<div class="onholdbookingtext">12</div>
+<div class="textblack13normal">On Hold</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<button class="submit_btn1 text-left">Generate Report <i class="fa fa-chevron-right" style="font-size: 10px;"></i></button>
+</div>	
+</div>	
+</div>
+</div>	
+
+</div>
+<!-- Monthly Report end here-->	
+    
+</div>    
+</div>
+<div class="col-md-3">
+<div class="paymentinfobox">
+<h3>Earning Stats</h3> 
+<div class="topmargin20"><img src="img/datechart.jpg" class="img-responsive"></div>       
+</div>    
+</div>  
+</div> 
+	
+<div class="row topmargin20">
+    <div class="col-sm-2"></div>     
+<div class="col-sm-8"> 
+<div id="owl-carousel" class="owl-carousel owl-theme">
+<div class="item"><img src="img/dashboardimg1.jpg"></div>
+<div class="item"><img src="img/dashboardimg2.jpg"></div>
+<div class="item"><img src="img/dashboardimg3.jpg"></div>
+</div> 
+<div class="chart">
+<div id="chartContainer" style="height: 120px; max-width: 620px; margin: 0px auto;"></div>        
+</div>    
+</div>
+<div class="col-sm-2"></div>    
+</div>	
+	
+    
+<!-- Trips section start here-->
+<div class="tabs topmargin20"> 
+<!--Tab Name start here-->
+<nav role="navigation" class="transformer-tabs2">
+<ul>
+<li><a href="#RecentBookings" class="active">Recent Bookings</a></li>
+<li><a href="#RecentSearches">Recent Searches</a></li>	
+</ul>
+</nav>
+<!--Tab Name end here--> 
+
+<!--Recent Bookings tab content start-->
+<div id="RecentBookings" class="active">
+<div class="tabcont2">
+<div class="mytripbox">
+<div class="row padding5pxarea">
+<div class="col-sm-5 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 padding5px">
+<div class="mytripiconarea">
+<div class="mytripicon">
+<svg xmlns="http://www.w3.org/2000/svg" width="25.875" height="23" viewBox="0 0 25.875 23">
+  <path id="car" d="M5.875,13.625,8.031,7.156H23.844L26,13.625m-2.156,7.188A2.156,2.156,0,1,1,26,18.656a2.156,2.156,0,0,1-2.156,2.156m-15.812,0a2.156,2.156,0,1,1,2.156-2.156,2.156,2.156,0,0,1-2.156,2.156M25.885,6.438A2.154,2.154,0,0,0,23.844,5H8.031A2.154,2.154,0,0,0,5.99,6.438L3,15.063v11.5A1.438,1.438,0,0,0,4.438,28H5.875a1.438,1.438,0,0,0,1.438-1.437V25.125h17.25v1.438A1.438,1.438,0,0,0,26,28h1.438a1.438,1.438,0,0,0,1.438-1.437v-11.5Z" transform="translate(-3 -5)"></path>
+</svg><br>
+Transfer	
+</div>	
+</div>	
+</div>
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Dubai International Airport <i class="fa fa-long-arrow-right"></i> Aloft Palm Jumeirah</div>
+<div class="textblack13cont">15 Seater Bus City Tour (Seat-in-Coach)</div>	
+<div class="textblack13bold">15 Jun 2022</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripboxcont1">
+<div class="row padding5pxarea">
+<div class="col-xs-7 padding5px">
+<div class="textblack13bold">Miss. Ashwini Patil</div>
+<div class="textblack13cont">2 Adults, 0 Childs</div>		
+</div>
+<div class="col-xs-5 padding5px text-right">
+<div class="confirmedbox">Confirmed</div>	
+</div>	
+</div>
+</div>		
+</div>
+<div class="col-sm-4 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Booking ID: 10069</div>
+<div class="textblack13cont">BK/2022/May/T/4651<br>
+Booked on: 30May 2022 (05:24 PM)</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripiviewallarea">
+<div class="mytripiviewall"><a href="#">View</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="mytripbox">
+<div class="row padding5pxarea">
+<div class="col-sm-5 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 padding5px">
+<div class="mytripiconarea">
+<div class="mytripicon">
+<svg xmlns="http://www.w3.org/2000/svg" width="30.8" height="21" viewBox="0 0 30.8 21">
+  <path id="bed" d="M26.2,7.8H15v9.8H3.8V5H1V26H3.8V21.8H29V26h2.8V13.4a5.6,5.6,0,0,0-5.6-5.6M9.4,16.2A4.2,4.2,0,1,0,5.2,12,4.2,4.2,0,0,0,9.4,16.2Z" transform="translate(-1 -5)"></path>
+</svg><br>
+Hotel	
+</div>	
+</div>	
+</div>
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Adaaran Prestige Vadoo</div>
+<div class="textblack13cont">Deluxe Double room( Bed and Breakfast)</div>	
+<div class="textblack13bold">23 Jun 2022  to  27 Jun 2022</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripboxcont1">
+<div class="row padding5pxarea">
+<div class="col-xs-7 padding5px">
+<div class="textblack13bold">Miss. Ashwini Patil</div>
+<div class="textblack13cont">2 Adults, 0 Childs</div>		
+</div>
+<div class="col-xs-5 padding5px text-right">
+<div class="confirmedbox">Confirmed</div>	
+</div>	
+</div>
+</div>		
+</div>
+<div class="col-sm-4 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Booking ID: 10069</div>
+<div class="textblack13cont">BK/2022/May/T/4651<br>
+Booked on: 30May 2022 (05:24 PM)</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripiviewallarea">
+<div class="mytripiviewall"><a href="#">View</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<div class="mytripbox">
+<div class="row padding5pxarea">
+<div class="col-sm-5 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 padding5px">
+<div class="mytripiconarea">
+<div class="mytripicon">
+<svg xmlns="http://www.w3.org/2000/svg" width="25.875" height="23" viewBox="0 0 25.875 23">
+  <path id="car" d="M5.875,13.625,8.031,7.156H23.844L26,13.625m-2.156,7.188A2.156,2.156,0,1,1,26,18.656a2.156,2.156,0,0,1-2.156,2.156m-15.812,0a2.156,2.156,0,1,1,2.156-2.156,2.156,2.156,0,0,1-2.156,2.156M25.885,6.438A2.154,2.154,0,0,0,23.844,5H8.031A2.154,2.154,0,0,0,5.99,6.438L3,15.063v11.5A1.438,1.438,0,0,0,4.438,28H5.875a1.438,1.438,0,0,0,1.438-1.437V25.125h17.25v1.438A1.438,1.438,0,0,0,26,28h1.438a1.438,1.438,0,0,0,1.438-1.437v-11.5Z" transform="translate(-3 -5)"></path>
+</svg><br>
+Transfer	
+</div>	
+</div>	
+</div>
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Dubai International Airport <i class="fa fa-long-arrow-right"></i> Aloft Palm Jumeirah</div>
+<div class="textblack13cont">15 Seater Bus City Tour (Seat-in-Coach)</div>	
+<div class="textblack13bold">15 Jun 2022</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripboxcont1">
+<div class="row padding5pxarea">
+<div class="col-xs-7 padding5px">
+<div class="textblack13bold">Miss. Ashwini Patil</div>
+<div class="textblack13cont">2 Adults, 0 Childs</div>		
+</div>
+<div class="col-xs-5 padding5px text-right">
+<div class="confirmedbox">Confirmed</div>	
+</div>	
+</div>
+</div>		
+</div>
+<div class="col-sm-4 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Booking ID: 10069</div>
+<div class="textblack13cont">BK/2022/May/T/4651<br>
+Booked on: 30May 2022 (05:24 PM)</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripiviewallarea">
+<div class="mytripiviewall"><a href="#">View</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="mytripbox">
+<div class="row padding5pxarea">
+<div class="col-sm-5 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 padding5px">
+<div class="mytripiconarea">
+<div class="mytripicon">
+<svg xmlns="http://www.w3.org/2000/svg" width="26.25" height="25" viewBox="0 0 26.25 25">
+  <path id="beach" d="M18.25,22.675A57.459,57.459,0,0,1,27,22v5H5.75c0-.812,4-2.675,10-3.875V15a4.407,4.407,0,0,0-2.5,1.937,4.371,4.371,0,0,0-7.5,0c.038-4.475,4.375-8.15,10-8.637V8.25a1.25,1.25,0,1,1,2.5,0V8.3c5.625.488,9.95,4.163,10,8.637a4.371,4.371,0,0,0-7.5,0,4.48,4.48,0,0,0-2.5-1.95v7.688M8.25,2A6.25,6.25,0,0,1,2,8.25V2Z" transform="translate(-2 -2)"></path>
+</svg><br>
+Tours & Attractions	
+</div>	
+</div>	
+</div>
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Dubai Garden Glow</div>
+<div class="textblack13cont">Ice Park</div>	
+<div class="textblack13bold">15 Jun 2022</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripboxcont1">
+<div class="row padding5pxarea">
+<div class="col-xs-7 padding5px">
+<div class="textblack13bold">Miss. Ashwini Patil</div>
+<div class="textblack13cont">2 Adults, 0 Childs</div>		
+</div>
+<div class="col-xs-5 padding5px text-right">
+<div class="confirmedbox">Confirmed</div>	
+</div>	
+</div>
+</div>		
+</div>
+<div class="col-sm-4 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Booking ID: 10069</div>
+<div class="textblack13cont">BK/2022/May/T/4651<br>
+Booked on: 30May 2022 (05:24 PM)</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripiviewallarea">
+<div class="mytripiviewall"><a href="#">View</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<div class="mytripbox">
+<div class="row padding5pxarea">
+<div class="col-sm-5 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 padding5px">
+<div class="mytripiconarea">
+<div class="mytripicon">
+<svg xmlns="http://www.w3.org/2000/svg" width="25.875" height="23" viewBox="0 0 25.875 23">
+  <path id="car" d="M5.875,13.625,8.031,7.156H23.844L26,13.625m-2.156,7.188A2.156,2.156,0,1,1,26,18.656a2.156,2.156,0,0,1-2.156,2.156m-15.812,0a2.156,2.156,0,1,1,2.156-2.156,2.156,2.156,0,0,1-2.156,2.156M25.885,6.438A2.154,2.154,0,0,0,23.844,5H8.031A2.154,2.154,0,0,0,5.99,6.438L3,15.063v11.5A1.438,1.438,0,0,0,4.438,28H5.875a1.438,1.438,0,0,0,1.438-1.437V25.125h17.25v1.438A1.438,1.438,0,0,0,26,28h1.438a1.438,1.438,0,0,0,1.438-1.437v-11.5Z" transform="translate(-3 -5)"></path>
+</svg><br>
+Transfer	
+</div>	
+</div>	
+</div>
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Dubai International Airport <i class="fa fa-long-arrow-right"></i> Aloft Palm Jumeirah</div>
+<div class="textblack13cont">15 Seater Bus City Tour (Seat-in-Coach)</div>	
+<div class="textblack13bold">15 Jun 2022</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripboxcont1">
+<div class="row padding5pxarea">
+<div class="col-xs-7 padding5px">
+<div class="textblack13bold">Miss. Ashwini Patil</div>
+<div class="textblack13cont">2 Adults, 0 Childs</div>		
+</div>
+<div class="col-xs-5 padding5px text-right">
+<div class="confirmedbox">Confirmed</div>	
+</div>	
+</div>
+</div>		
+</div>
+<div class="col-sm-4 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Booking ID: 10069</div>
+<div class="textblack13cont">BK/2022/May/T/4651<br>
+Booked on: 30May 2022 (05:24 PM)</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripiviewallarea">
+<div class="mytripiviewall"><a href="#">View</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>
+</div>
+</div>
+
+<!--Recent Searches tab content start-->
+<div id="RecentSearches">
+<div class="tabcont2">
+<div class="mytripbox">
+<div class="row padding5pxarea">
+<div class="col-sm-5 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 padding5px">
+<div class="mytripiconarea">
+<div class="mytripicon">
+<svg xmlns="http://www.w3.org/2000/svg" width="30.8" height="21" viewBox="0 0 30.8 21">
+  <path id="bed" d="M26.2,7.8H15v9.8H3.8V5H1V26H3.8V21.8H29V26h2.8V13.4a5.6,5.6,0,0,0-5.6-5.6M9.4,16.2A4.2,4.2,0,1,0,5.2,12,4.2,4.2,0,0,0,9.4,16.2Z" transform="translate(-1 -5)"></path>
+</svg><br>
+Hotel	
+</div>	
+</div>	
+</div>
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Adaaran Prestige Vadoo</div>
+<div class="textblack13cont">Deluxe Double room( Bed and Breakfast)</div>	
+<div class="textblack13bold">23 Jun 2022  to  27 Jun 2022</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripboxcont1">
+<div class="row padding5pxarea">
+<div class="col-xs-7 padding5px">
+<div class="textblack13bold">Miss. Ashwini Patil</div>
+<div class="textblack13cont">2 Adults, 0 Childs</div>		
+</div>
+<div class="col-xs-5 padding5px text-right">
+<div class="confirmedbox">Confirmed</div>	
+</div>	
+</div>
+</div>		
+</div>
+<div class="col-sm-4 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Booking ID: 10069</div>
+<div class="textblack13cont">BK/2022/May/T/4651<br>
+Booked on: 30May 2022 (05:24 PM)</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripiviewallarea">
+<div class="mytripiviewall"><a href="#">View</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<div class="mytripbox">
+<div class="row padding5pxarea">
+<div class="col-sm-5 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 padding5px">
+<div class="mytripiconarea">
+<div class="mytripicon">
+<svg xmlns="http://www.w3.org/2000/svg" width="25.875" height="23" viewBox="0 0 25.875 23">
+  <path id="car" d="M5.875,13.625,8.031,7.156H23.844L26,13.625m-2.156,7.188A2.156,2.156,0,1,1,26,18.656a2.156,2.156,0,0,1-2.156,2.156m-15.812,0a2.156,2.156,0,1,1,2.156-2.156,2.156,2.156,0,0,1-2.156,2.156M25.885,6.438A2.154,2.154,0,0,0,23.844,5H8.031A2.154,2.154,0,0,0,5.99,6.438L3,15.063v11.5A1.438,1.438,0,0,0,4.438,28H5.875a1.438,1.438,0,0,0,1.438-1.437V25.125h17.25v1.438A1.438,1.438,0,0,0,26,28h1.438a1.438,1.438,0,0,0,1.438-1.437v-11.5Z" transform="translate(-3 -5)"></path>
+</svg><br>
+Transfer	
+</div>	
+</div>	
+</div>
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Dubai International Airport <i class="fa fa-long-arrow-right"></i> Aloft Palm Jumeirah</div>
+<div class="textblack13cont">15 Seater Bus City Tour (Seat-in-Coach)</div>	
+<div class="textblack13bold">15 Jun 2022</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripboxcont1">
+<div class="row padding5pxarea">
+<div class="col-xs-7 padding5px">
+<div class="textblack13bold">Miss. Ashwini Patil</div>
+<div class="textblack13cont">2 Adults, 0 Childs</div>		
+</div>
+<div class="col-xs-5 padding5px text-right">
+<div class="confirmedbox">Confirmed</div>	
+</div>	
+</div>
+</div>		
+</div>
+<div class="col-sm-4 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Booking ID: 10069</div>
+<div class="textblack13cont">BK/2022/May/T/4651<br>
+Booked on: 30May 2022 (05:24 PM)</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripiviewallarea">
+<div class="mytripiviewall"><a href="#">View</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="mytripbox">
+<div class="row padding5pxarea">
+<div class="col-sm-5 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-3 padding5px">
+<div class="mytripiconarea">
+<div class="mytripicon">
+<svg xmlns="http://www.w3.org/2000/svg" width="26.25" height="25" viewBox="0 0 26.25 25">
+  <path id="beach" d="M18.25,22.675A57.459,57.459,0,0,1,27,22v5H5.75c0-.812,4-2.675,10-3.875V15a4.407,4.407,0,0,0-2.5,1.937,4.371,4.371,0,0,0-7.5,0c.038-4.475,4.375-8.15,10-8.637V8.25a1.25,1.25,0,1,1,2.5,0V8.3c5.625.488,9.95,4.163,10,8.637a4.371,4.371,0,0,0-7.5,0,4.48,4.48,0,0,0-2.5-1.95v7.688M8.25,2A6.25,6.25,0,0,1,2,8.25V2Z" transform="translate(-2 -2)"></path>
+</svg><br>
+Tours & Attractions	
+</div>	
+</div>	
+</div>
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Dubai Garden Glow</div>
+<div class="textblack13cont">Ice Park</div>	
+<div class="textblack13bold">15 Jun 2022</div>	
+</div>	
+</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripboxcont1">
+<div class="row padding5pxarea">
+<div class="col-xs-7 padding5px">
+<div class="textblack13bold">Miss. Ashwini Patil</div>
+<div class="textblack13cont">2 Adults, 0 Childs</div>		
+</div>
+<div class="col-xs-5 padding5px text-right">
+<div class="confirmedbox">Confirmed</div>	
+</div>	
+</div>
+</div>		
+</div>
+<div class="col-sm-4 padding5px">
+<div class="row padding5pxarea">
+<div class="col-sm-9 padding5px">
+<div class="mytripboxcont">
+<div class="textblack13bold">Booking ID: 10069</div>
+<div class="textblack13cont">BK/2022/May/T/4651<br>
+Booked on: 30May 2022 (05:24 PM)</div>	
+</div>	
+</div>
+<div class="col-sm-3 padding5px">
+<div class="mytripiviewallarea">
+<div class="mytripiviewall"><a href="#">View</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>	
+</div>
+</div>	
+
+</div>
+<!-- Trips section end here-->
+	
+	
+  
+	
+	
+	
+</div>
+</div>    
+    
+<!--Flights tab content start-->
+<div id="Flights">
+<div class="tabcont">
+<div class="flightwayarea topmargin20">
+<ul>	
+<li>
+<div class="form-group">
+<input id="Return" type="radio" name="radio" checked="">
+<label for="Return"><span><span></span></span> Return</label>
+</div>	
+</li>
+<li>
+<div class="form-group">
+<input id="OneWay" type="radio" name="radio">
+<label for="OneWay"><span><span></span></span> One Way</label>
+</div>	
+</li>
+<li>
+<div class="form-group">
+<input id="MultiDestination" type="radio" name="radio">
+<label for="MultiDestination"><span><span></span></span> Multi-Destination</label>
+</div>	
+</li>
+</ul>
+</div>
+<div class="row">
+<div class="col-md-4 col-sm-12 col-xs-12">
+<div class="row nopaddingarea1">
+<div class="col-xs-5 nopadding1">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="San Francisco (SFO)"></div>
+</div>
+<div class="col-xs-2  nopadding1">
+<div class="flightexchange"><i class="fa fa-exchange"></i></div>	
+</div>	
+<div class="col-xs-5  nopadding1">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Paris"></div>	
+</div>
+</div>	
+</div>
+<div class="col-md-2 col-sm-3 col-xs-12">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Sun, Nov 4 - Sun, Nov 11"></div>	
+</div>
+<div class="col-md-2 col-sm-3 col-xs-6">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="2 Adults"></div>	
+</div>
+<div class="col-md-2 col-sm-3 col-xs-6">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Economy"></div>	
+</div>
+<div class="col-md-2 col-sm-3 col-xs-12"><a href="flightlist.html"><button class="flightsearchbtn">Search</button></a></div>	
+</div>
+</div>		
+</div>
+
+<!--Hotels tab content start-->
+<div id="Hotels">
+<div class="tabcont">
+<div class="row topmargin20">
+<div class="col-md-4 col-sm-4">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>Select Nationality</option>	
+</select>
+</div>
+</div>	
+<div class="col-md-4 col-sm-4">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>Select Destination</option>	
+</select>
+</div>
+</div>
+<div class="col-md-4 col-sm-4 col-xs-12">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>Select Hotel</option>	
+</select>
+</div>	
+</div>
+</div>
+<div class="row">
+<div class="col-md-4 col-sm-4 col-xs-6">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Room 1:2 Adt ,0 Chd"></div>
+</div>
+<div class="col-md-4 col-sm-4">
+<div class="row nopaddingarea">
+<div class="col-xs-6 nopadding1">
+<div class="form-group">
+<div class="input-group date" id="datetimepicker1">
+<input type="text" class="flighttextfield" placeholder="Checkin" style="border-top-right-radius: 0px; border-bottom-right-radius: 0px;">
+<span class="input-group-addon1"><i class="fa fa-calendar"></i></span></div>
+</div>
+</div>
+<div class="col-xs-6 nopadding1">
+<div class="form-group">
+<div class="input-group date" id="datetimepicker1">
+<input type="text" class="flighttextfield" placeholder="Checkout" style="border-top-right-radius: 0px; border-bottom-right-radius: 0px;">
+<span class="input-group-addon1"><i class="fa fa-calendar"></i></span></div>
+</div>
+</div>
+</div>
+</div>	
+<div class="col-md-4 col-sm-4 col-xs-12"><a href="hotellist.html"><button class="flightsearchbtn">Search</button></a></div>	
+</div>
+</div>		
+</div>	
+
+<!--Tours & Attractions tab content start-->
+<div id="ToursAttractions">
+<div class="tabcont">	
+<div class="row topmargin20">
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>Select Nationality</option>	
+</select>
+</div>
+</div>	
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Select Destination - e.g. Country, City, Landmark or Interest"></div>
+</div>	
+<div class="col-md-2 col-sm-4 col-xs-12">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Sun, Nov 4 - Sun, Nov 11"></div>	
+</div>
+<div class="col-md-2 col-sm-4 col-xs-6">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Room 1:2 Adt ,0 Chd"></div>
+</div>
+<div class="col-md-2 col-sm-4 col-xs-12"><a href="attractionlist.html"><button class="flightsearchbtn">Search</button></a></div>	
+</div>
+</div>	
+</div>
+	
+<!--Transfers tab content start-->
+<div id="Transfers">
+<div class="tabcont">
+<div class="row topmargin20">
+<div class="col-md-2 col-sm-3 col-xs-6">
+<input id="oneway" type="radio" name="radio" checked="">
+<label for="oneway"><span><span></span></span> One-way only</label>	
+</div>	
+<div class="col-md-10 col-sm-9 col-xs-6">
+<input id="RoundTrip" type="radio" name="radio" checked="">
+<label for="RoundTrip"><span><span></span></span> Round Trip</label>	
+</div>	
+</div>
+<div class="row topmargin20">
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="
+Pickup Location"></div>
+</div>	
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Destination Location"></div>
+</div>	
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Pickup Date"></div>	
+</div>
+<div class="col-md-3 col-sm-4 col-xs-6">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Drop Date"></div>
+</div>
+<div class="col-md-3 col-sm-4 col-xs-6">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Pickup Time"></div>
+</div>
+<div class="col-md-3 col-sm-4 col-xs-6">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Return Time"></div>
+</div>
+<div class="col-md-3 col-sm-4 col-xs-6">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Pax Details"></div>
+</div>	
+<div class="col-md-2 col-sm-4 col-xs-12"><a href="transferlist.html"><button class="flightsearchbtn">Search</button></a></div>	
+</div>
+</div>		
+</div>	
+	
+<!--FIT Packages tab content start-->
+<div id="FITPackages">
+<div class="tabcont">
+<div class="row topmargin20">
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Please enter City/Town"></div>
+</div>	
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>All Nights</option>	
+</select>
+</div>	
+</div>	
+<div class="col-md-2 col-sm-4 col-xs-12">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>All Experience</option>	
+</select>
+</div>	
+</div>
+<div class="col-md-2 col-sm-4 col-xs-6">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>All Tours</option>	
+</select>
+</div>
+</div>
+<div class="col-md-2 col-sm-4 col-xs-12"><a href="tourlist.html"><button class="flightsearchbtn">Search</button></a></div>	
+</div>
+</div>		
+</div>
+	
+<!--Insurance tab content start-->
+<div id="Insurance">
+<div class="tabcont">	
+<div class="row topmargin20">
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group"><input type="text" class="flighttextfield" placeholder="Please enter City/Town"></div>
+</div>	
+<div class="col-md-3 col-sm-4 col-xs-12">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>All Nights</option>	
+</select>
+</div>	
+</div>	
+<div class="col-md-2 col-sm-4 col-xs-12">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>All Experience</option>	
+</select>
+</div>	
+</div>
+<div class="col-md-2 col-sm-4 col-xs-6">
+<div class="form-group">
+<select class="flighttextfieldselect">
+<option>All Tours</option>	
+</select>
+</div>
+</div>
+<div class="col-md-2 col-sm-4 col-xs-12"><a href="tourlist.html"><button class="flightsearchbtn">Search</button></a></div>	
+</div>
+</div>	
+</div>	
+	
+</div>
+<!--Tab Panel end here-->
+</div>        
+</div>
+</div>
+</section>
+</div>
+<!-- /.content-wrapper --> 
+	
+<!-- Footer start here -->
+<div class="footer">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6 left-mob-center">
+<div class="poweredbyarea">
+Powered by &nbsp; <img src="img/footerlogo.png">		
+</div>	
+</div>
+<div class="col-sm-6 right-mob-center">
+<div class="footerlinks"><a href="#">Home</a> <a href="#">About</a> <a href="#">Careers</a> <a href="#">Terms of service</a></div>	
+</div>	
+</div>	
+</div>	
+</div>	
+<!-- Footer end here -->	
+
+</div>	
+<!-- ./wrapper --> 
+
+<!-- REQUIRED JS SCRIPTS --> 
+
+<!-- AdminLTE App --> 
+<script src="js/adminlte.min.js"></script> 
+<script>
+(function($){
+$(window).on("load",function(){
+
+$("#myModal .modal-body").mCustomScrollbar({
+setHeight:340,
+theme:"minimal-dark"
+});
+
+$(".accordion .panel-body").mCustomScrollbar({
+setHeight:300,
+theme:"dark-3"
+});
+
+$("#myTab .tab-pane").mCustomScrollbar({
+setHeight:280,
+theme:"inset-2-dark"
+});
+
+});
+})(jQuery);
+</script>
+<!-- Collage script start-->    
+<script src='owl/owl.carousel.js'></script>    
+<script src="owl/script.js"></script> 
+<!-- Collage script end-->    
+<script>
+window.onload = function () {
+
+var chart = new CanvasJS.Chart("chartContainer", {
+	animationEnabled: true,
+	theme: "light2",
+	title:{
+		//text: "Site Traffic"
+	},
+	axisX:{
+		valueFormatString: "DD MMM",
+		crosshair: {
+			enabled: true,
+			snapToDataPoint: true
+		}
+	},
+	axisY: {
+		title: "Number of Bookings",
+		includeZero: true,
+		crosshair: {
+			enabled: true
+		}
+	},
+	toolTip:{
+		shared:true
+	},  
+	legend:{
+		cursor:"pointer",
+		verticalAlign: "bottom",
+		horizontalAlign: "left",
+		dockInsidePlotArea: true,
+		itemclick: toogleDataSeries
+	},
+	data: [{
+		type: "line",
+		showInLegend: true,
+		name: "Flight",
+		markerType: "circle",
+		xValueFormatString: "DD MMM, YYYY",
+		color: "#f93e3e",
+		dataPoints: [
+			{ x: new Date(2017, 0, 3), y: 650 },
+			{ x: new Date(2017, 0, 4), y: 700 },
+			{ x: new Date(2017, 0, 5), y: 710 },
+			{ x: new Date(2017, 0, 6), y: 658 },
+			{ x: new Date(2017, 0, 7), y: 734 },
+			{ x: new Date(2017, 0, 8), y: 963 },
+			{ x: new Date(2017, 0, 9), y: 847 },
+			{ x: new Date(2017, 0, 10), y: 853 },
+			{ x: new Date(2017, 0, 11), y: 869 },
+			{ x: new Date(2017, 0, 12), y: 943 },
+			{ x: new Date(2017, 0, 13), y: 970 },
+			{ x: new Date(2017, 0, 14), y: 869 },
+			{ x: new Date(2017, 0, 15), y: 890 },
+			{ x: new Date(2017, 0, 16), y: 930 }
+		]
+	},
+	{
+		type: "line",
+		showInLegend: true,
+		name: "Hotels",
+		lineDashType: "circle",
+		dataPoints: [
+			{ x: new Date(2017, 0, 3), y: 510 },
+			{ x: new Date(2017, 0, 4), y: 560 },
+			{ x: new Date(2017, 0, 5), y: 540 },
+			{ x: new Date(2017, 0, 6), y: 558 },
+			{ x: new Date(2017, 0, 7), y: 544 },
+			{ x: new Date(2017, 0, 8), y: 693 },
+			{ x: new Date(2017, 0, 9), y: 657 },
+			{ x: new Date(2017, 0, 10), y: 663 },
+			{ x: new Date(2017, 0, 11), y: 639 },
+			{ x: new Date(2017, 0, 12), y: 673 },
+			{ x: new Date(2017, 0, 13), y: 660 },
+			{ x: new Date(2017, 0, 14), y: 562 },
+			{ x: new Date(2017, 0, 15), y: 643 },
+			{ x: new Date(2017, 0, 16), y: 570 }
+		]
+	}]
+});
+chart.render();
+
+function toogleDataSeries(e){
+	if (typeof(e.dataSeries.visible) === "undefined" || e.dataSeries.visible) {
+		e.dataSeries.visible = false;
+	} else{
+		e.dataSeries.visible = true;
+	}
+	chart.render();
+}
+
+}
+</script>
+<script src="js/graphjs.min.js"> </script>	    
+</body>
+</html>

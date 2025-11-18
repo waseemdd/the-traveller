@@ -1,0 +1,410 @@
+.attractioncollage{
+	background-color: #f9959e;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+}
+.experiencecollage{
+	background-color: #dc4e99;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+}
+.daytourcollage{
+	background-color: #ed3544;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+}
+.nighttourcollage{
+	background-color: #3e3935;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+}
+.fnbcollage{
+	background-color: #f0c415;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+}
+.paradisecollage{
+	background-color: #36beac;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+}
+.luxurycollage{
+	background-color: #000;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+}
+.prestigecollage{
+	background-color: #191f2a;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+}
+.comfortcollage{
+	background-color: #f05546;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+}
+.static-col{
+	padding: 50px 0px;
+	position: relative;
+}
+.static-col a{
+	color: #fff;
+	text-decoration: none;
+}
+.static-col h2{
+	font-size: 120px;
+	font-weight: 500;
+	line-height: normal;
+	text-transform: uppercase;
+}
+.static-col span{
+	font-size: 30px;
+	font-weight: 500;
+	line-height: normal;
+}
+#sticky {
+	background-color: #fff;
+}
+#sticky.stick {
+  position: fixed;
+  top: 80px;
+  z-index: 99;
+	-webkit-box-shadow: 3px 0px 8px 0px rgba(0, 0, 0, 0.2);
+  -moz-box-shadow: 3px 0px 8px 0px rgba(0, 0, 0, 0.2);
+  box-shadow: 3px 0px 8px 0px rgba(0, 0, 0, 0.2);
+}
+.static-tabs {
+  width: 100%;
+  margin: auto;
+  overflow: hidden;
+}
+.static-tabs ul {
+  display: flex;
+  flex-wrap: nowrap; /* Prevent wrapping */
+  overflow-x: auto; /* Enable horizontal scrolling on small screens */
+  overflow-y: hidden; /* Enable horizontal scrolling on small screens */	
+  padding: 0;
+  margin: 0;
+}
+
+.static-tabs li {
+  list-style: none;
+  padding: 16px 0px;
+  margin-right: 0px; /* Add spacing between tabs */
+}
+
+.static-tabs li:last-child {
+  margin-right: 0; /* Remove spacing from the last tab */
+}
+
+.static-tabs li a {
+  padding: 10px 40px 10px 0px;
+  font-size: 15px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap; /* Prevent text from breaking to the next line */
+}
+
+.static-tabs li a:hover {
+  color: #ac1d39;
+  text-decoration: none;
+}
+.static-tabs li a::before {
+    content: '\279C';
+	font-weight: 500;
+	padding-right: 6px;
+	font-size: 15px;
+}
+
+/* Optional styling for scrollbars */
+.static-tabs ul::-webkit-scrollbar {
+  height: 8px;
+}
+
+.static-tabs ul::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+}
+.activetabs {
+  color: #ac1d39 !important;
+}
+.static-cont{
+	font-size: 16px;
+	font-weight: 400;
+	color: #000;
+	line-height: 22px;
+}
+.static-cont h1{
+	font-size: 40px;
+	color: #000;
+	line-height: 45px;
+	margin-bottom: 20px;
+	font-weight: 600;
+	padding: 0px;
+}
+.static-cont h2{
+	font-size: 35px;
+	color: #000;
+	line-height: 36px;
+	margin-bottom: 20px;
+	font-weight: 600;
+	padding: 0px;
+}
+.static-cont h3{
+	font-size: 30px;
+	color: #000;
+	line-height: 35px;
+	margin-bottom: 15px;
+	padding: 0px;
+}
+.static-cont h4{
+	font-size: 25px;
+	color: #000;
+	line-height: 30px;
+	margin-bottom: 15px;
+	padding: 0px;
+}
+.static-cont h5{
+	font-size: 20px;
+	color: #000;
+	line-height: 25px;
+	margin-bottom: 10px;
+	padding: 0px;
+}
+.static-cont a{
+	font-size: 15px;
+	color: rgba(11,14,173,1.00);
+	font-family: 'Montserrat';
+	font-weight: 600;
+}
+.prodimgbig{
+	width: 100%;
+	height: 451px;
+}
+.prodimgbig img{
+	width: 100%;
+	height: 451px;
+	object-fit: cover;
+	object-position: 50% 50%;
+}
+.prodimgsm{
+	width: 100%;
+	height: 220px;
+	margin-top: 30px;
+}
+.prodimgsm img{
+	width: 100%;
+	height: 220px;
+	object-fit: cover;
+	object-position: 50% 50%;
+}
+.pinkbg{
+	background-color: rgba(249,149,158,0.2);
+	padding: 20px;
+}
+.lightgreenbg{
+	background-color: rgba(54,190,172,0.2);
+	padding: 20px;
+}
+.imgtag{
+	position: absolute;
+	z-index: 9;
+	background-color: #fff;
+	padding: 3px 6px;
+	font-size: 12px;
+	color: #000;
+}
+.sustaincollage{
+	background: url(../img/sustainability_collage.jpg) no-repeat center center;
+	background-size: cover;
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 20px;
+	color: #fff;
+	text-align: center;
+	padding: 160px 0;
+}
+.greybg{
+	background-color: #f1f1f1;
+	padding: 60px 0px;
+	color: #000;
+	font-size: 14px;
+	line-height: 18px;
+}
+.greybg h2{
+	font-size: 30px;
+	color: #ac1d39;
+	line-height: 35px;
+	font-weight: 600;
+	text-align: center;
+	padding: 0px 0px 20px 0px;
+	margin: 0px;
+}
+.greybg h2 span{
+	font-size: 16px;
+	color: #000;
+	line-height: 20px;
+	font-weight: 400;
+}
+.whitebg{
+	background-color: #fff;
+	padding: 60px 0px;
+	color: #000;
+	font-size: 14px;
+	line-height: 18px;
+}
+.whitebg h2{
+	font-size: 30px;
+	color: #ac1d39;
+	line-height: 35px;
+	font-weight: 600;
+	text-align: center;
+	padding: 0px 0px 20px 0px;
+	margin: 0px;
+}
+.whitebg h2 span{
+	font-size: 16px;
+	color: #000;
+	line-height: 20px;
+	font-weight: 400;
+}
+.suscontbox{
+	margin-bottom: 60px;
+}
+.suscontbox h3{
+	font-size: 20px;
+	color: #ac1d39;
+	line-height: 22px;
+	font-weight: 600;
+	padding: 0px 0px 10px 0px;
+	margin: 0px;
+}
+.suscontbox ul{
+	padding: 0px 0px 0px 16px;
+	margin: 0px;
+}
+.sustainicon{
+	width: 80px;
+	height: 80px;
+	border: 1px solid #bdbdbd;
+	border-radius: 8px;
+	margin-bottom: 20px;
+	text-align: center;
+	text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.tips{
+	font-size: 14px;
+	color: #ac1d39;
+	line-height: 18px;
+	font-weight: 400;
+	font-style: italic;
+	margin-top: 20px;
+}
+.brder{
+	border: 1px solid #ac1d39;
+	border-radius: 10px;
+	padding: 20px;
+	min-height: 420px;
+}
+.usefulapps{
+	border: 1px solid #ac1d39;
+	border-radius: 10px;
+	padding: 20px;
+	min-height: 330px;
+	margin-bottom: 30px;
+}
+.usefulapps h4{
+	font-size: 20px;
+	line-height: 24px;
+	font-weight: 600;
+}
+.usefulappsicon{
+	border-radius: 12px;
+	width: 90px;
+}
+
+
+/****************************************************************************************************
+Media Query css start here
+****************************************************************************************************/
+@media screen and (max-width : 1024px) {
+  .brder {
+    min-height: 443px;
+}
+}
+@media screen and (max-width : 900px) {
+  
+	
+}
+@media screen and (max-width : 767px) {
+ .static-col{
+	padding: 30px 0px;
+}
+.static-col h2{
+	font-size: 40px;
+	font-weight: 600;
+}
+.static-col span{
+	font-size: 20px;
+} 
+.prodimgbig{
+	width: 100%;
+	height: 220px;
+}
+.prodimgbig img{
+	width: 100%;
+	height: 220px;
+}	
+#sticky.stick {
+  top: 170px;
+}	
+	
+}
+@media screen and (max-width : 480px) {
+  .brder {
+    min-height: auto;
+}
+.suscontbox {
+    margin-bottom: 30px;
+}
+.usefulapps {
+    min-height: auto;
+}
+.innercontareawhite {
+    
+    padding: 30px 0px;
+}
+}
+@media screen and (max-width : 375px) {}
+@media screen and (max-width : 320px) {}

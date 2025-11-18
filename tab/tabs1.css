@@ -1,0 +1,140 @@
+.transformer-tabs1 {
+	white-space: nowrap;
+	overflow-x: hiiden !important;
+	overflow-y: hidden;
+	-webkit-overflow-scrolling: touch;
+	background: #A81D37;
+	list-style: none;
+	border-radius: 12px 12px 0px 0px;
+	padding: 10px 0px 0px 10px;
+}
+.transformer-tabs1 ul {
+	margin:0px;
+	padding: 0px;
+	color: #fff;
+}
+.transformer-tabs1 li {
+	display: inline-block;
+	padding:0px;
+	border:0px;
+	margin-right:0px;
+	margin-bottom: 0px;
+}
+/*.transformer-tabs1 li .active {
+	background:#fff;
+	color: #A81D37 !important;
+	fill: #A81D37;
+}
+
+.transformer-tabs1 li:nth-child(2) .active {
+	color: #8bc4ea;
+	border-bottom-color: #3498db;
+}
+.transformer-tabs1 li:nth-child(3) .active {
+	color: #f0b37e;
+	border-bottom-color: #e67e22;
+}
+.transformer-tabs1 li:nth-child(4) .active {
+	color: #df7c72;
+	border-bottom-color: #c0392b;
+}*/
+.transformer-tabs1 a {
+	display: inline-block;
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+    line-height: 22px;
+	font-weight: 600;
+    padding: 10px 20px;
+    margin-right: 0px;
+    border: 0px solid #E7ECF0;
+    border-radius: 6px 6px 0px 0px;
+    transition: background-color 0.5s ease;
+    fill: #fff;
+	text-align: center;
+}
+.transformer-tabs1 a:hover {
+	background: #800c22;
+    color: #fff;
+    fill: #fff;
+	border-radius: 6px 6px 0px 0px;
+}
+.transformer-tabs1 a svg {
+	margin-right: 0px;
+	vertical-align: middle;
+	height: 20px;
+}
+.transformer-tabs1 a:hover img {
+	opacity: 1;
+}
+.transformer-tabs1 a.active {
+	position: relative;
+}
+.transformer-tabs1 a.active img {
+	opacity: 1;
+}
+.transformer-tabs1 li .active {
+    background: #fff;
+    color: #A81D37 !important;
+    fill: #A81D37 !important;
+	border-radius: 6px 6px 0px 0px;
+}
+a {
+	outline: none !important;
+}
+
+.tabcont {
+	background: #fff;
+	border-radius: 0px 0px 12px 12px;
+	padding: 20px 20px;
+}
+
+@media (max-width: 900px) {
+
+.transformer-tabs{
+	overflow-x: scroll;
+    white-space: nowrap;	
+}	
+.transformer-tabs1 a {
+	font-size: 13px;
+    padding: 10px 10px;
+}	
+.tabcont {
+	padding: 15px 15px;
+}	
+	
+}
+
+.tabs > div {
+	display: none;
+	padding: 0px;
+	margin-top: 0px;
+}
+.tabs > div:nth-of-type(1) {
+	background: none;
+}
+.tabs > div:nth-of-type(2) {
+	background: none;
+}
+.tabs > div:nth-of-type(3) {
+	background: none;
+}
+.tabs > div:nth-of-type(4) {
+	background: none;
+}
+.tabs > div:nth-of-type(5) {
+	background: none;
+}
+.tabs > div:nth-of-type(6) {
+	background: none;
+}
+.tabs > div:nth-of-type(7) {
+	background: none;
+}
+.tabs > div:nth-of-type(7) {
+	background: none;
+}
+.tabs > .active {
+	display: block;
+}
+

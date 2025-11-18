@@ -1,0 +1,1087 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">	
+<title>eTOS B2B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="css/bootstrap-theme.css">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/developer.css" rel="stylesheet" type="text/css">
+<link href="css/login.css" rel="stylesheet" type="text/css">
+<link href="css/static.css" rel="stylesheet" type="text/css">	
+<link href="css/form.css" rel="stylesheet" type="text/css">
+<link href="fonts/font-awesome.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	
+<script src="js/jquery-latest.min.js" type="text/javascript"></script>	
+	
+<!--Right Menu CSS and JS start here-->
+<link rel="stylesheet" href="menu/rightmenu.css">
+<!--Right Menu CSS and JS end here-->
+	
+<!-- Animated Css and script start-->
+<link rel="stylesheet" href="animate/animate.css">
+<script src="animate/wow.min.js"></script>
+<script>
+new WOW().init();
+</script>
+<!-- Animated Css and script end-->
+	
+<!-- Fixed Header script start--> 
+<script>
+$(window).on("scroll", function() {
+    if($(window).scrollTop() > 50) {
+        $(".topband").addClass("active");
+    } else {
+        //remove the background property so it comes transparent again (defined in your css)
+        $(".topband").removeClass("active");
+    }
+});
+</script> 
+
+	<script type="text/javascript">
+	function sticky_relocate() {
+  var window_top = $(window).scrollTop();
+  var div_top = $('#sticky-anchor').offset().top;
+  if (window_top > div_top) {
+    $('#sticky').addClass('stick');
+  } else {
+    $('#sticky').removeClass('stick');
+  }
+}
+
+$(function() {
+  $(window).scroll(sticky_relocate);
+  sticky_relocate();
+});
+	</script>	
+<!-- Fixed Header script end-->
+
+	
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="favicon.ico" type="image/x-icon">	
+	
+</head>	
+
+<body>
+	
+<main class="mainwrapper">
+<!--Topband start here-->
+<header class="topband">
+<div class="container">
+<div class="row">
+<div class="col-lg-6 col-md-5 col-sm-4">
+<div class="loginlogo"><a href="login.html"><img src="img/logo.jpg"></a></div>	
+</div>
+<div class="col-lg-6 col-md-7 col-sm-8">
+<div class="logintoprightarea">
+<div class="rightmenuarea">	
+<!--Right Menu start here-->
+<div class="rightmenunav">
+<ul class="list-unstyled main-menu">
+<!--Include your navigation here-->
+<li style="text-align: right;"><a href="#" id="nav-close"><img src="img/close.png"></a></li>
+<li><a href="aboutus.html">About us</a></li>
+<li><a href="#">Our Services</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="leisure.html">Leisure</a></li>
+<li class="sub-nav"><a href="meetings_incentives.html">Meetings & Incentives</a></li>
+<!--<li class="sub-nav"><a href="pco.html">PCO(?)</a></li>-->
+</ul>	
+</li>
+<!--<li><a href="#">Destinations</a>
+<ul class="list-unstyled" style="margin-top: 5px;">
+<li class="sub-nav"><a href="#">Singapore</a></li>
+<li class="sub-nav"><a href="#">Malaysia</a></li>
+<li class="sub-nav"><a href="#">Indonesia</a></li>	
+</ul>	
+</li>	
+<li><a href="journal.html">Journal</a></li>	
+<li><a href="news.html">News</a></li>
+<li><a href="career.html">Career</a></li>-->	
+<li><a href="contactus.html">Contact us</a></li>
+<li><a href="traveller_hub.html">Traveller Hub</a></li>
+<li><a href="latest_news.html">Latest News</a></li>
+<li><a href="journal.html">Journal</a></li>	
+</ul>
+</div>
+<div class="navbar-fixed-top"> 
+<!--Include your brand here-->
+<div class="pull-right"><a id="nav-expander" class="nav-expander fixed"></a></div>
+</div>
+<!--Right Menu end here-->
+</div>	
+<div class="logintoparea">	
+<div class="row padding5pxarea">
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-user"></i></div>
+<div class="loginformfieldbg">
+<input type="email" placeholder="Username" class="logintextfield">
+</div>
+</div>	
+</div>
+<div class="col-sm-4 col-xs-6 padding5px">
+<div class="loginformfieldarea">
+<div class="loginformfieldicon"><i class="fa fa-lock"></i></div>
+<div class="loginformfieldbg">
+<input type="password" placeholder="Password" class="logintextfield">
+</div>
+</div>	
+</div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10">
+<a href="search_form.html"><button type="button" class="loginbtnnew">Login</button></a>	
+</div>
+<div class="col-sm-2 col-xs-6 padding5px rowmargin10 text-right">
+<a href="traveller_hub.html"><button type="button" class="signupbtnnew">Signup</button></a>	
+</div>	
+</div>	
+</div>
+</div>		
+</div>	
+</div>
+</div>
+</header>
+<!--Topband end here-->	
+
+<div class="loginmaincontarea">	
+<!--Collage start here-->
+<section class="sustaincollage static-col">
+<div class="container">
+<span>Sustainability</span>			
+</div>
+</section>
+<!--Collage end here-->	
+	
+<!--Middle section start here-->
+<div id="sticky-anchor"></div>
+<div class="static-tabs" id="sticky">
+<div class="container">	
+  <ul>
+    <li><a href="#rules" class="scroll-btn">General Rules, Health & Safety</a></li>
+    <li><a href="#culture" class="scroll-btn">Cultural Etiquette & Norms</a></li>
+    <li><a href="#religioussite" class="scroll-btn">Religious Sites</a></li>
+    <li><a href="#popular">Popular Cultural / Religious Sites</a></li>
+    <li><a href="#tips">Useful Tips</a></li>
+    <li><a href="#apps">Helpful Apps</a></li>
+</div>
+</div>	
+<section class="innercontareawhite static-cont">
+<div class="container">
+<div class="row">
+<div class="col-md-12 text-center">
+    Welcome to Singapore! This quickstart guide is designed to help tourists and tour guides alike navigate the unique customs, cultural norms, and vibrant traditions of this dynamic city-state.
+<br/><br/>
+Known for its rich cultural diversity, world-class cuisine, and iconic skyline, Singapore offers an experience that is both modern and deeply rooted in heritage. Within these pages, you’ll find practical advice including an introduction to the city, cultural etiquette, useful apps, and essential guidelines for visiting religious and historical sites. By understanding and embracing these local practices, you'll gain deeper insight into the values that shape life in Singapore—ensuring a respectful, enriching, and memorable journey through its most treasured precincts.
+</div>
+</div>
+<div class="row topmargin30">
+    <div class="col-sm-4">
+        <img src="img/sustainimg1.jpg" class="img-responsive center-block" alt="" />
+    </div>
+    <div class="col-sm-4 rowmargin30">
+        <img src="img/sustainimg2.jpg" class="img-responsive center-block" alt="" />
+    </div>
+    <div class="col-sm-4 rowmargin30">
+        <img src="img/sustainimg3.jpg" class="img-responsive center-block" alt="" />
+    </div>
+</div>
+</div>	
+<div class="greybg topmargin60" id="rules">
+<div class="container">
+    <h2>General Rules, Health & Safety when Navigating Singapore<br/>
+    <span>Information to help you understand our general rules and how to protect yourself during your visit</span>
+    </h2>
+    <div class="row topmargin30">	
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/heat.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Surviving The Heat</h3>
+                        Singapore’s climate is hot and humid all-year round, even at
+night. Locals typically wear light and breathable clothing - Think T-shirts, shorts, sandals, flip-flops, and hats. We recommend you do the same whenever stepping outdoors.
+<br /> <br />
+To survive the heat, drink plenty of water. You’d be glad to know that our tap water is drinkable, though most locals boil it before drinking - You can do the same too.
+<div class="tips">Tip: Bring an umbrella - It’s handy for hiding from the heat and from sudden storms</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/dress.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Dressing For The Occassion</h3>
+                        Some places may require you to dress more apporpriately. These will include
+spots such as religious sites and fine-dining restaurants. The minimum in this
+case will be a Smart Casual dress code.
+<br /> <br />
+Some religious sites and fine-dining establishments may offer
+appropriate coverings or attire to help meet their dress code
+requirements. However, as this service is not guaranteed at all venues,
+it's best to come prepared with suitable clothing.
+<div class="tips">Tip: Before visiting, check online for any dress code the establishment
+wants you to follow</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">	
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/bag.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>You & Your belongings</h3>
+                        Singapore is known for its low crime rate, but as the saying goes - “Low crime
+doesn’t mean no crime!”
+<br /> <br />
+<ul>
+    <li>Always check your belongings before leaving a place, or before exiting the public transport</li>
+<li>For extra security, sling your bag in front of you when travelling around</li>
+<li>Keep large amounts of cash hidden and in a safe space on your person</li>
+<li>Do not openly flaunt or brag about having massive amounts of cash in public</li>
+</ul>
+<div class="tips">Tip: If you’re driving in Singapore, park in an area that is brightly lit
+and is monitored by CCTV cameras</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/law.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Laws & Penalties</h3>
+                        Singapore is clean and orderly because of the stirct laws and regulations set
+by our government. Common offences include:
+<br /> <br />
+<ul>
+<li>Littering</li>
+<li>Smoking outside of designated zones</li>
+<li>Eating / Drinking on public transport</li>
+<li>Loitering in restricted areas</li>
+<li>Chewing Gum (Yes we’re serious about this one)</li>
+</ul>
+<div class="tips">Tip: It may seem silly, but please bin your trash properly in their
+designated bins. Do not litter</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>	
+
+
+<div class="whitebg" id="culture">
+<div class="container">
+    <h2>Cultural Etiquette & Norms of Singapore<br/>
+    <span>Understanding the local customs is key to having a smooth and respectful experience in Singapore. Here’s what you need to know:</span>
+    </h2>
+<div class="row topmargin30">	
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/greet.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Greeting Customs</h3>
+                        Handshakes are generally accepted, but be mindful of certain cultural and religious preferences:
+<br /> <br />
+<ul>
+<li>For Muslim women, a nod or placing a hand over the chest is an
+appropriate greeting</li>
+<li>In Chinese etiquette, especially for the elderly, it’s common to give a gentle
+two-handed handshake</li>
+</ul>
+<div class="tips">Tip: Though not widely practiced, a simple “Hello” or “Good Morning /
+Afternoon” is appreciated</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/dining.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Dining Etiquette</h3>
+                        Our local cuisine is the highlight for every first-timer’s visit to Singapore, but
+be mindful of some of the local practices:
+<br /> <br />
+<ul>
+    <li>When buying your food, do queue up properly and never hop the queue</li>
+<li>Do clean up after your meals, and return your trays to a designated return station</li>
+<li>When eating with chopsticks, do not stick them upright in your food</li>
+<li>When eating with hands, especially for Malay and Indian cuisine, use only the right hand</li>
+</ul>
+<br /> <br />
+A common practice you’ll see is people “Chope-ing” tables - A method of
+reserving tables at a hawker centre, typically done with a tissue packet.
+So remember, when you see an item on the table, that table is “Chope-d”
+<div class="tips">Tip: Before visiting, check online for any dress code the establishment
+wants you to follow</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">	
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/behaviour.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Behaviour in Public Spaces</h3>
+                       The locals want to enjoy their day as much as you do. Here’s how to be
+respectful in public:
+<br /> <br />
+<ul>
+    <li>Avoid talking too loudly to friends or on your phone in public transport</li>
+<li>Refrain from blasting your music in public spaces</li>
+<li>Avoid pushing past people to get to your destination faster</li>
+<li>Public Displays of Affection (PDA) should be kept to a minimum</li>
+<li>Avoid hogging multiple seats on public transport</li>
+</ul>
+<div class="tips">Tip: Like our road systems, we stand on the left side of escalators in
+Singapore, and the right side is typically the “Fast Lane</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/law.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Follow Local Signages & Local Cues</h3>
+                       Singapore is a city that values order, clarity, and respect — and this is
+reflected in its well-designed signage system. Whether you're navigating a
+train station, temple, gallery, or hawker centre, being attentive to signs is not
+only helpful but essential for respectful conduct
+<br /> <br />
+Signs here aren’t just suggestions - they often reflect legal rules or deep
+cultural norms. Ignoring them may lead to:
+<ul>
+<li>Unintentionally disrespecting sacred spaces</li>
+<li>Public reprimand</li>
+<li>Fines or penalties, particularly in regulated areas like transport systems or government buildings</li>
+</ul>
+<div class="tips">Tip: It may seem silly, but please bin your trash properly in their
+designated bins. Do not litter</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<div class="greybg" id="religioussite">
+<div class="container">
+    <h2>Visiting Singapore’s Religious Sites<br/>
+    <span>SIngapore is a multicultural hotpot of various ethnicities and cultures - Here’s how to have a respectful and immersive experience when visiting</span>
+    </h2>
+<div class="row topmargin30">	
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/dressing.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Modest & Appropriate Dressing</h3>
+                        Modest attire is expected and greatly appreciated when planning to visit all
+cultural and religious sites. Here’s what we recommend you to wear:
+<br /> <br />
+<ul>
+<li>Tops that cover your chest and shoulders</li>
+<li>Bottoms that cover the knees (3/4 Pants or long dresses are fine)</li>
+<li>Covered shoes or sandals with straps</li>
+</ul>
+<br /> <br />
+Avoid the following:
+<ul>
+<li>Sleeveless tops or crop tops, short shorts</li>
+<li>Clothing that is transparent or revealing</li>
+<li>Clothing pieces that have explicit or inappropriate art or language</li>
+</ul>
+<div class="tips">Tip: Some places may provide shawls or robes at the entrance for you,
+however it’s still best to come prepared</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/noise.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Keep Noise to A Minimum</h3>
+                       Many of these sacred places are meant for prayer, worship, and reflection, so
+it’s best to keep the noise to a minimum:
+<br /> <br />
+<ul>
+    <li>Please refrain from any loud conversations or laughter</li>
+<li>Avoid taking phone calls inside the main halls of sacred places</li>
+<li>Do not disrupt any ongoing rituals or Religious activities</li>
+<li>Observe ceromonies from a respectful distance</li>
+<li>Do not walk in front of or in-between people who are praying</li>
+</ul>
+<br /> <br />
+As a guest, your presence should not disrupt the sanctity of the moment.
+Quiet observation is not only polite - it's often the best way to connect
+with the spiritual rhythm of the place.
+<div class="tips">Tip: If you’re intending to visit with your children, please educate them
+beforehand on the importance of behaving when visiting religious sites</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">	
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/photo.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Ask Before Taking Photos</h3>
+                       Whilst many of our cultural sites are visually stunning, photography may be
+restricted or prohibited in some areas. It’s best to ask before snapping photos
+- especially photos of prayer halls or altars
+<br /> <br />
+Always do the following before taking photos:
+<ul>
+    <li>Check for signages that indicate photography rules</li>
+<li>Ask permission if unsure</li>
+<li>Avoid using flash or tripods in quiet settings</li>
+</ul>
+<div class="tips">Tip: Never photograph people in prayer without their explicit consent,
+it’s considred intrusive and disrespectful</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/sacred.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Don’t Touch Sacred Objects</h3>
+                      Altars, idols, prayer items, incense burners, or religious books often hold deep
+spiritual significance. Please refrain from touching any prayer item or leaning
+against any statue or structure
+<br /> <br />
+Sometimes you may see food offerings, joss sticks, and incense out in public,
+such as on the roadside. Please do not remove or step over these offering
+
+<div class="tips">Tip: Avoid pointing at deities or altars — it’s considered rude in many
+Asian cultures</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<div class="whitebg" id="popular">
+<div class="container">
+    <h2>Singapore’s Popular Cultural / Religious Sites<br/>
+    <span>We’ve curated a list of our cultural and religious places that you can explore. Do be mindful of the rules of each religious site!</span>
+    </h2>
+    <h4>Chinatown / Telok Ayer District</h4>
+
+    <div class="row">
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Buddha Tooth Relic Temple & Museum</h3>
+                This iconic temple in Singapore is named after what is believed to be a
+tooth relic from the god Buddha, which is housed in a golden stupa on
+the temple’s fourth floor. Inspired by Tang Dynasty architecture, this
+temple also houses a museum, rooftop garden, and grand prayer hall
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Modest dressing (covered shoulders and knees)</li>
+<li>No photography inside the main prayer hall</li>
+<li>Take shoes off when entering certain sections</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 288 South Bridge Road, Singapore 058840</div>
+            </div>
+        </div>
+
+         <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Sri Mariamman Temple</h3>
+                Built in 1827, this is Singapore’s oldest Hindu temple, dedicated to the
+goddess Mariamman, the deity of disease protection and health. The
+temple is known for its ornate Gopuram (entrance tower), vibrant
+sculptures depicting different Hindu religious figures, and their rich
+festival celebrations
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Modest dressing (no short skirts or sleeveless tops)</li>
+<li>No photography without permission</li>
+<li>Take shoes off outside before entering the premises</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 244 South Bridge Road, Singapore 058793</div>
+            </div>
+        </div>
+
+         <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Thian Hock Keng Temple</h3>
+                Built in 1839 by early Chinese immigrants, this temple is dedicated to
+Mazu, the goddess of the sea, who protects sailors and travellers. It is
+one of the oldest and most architecturally significant Hokkien temples in
+Singapore, with the structure constructed entirely without nails
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Modest dressing (no shorts or sleeveless shirts)</li>
+<li>Quiet observation is encouraged</li>
+<li>Take shoes off when entering certain sections</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 288 South Bridge Road, Singapore 058840</div>
+            </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Masjid jamae (Jamae Mosque)</h3>
+               Established in 1826, it is one of the earliest mosques in Singapore and a
+key spiritual site for Tamil Muslims. The mosque is famous for its unique
+green facade, which combines South Indian and neoclassical
+architectural elements
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Covered attire required (robes available for visitors)</li>
+<li>Shoes must be removed before entering prayer halls</li>
+<li>Visitors are encouraged to visit outside prayer times</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 218 South Bridge Road, Singapore 058767</div>
+            </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Nagore Dargah Indian Muslim Heritage Centre</h3>
+                Originally built as a shrine in the early 1800s by Indian Muslim
+merchants from South India, it now functions as a heritage centre. The
+architecture blends Indo-Islamic and European styles, and it
+commemorates Sufi Saint Shahul Hamid
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Modest dressing encouraged</li>
+<li>Respect the space as a heritage and interfaith site</li>
+<li>No loud conservations or photography near exhibits</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 140 Telok Ayer Street, Singapore 068604</div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <h4>Civic District</h4>
+    <div class="row">
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>St Andrews Cathedral</h3>
+                Singapore’s largest and oldest Anglican cathedral, originally
+consecrated in 1862. Currently it remains an active place of worship
+with regular services and choir performances. The cathedral is designed
+in a neo-gothic style, and it’s a national monument with stunning
+stained-glass windows, vaulted ceilings, and historical chapels
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Dress respectfully (no beachwear or sleeveless tops)</li>
+<li>Quiet observation is encouraged during services</li>
+<li>Limited photography inside - seek permission if unsure</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 11 St Andrew’s Road, Singapore 178959</div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Armenian Church of St Gregory The Illuminator</h3>
+                Built in 1835, it is Singapore’s oldest Christian church and one of its
+most serene landmarks. It was designed by Geirge Coleman, reflecting a
+classical Palladian style, and was gazetted as a national monument in
+1973. Though no longer an active parish, it now serves as a quiet heritage
+space and is open to visitors
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Respect the silence of the grounds</li>
+<li>No flash photography</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 60 Hill Street, Singapore 179366</div>
+            </div>
+        </div>
+    </div>
+
+
+    <h4>Kampong Gelam District</h4>
+    <div class="row">
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Masjid Sultan (Sultan Mosque)</h3>
+               Built in 1824 and reconstructed in 1932, Sultan Mosque is the largest and
+most important mosque in Singapore. Recognizable by its golden domes
+and black-and-gold exterior, it was originally commissioned by Sultan
+Hussein Shah, the first Sultan of Singapore. It has been gazetted as a
+national monument and remains an active mosque, welcoming
+thousands of worshippers daily
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Dress modestly (robes provided if available)</li>
+<li>Remove shoes before entering prayer areas</li>
+<li>Maintain silence and avoid photography inside the premises</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 3 Muscat Street, Singapore 198833</div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Malay heritage Center</h3>
+               Housed in the former royal palace (Istana Kampong Glam) of Sultan
+Hussein’s family, this museum tells the story of Malay culture and
+history in Singapore. The museum often hosts cultural festivals and
+outdoor markets, with exhibits spanning from traditional crafts, fashion,
+music, and political milestones of the local Malay community.
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>No flash photography in gallery areas</li>
+<li>Entrance fees apply (there are discount available for seniors and
+children)</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 85 Sultan Gate, Singapore 198501</div>
+            </div>
+        </div>
+    </div>
+
+
+
+     <h4>Little India District</h4>
+    <div class="row">
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Sri Veeramakaliamman Temple</h3>
+               One of the oldest and most prominent Hindu temples in Singapore,
+dedicated to the goddess Kali, the fierce form of Parvati. It was built in
+the early 1880s by Tamil immigrants, and features striking South Indian
+Dravidian architecture, intricate sculptures, and colourful Gopurams
+(entrance towers)
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Dress modestly (no shorts or sleeveless shirts)</li>
+<li>Remove shoes before entering the premises</li>
+<li>Photography only allowed in designated areas (no flash)</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 141 Serangoon Road, Singapore 218042</div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Sakya Muni Buddha Gaya Temple (Temple of 1,000 Lights)</h3>
+               Built in 1927 by a Thai monk, this temple is famed for its 15-metre-tall
+seated Buddha statue, surrounded by a halo of electric lights - hence
+the nickname “Temple of 1,000 Lights”. Inside, you’ll find mural
+paintings, smaller Buddha statues, and Thai-influenced decorative
+elements
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Remove shoes before entering the premises</li>
+<li>Dress respectfully (no loud or inappropriate clothing)</li>
+<li>Quiet observation encouraged</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 366 Race Course Road, Singapore 218638</div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="suscontbox brder">
+                <h3>Masjid Angullia (Anguilla Mosque)</h3>
+               Established in 1890, this is a prominent Tamil-Muslim mosque named
+after its donor, Mohamed Salleh Eusoof Angullia. Located right along the
+stretch of Serangoon Road, this mosque serves the Muslim community
+of Little India and beyond
+<br/><br/>
+Visitor Tips:
+<ul>
+    <li>Dress modestly (scarves may be offered if needed)</li>
+<li>Remove shoes before entering the premises</li>
+<li>Non-Muslims are welcome outside of prayer times</li>
+</ul>
+<div class="tips"><i class="fa fa-map-marker"></i> Location: 265 Serangoon Road, Singapore 218099</div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+</div>
+
+<div class="greybg" id="tips">
+<div class="container">
+    <h2>Useful Tips<br/>
+    <span>Some additional tips & tricks to help you navigate Singapore easier</span>
+    </h2>
+
+    <div class="row topmargin30">	
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/paymentcard.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Card Payments</h3>
+                        Many places in Singapore accept bank cards or mobile pay as a payment
+method. This would include malls, restaurants, attractions, public transport,
+as well as some parking gantries in malls and hotels.
+<br /> <br />
+However, many of our heartland shops and hawker centres do not readily
+accept card payment. So, it’s still a good idea to carry some cash on hand for
+these situations.
+
+<div class="tips">Tip: The Singapore Dollar (SGD) is the only legal tender accepted in all
+shops and outlets</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/transport.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Taking Public Transport</h3>
+                       Singapore’s public transport system is seamless, fast, and efficient. We
+recommend you try out taking the public transport instead of relying on taxis
+or private-hire vehicles.
+<br /> <br />
+All MRT stations in Singapore have a MRT map system in convenient spots for
+you to track your route. Many bus stops and terminus stations also have
+digital signboards showing bus timings and their destinations.
+<div class="tips">Tip: Priority seats are available on MRTs and buses for those who need it.
+Always offer your seat whenever required</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">	
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/internet.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Internet Connectivity</h3>
+                       Free WiFi is available at many shopping malls, MRT Stations, hotels, and
+attractions. These are useful for when you need internet on-the-go.
+<br /> <br />
+For those intending to purchase a SIM Card, many of our convenience stores,
+like 7-Eleven or Cheers, offer prepaid SIM cards or portable WiFi devices. You
+can also purchase these at Changi Airport.
+<div class="tips">Tip: Wireless@SG is Singapore’s official public Wi-Fi network. Just
+connect using your mobile number and start using!</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="suscontbox">
+                <div class="row">
+                    <div class="col-md-2 col-sm-3">
+                        <div class="sustainicon">
+                                <img src="img/car.png" alt="" />
+                        </div>
+                    </div>
+                    <div class="col-md-10 col-sm-9">
+                        <h3>Renting A Car</h3>
+                      Car rental is readily available in Singapore. All you need is your International
+Drivers Permit (IDP), a valid cashcard or bank card for parking, and you’re all set!
+<br /> <br />
+When on our roads, drive carefully and defensively, look out for road and traffic signs, and be aware of your surroundings. Plan your routes early so that you can have a safe and smooth journey.
+
+<div class="tips">Tip: In Singapore, we drive on the left-hand side of the roads. Do take note and don’t end up on the wrong side.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+</div>
+
+<div class="whitebg" id="apps">
+<div class="container">
+    <h2>Helpful Apps<br/>
+    <span>We recommend these apps for you to download to make your journey in Singapore more seamless and hassle-free</span>
+    </h2>
+    <div class="row">
+        <div class="col-md-4 col-sm-6">
+            <div class="usefulapps">
+                <img src="img/grab.jpg" class="usefulappsicon" />
+                <h4>Grab - Food & Transport</h4>
+                Singapore’s go-to for all ride-hailing purposes. Also
+used for ordering food, delivering packages, and more.
+<br /><br />
+<img src="img/appstore.png" alt="" /> IOS &nbsp; &nbsp; <img src="img/playstore.png" alt="" /> Google Play
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="usefulapps">
+                <img src="img/mytransport.jpg" class="usefulappsicon" />
+                <h4>MyTransport.SG - MRT & Bus Navigation</h4>
+                A handy tool for navigating Singapore’s public
+transport systen. It shows you MRT and bus routes,
+as well as real-time traffic conditions
+<br /><br />
+<img src="img/appstore.png" alt="" /> IOS &nbsp; &nbsp; <img src="img/playstore.png" alt="" /> Google Play
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="usefulapps">
+                <img src="img/chope.jpg" class="usefulappsicon" />
+                <h4>Chope - Restaurant Reservations</h4>
+                Used commonly to search for new restaurant
+recommendations, and to make reservations at
+restaurants
+<br /><br />
+<img src="img/appstore.png" alt="" /> IOS &nbsp; &nbsp; <img src="img/playstore.png" alt="" /> Google Play
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="usefulapps">
+                <img src="img/klook.jpg" class="usefulappsicon" />
+                <h4>Klook - Attractions & More!</h4>
+                A popular app for tourists and locals to book hotel
+stays, tours, attraction tickets, and also SIM cards
+for travel
+<br /><br />
+<img src="img/appstore.png" alt="" /> IOS &nbsp; &nbsp; <img src="img/playstore.png" alt="" /> Google Play
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="usefulapps">
+                <img src="img/youtrip.jpg" class="usefulappsicon" />
+                <h4>YouTrip - Easy & Flexible Card Payments</h4>
+                YouTrip is a multi-currency payment app that allows
+you to make purchases in foreign currencies,
+without having to worry about proecessing fees
+<br /><br />
+<img src="img/appstore.png" alt="" /> IOS &nbsp; &nbsp; <img src="img/playstore.png" alt="" /> Google Play
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="usefulapps">
+                <img src="img/parking.jpg" class="usefulappsicon" />
+                <h4>Parking.SG - Street & Coupon Parking</h4>
+               If you’re driving in Singapore, you wil need the
+parking.SG app to pay for any roadside parking or at
+any coupon parking lots
+<br /><br />
+<img src="img/appstore.png" alt="" /> IOS &nbsp; &nbsp; <img src="img/playstore.png" alt="" /> Google Play
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+
+
+
+
+
+
+</section>	
+<!--Middle section end here-->	
+</div>
+	
+<!--Footer section start here-->
+<footer class="loginfooter">
+<div class="container">
+<div class="row">
+<div class="col-md-4 col-sm-5">
+<h5>The Traveller DMC Pte. Ltd.</h5>
+<div class="textwhite13px">140 Paya Lebar Road, #07-11 AZ Building <br class="hidden-xs hidden-sm">
+Singapore 409015.</div>	
+</div>
+<div class="col-md-3 col-sm-4 rowmargin20">
+<h6>Contact Information</h6>
+<div class="textwhite13px">P: +65 6225 2777<br>
+P: +65 6225 0700<br>
+E: <a href="mailto:mkt@thetraveller.sg">mkt@thetraveller.sg</a></div>	
+</div>
+<div class="col-md-2 col-sm-3 rowmargin20">
+<h6>Follow us</h6>
+<div><a href="https://www.facebook.com/profile.php?id=100090789803429" target="_blank"><img src="img/facebook.webp"></a> <a href="https://www.linkedin.com/posts/the-traveller-dmc_singapore-early-migrants-stories-and-snacks-activity-7041063159910076416-qpyF?utm_source=share&utm_medium=member_ios" target="_blank"><img src="img/linkedin.webp"></a></div>	
+</div>
+<div class="col-md-3 col-sm-12">
+<div class="textwhite13 topmargin30">© <script>document.write(new Date().getFullYear())</script>. All rights reserved. <br class="hidden-sm hidden-xs">
+The Traveller DMC.</div>	
+</div>	
+</div>
+</div>	
+</footer>	
+<!--Footer section start here-->	
+	
+</main>	
+	
+<!--Right Menu css script start here--> 
+<script src="menu/jquery.navgoco.js"></script> 
+<script>
+$(document).ready(function(){												
+   setTimeout(function(){
+	   $("#divReview").children("div:first-child").css("max-width","100%");
+   },1000);
+	
+   //Navigation Menu Slider
+	$('#nav-expander').on('click',function(e){
+		e.preventDefault();
+		$('body').toggleClass('nav-expanded');
+	});
+	$('#nav-close').on('click',function(e){
+		e.preventDefault();
+		$('body').removeClass('nav-expanded');
+	});
+	
+	
+	// Initialize navgoco with default options
+	$(".main-menu").navgoco({
+		caret: '<span class="caret"></span>',
+		accordion: false,
+		openClass: 'open',
+		save: true,
+		cookie: {
+			name: 'navgoco',
+			expires: false,
+			path: '/'
+		},
+		slide: {
+			duration: 300,
+			easing: 'swing'
+		}
+	});
+
+		
+  });
+</script> 
+
+	
+<!--Right Menu css script end here-->	
+<script>
+    $('.static-tabs a[href^="#"]').on('click', function(event) {
+
+    var target = $(this.getAttribute('href'));
+	var removeOffset=0;
+	if($('#sticky').hasClass("fixed2")){
+		removeOffset=140;
+	}else{
+		removeOffset= 140;
+	}
+	
+    if( target.length ) {
+        event.preventDefault();
+        $('html, body').stop().animate({
+            scrollTop: eval(target.offset().top) - eval(removeOffset)
+        }, 700);
+		
+    }
+
+});
+</script>
+
+</body>
+</html>

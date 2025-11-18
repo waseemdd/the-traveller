@@ -1,0 +1,173 @@
+/* ==========================================================================
+   Author's custom styles
+   ========================================================================== */
+a:active, a:hover {
+  outline: 0;
+}
+a.nav-expander {
+  background: url(../img/rightmenuicon.png) no-repeat center center;
+  color: #e74b10;
+  height: 34px;
+  width: 28px;
+  display: block;
+  margin-right: 0px;
+  margin-top: 18px;
+  padding-top: 0px;
+  position: absolute;
+  right: 0;
+  text-decoration: none;
+  text-transform: uppercase;
+  top: 0;
+  transition: right 0.3s ease-in-out 0s;
+  z-index: 12;
+  transition: right 0.3s ease-in-out 0s;
+  -webkit-transition: right 0.3s ease-in-out 0s;
+  -moz-transition: right 0.3s ease-in-out 0s;
+  -o-transition: right 0.3s ease-in-out 0s;
+}
+a.nav-expander:hover {
+  cursor: pointer;
+}
+a.nav-expander.fixed {
+  position: relative;
+}
+.nav-expanded a.nav-expander.fixed {
+  right: 0em;
+  /*Setting it to 20em will lead to left side animation with menu*/
+}
+.rightmenunav {
+  background: #ac1d39;
+  display: block;
+  height: 100%;
+  overflow: auto;
+  position: fixed;
+  right: -280px;
+  font-size: 14px;
+  top: 0;
+  width: 265px;
+  z-index: 2000;
+  transition: right 0.3s ease-in-out 0s;
+  -webkit-transition: right 0.3s ease-in-out 0s;
+  -moz-transition: right 0.3s ease-in-out 0s;
+  -o-transition: right 0.3s ease-in-out 0s;
+  box-shadow: 0 0px 20px rgb(0 0 0 / 20%)
+}
+.nav-expanded .rightmenunav {
+  right: 0;
+}
+body.nav-expanded {
+  margin-left: 0em;
+  transition: right 0.4s ease-in-out 0s;
+  -webkit-transition: right 0.4s ease-in-out 0s;
+  -moz-transition: right 0.4s ease-in-out 0s;
+  -o-transition: right 0.4s ease-in-out 0s;
+}
+#nav-close {
+  font-weight: 500;
+  font-size: 14px;
+  color: #000;
+  padding-right: 0px;
+  z-index: 999999999;
+}
+.main-menu {
+  padding: 0px 0px;
+}
+.main-menu li:first-child {
+  padding: 10px 15px 15px 15px !important;
+}
+.main-menu li {
+  margin: 0px !important;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 10px 20px !important;
+  text-align: left;
+  display: block !important;
+  border-bottom: dotted 1px #d65e76;
+}
+.main-menu li a {
+  color: #fff;
+  text-decoration: none;
+  outline: none;
+}
+.main-menu li a:hover {
+  color: #ffdce3;
+  text-decoration: none;
+  outline: none;
+}
+.main-menu li li a {
+  color: #fff;
+  text-transform: capitalize;
+  text-decoration: none;
+  font-size: 13px;
+  outline: none;
+  padding: 10px 0px;
+}
+.main-menu li li a:hover {
+  color: #ffdce3;
+  text-decoration: none;
+}
+.main-menu li .sub-nav {
+  margin-top: 5px;
+  border-bottom: 0px;
+  padding: 3px 0px !important;
+}
+.main-menu a .caret {
+  width: 0;
+  height: 0;
+  display: inline-block;
+  vertical-align: top;
+  border-top: 4px solid #fff;
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+  content: "";
+  right: 20px;
+  position: absolute;
+  margin-top: 9px;
+}
+.main-menu a:hover .caret {
+  border-top-color: #ffdce3;
+}
+.main-menu li.open > a > .caret {
+  border-top: none;
+  border-bottom: 4px solid #fff;
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+}
+.main-menu li.open > a:hover > .caret {
+  border-bottom-color: #ffdce3;
+}
+.icon:before {
+  font-family: 'FontAwesome';
+  font-style: normal;
+  font-variant: normal;
+  font-weight: normal;
+  line-height: 1;
+  text-transform: none;
+  content: '\f105';
+}
+.main-menu li > a > span.icon {
+  float: right;
+  margin: 0.1em 1.7em -0.1em 0;
+  opacity: 0;
+  -webkit-transition: all 0.2s ease-in-out;
+  -moz-transition: all 0.2s ease-in-out;
+  -o-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+.main-menu li > a:hover > span.icon {
+  float: right;
+  margin: 0.1em 0.8em -0.1em 0;
+  opacity: 1;
+}
+@media (max-width: 800px) {
+  a.nav-expander {
+    margin-right: 0px;
+  }
+}
+
+@media (max-width: 700px) {
+  a.nav-expander {
+  margin-top: 0px;
+}
+}
+
